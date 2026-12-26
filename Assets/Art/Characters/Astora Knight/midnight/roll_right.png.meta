@@ -1,0 +1,601 @@
+fileFormatVersion: 2
+guid: a3b73f1db745f304eb3579d20502ed5c
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8838937330268059009
+    second: roll_right_0
+  - first:
+      213: -6068521646795402041
+    second: roll_right_1
+  - first:
+      213: -5407101993112664795
+    second: roll_right_2
+  - first:
+      213: 8683402087026970022
+    second: roll_right_3
+  - first:
+      213: -6572370288441167210
+    second: roll_right_4
+  - first:
+      213: -1533267774783762750
+    second: roll_right_5
+  - first:
+      213: 4781133118441752429
+    second: roll_right_6
+  - first:
+      213: -57570806228605112
+    second: roll_right_7
+  - first:
+      213: 217265458020791868
+    second: roll_right_8
+  - first:
+      213: 7349299532332545176
+    second: roll_right_9
+  - first:
+      213: -8570712981283083634
+    second: roll_right_10
+  - first:
+      213: -6763414474871444250
+    second: roll_right_11
+  - first:
+      213: 8067385491306819376
+    second: roll_right_12
+  - first:
+      213: -3994635922136883405
+    second: roll_right_13
+  - first:
+      213: -6494586305523443108
+    second: roll_right_14
+  - first:
+      213: -2776243340524862082
+    second: roll_right_15
+  - first:
+      213: 4329578592410810332
+    second: roll_right_16
+  - first:
+      213: -2226766450965736638
+    second: roll_right_17
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 216
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: roll_right_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1680
+        width: 840
+        height: 840
+      alignment: 9
+      pivot: {x: 0.5, y: 0.120238096}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3346deb8ca695734da6fbb45ae5363dc
+      internalID: -2093406528
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roll_right_01
+      rect:
+        serializedVersion: 2
+        x: 840
+        y: 1680
+        width: 840
+        height: 840
+      alignment: 9
+      pivot: {x: 0.5, y: 0.120238096}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fb4826d523a891749902f668f2b71374
+      internalID: -400004821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roll_right_02
+      rect:
+        serializedVersion: 2
+        x: 1680
+        y: 1680
+        width: 840
+        height: 840
+      alignment: 9
+      pivot: {x: 0.5, y: 0.120238096}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2efe31d7178637c4798dff322776c926
+      internalID: 1256093386
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roll_right_03
+      rect:
+        serializedVersion: 2
+        x: 2520
+        y: 1680
+        width: 840
+        height: 840
+      alignment: 9
+      pivot: {x: 0.5, y: 0.120238096}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 00ca7f2b594d1a240875285a0e4cd000
+      internalID: 1008942141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roll_right_04
+      rect:
+        serializedVersion: 2
+        x: 3360
+        y: 1680
+        width: 840
+        height: 840
+      alignment: 9
+      pivot: {x: 0.5, y: 0.120238096}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f5de9b712b5b63141bcd64270bc2b2ba
+      internalID: -434111716
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roll_right_05
+      rect:
+        serializedVersion: 2
+        x: 4200
+        y: 1680
+        width: 840
+        height: 840
+      alignment: 9
+      pivot: {x: 0.5, y: 0.120238096}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d23270655a5b6df49b99db6c2f0ba285
+      internalID: 1580724851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roll_right_06
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 840
+        width: 840
+        height: 840
+      alignment: 9
+      pivot: {x: 0.5, y: 0.120238096}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a6669eeed4bf32943aa77778fbb3022d
+      internalID: -1417976321
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roll_right_07
+      rect:
+        serializedVersion: 2
+        x: 840
+        y: 840
+        width: 840
+        height: 840
+      alignment: 9
+      pivot: {x: 0.5, y: 0.120238096}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 05f0eb537a58e7248a447d9d627af70a
+      internalID: -276993631
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roll_right_08
+      rect:
+        serializedVersion: 2
+        x: 1680
+        y: 840
+        width: 840
+        height: 840
+      alignment: 9
+      pivot: {x: 0.5, y: 0.120238096}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 365c1f083523ef6488f093543ea3e074
+      internalID: -998575553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roll_right_09
+      rect:
+        serializedVersion: 2
+        x: 2520
+        y: 840
+        width: 840
+        height: 840
+      alignment: 9
+      pivot: {x: 0.5, y: 0.120238096}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b1ee510792c125c449c96476ee28cd0a
+      internalID: -2083889140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roll_right_10
+      rect:
+        serializedVersion: 2
+        x: 3360
+        y: 840
+        width: 840
+        height: 840
+      alignment: 9
+      pivot: {x: 0.5, y: 0.120238096}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a27069b03160d0e4bb1cadb65d88ed8c
+      internalID: -8570712981283083634
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roll_right_11
+      rect:
+        serializedVersion: 2
+        x: 4200
+        y: 840
+        width: 840
+        height: 840
+      alignment: 9
+      pivot: {x: 0.5, y: 0.120238096}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5c85160de30d8274f966680b04dfb474
+      internalID: -6763414474871444250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roll_right_12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 840
+        height: 840
+      alignment: 9
+      pivot: {x: 0.5, y: 0.120238096}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dfe544e4e71aee94f83f398af9732c91
+      internalID: 8067385491306819376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roll_right_13
+      rect:
+        serializedVersion: 2
+        x: 840
+        y: 0
+        width: 840
+        height: 840
+      alignment: 9
+      pivot: {x: 0.5, y: 0.120238096}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 78ab2852e93203d428efa8f0c43296a9
+      internalID: -3994635922136883405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roll_right_14
+      rect:
+        serializedVersion: 2
+        x: 1680
+        y: 0
+        width: 840
+        height: 840
+      alignment: 9
+      pivot: {x: 0.5, y: 0.120238096}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d3b9d6c139f6b92489683a89fd3332b6
+      internalID: -6494586305523443108
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roll_right_15
+      rect:
+        serializedVersion: 2
+        x: 2520
+        y: 0
+        width: 840
+        height: 840
+      alignment: 9
+      pivot: {x: 0.5, y: 0.120238096}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2ab0c57af63fa2646995892e8f5620b1
+      internalID: -2776243340524862082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roll_right_16
+      rect:
+        serializedVersion: 2
+        x: 3360
+        y: 0
+        width: 840
+        height: 840
+      alignment: 9
+      pivot: {x: 0.5, y: 0.120238096}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 859348e528bc5dc4185a4e055b7805eb
+      internalID: 4329578592410810332
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roll_right_17
+      rect:
+        serializedVersion: 2
+        x: 4200
+        y: 0
+        width: 840
+        height: 840
+      alignment: 9
+      pivot: {x: 0.5, y: 0.120238096}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fbe8dabaad0063445a7cbf69f4c3e341
+      internalID: -2226766450965736638
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 924ab88bfbaa5d34a852320ed7f693d0
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      roll_right_00: -2093406528
+      roll_right_01: -400004821
+      roll_right_02: 1256093386
+      roll_right_03: 1008942141
+      roll_right_04: -434111716
+      roll_right_05: 1580724851
+      roll_right_06: -1417976321
+      roll_right_07: -276993631
+      roll_right_08: -998575553
+      roll_right_09: -2083889140
+      roll_right_10: -8570712981283083634
+      roll_right_11: -6763414474871444250
+      roll_right_12: 8067385491306819376
+      roll_right_13: -3994635922136883405
+      roll_right_14: -6494586305523443108
+      roll_right_15: -2776243340524862082
+      roll_right_16: 4329578592410810332
+      roll_right_17: -2226766450965736638
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+  script: {fileID: 21037, guid: 0000000000000000e000000000000000, type: 0}
