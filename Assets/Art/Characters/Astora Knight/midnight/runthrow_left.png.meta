@@ -1,0 +1,549 @@
+fileFormatVersion: 2
+guid: 741d190e78bb5a54c8313120073c1b66
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2121590143200489893
+    second: runthrow_left_0
+  - first:
+      213: -2547522426987858527
+    second: runthrow_left_1
+  - first:
+      213: -609018138899289381
+    second: runthrow_left_2
+  - first:
+      213: -878914614852617170
+    second: runthrow_left_3
+  - first:
+      213: -7417950492415482713
+    second: runthrow_left_4
+  - first:
+      213: 3412955877519928382
+    second: runthrow_left_5
+  - first:
+      213: -2537992613514914514
+    second: runthrow_left_6
+  - first:
+      213: 243251931115831054
+    second: runthrow_left_7
+  - first:
+      213: 2033221983731364511
+    second: runthrow_left_8
+  - first:
+      213: -7251989452224702089
+    second: runthrow_left_9
+  - first:
+      213: -3675166005613305887
+    second: runthrow_left_10
+  - first:
+      213: -4986302044045705931
+    second: runthrow_left_11
+  - first:
+      213: -3616958779485742417
+    second: runthrow_left_12
+  - first:
+      213: -818509011290670466
+    second: runthrow_left_13
+  - first:
+      213: -6432556741404260169
+    second: runthrow_left_14
+  - first:
+      213: -1826507526620788788
+    second: runthrow_left_15
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 216
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: runthrow_left_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2520
+        width: 840
+        height: 840
+      alignment: 9
+      pivot: {x: 0.5, y: 0.120238096}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 096288218924fc942a3f1a9c28df7ec2
+      internalID: -1322736256
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: runthrow_left_01
+      rect:
+        serializedVersion: 2
+        x: 840
+        y: 2520
+        width: 840
+        height: 840
+      alignment: 9
+      pivot: {x: 0.5, y: 0.120238096}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d7848d82b122ffa4c8657407231431c4
+      internalID: 294784876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: runthrow_left_02
+      rect:
+        serializedVersion: 2
+        x: 1680
+        y: 2520
+        width: 840
+        height: 840
+      alignment: 9
+      pivot: {x: 0.5, y: 0.120238096}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9b4b56e429ba14c4390bdacac09197f7
+      internalID: 1257318196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: runthrow_left_03
+      rect:
+        serializedVersion: 2
+        x: 2520
+        y: 2520
+        width: 840
+        height: 840
+      alignment: 9
+      pivot: {x: 0.5, y: 0.120238096}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5feced83ec95d864dbda10754541ba56
+      internalID: 1006149090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: runthrow_left_04
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1680
+        width: 840
+        height: 840
+      alignment: 9
+      pivot: {x: 0.5, y: 0.120238096}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 06440c6bb03b9994aa3065b7353092c0
+      internalID: 1253538514
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: runthrow_left_05
+      rect:
+        serializedVersion: 2
+        x: 840
+        y: 1680
+        width: 840
+        height: 840
+      alignment: 9
+      pivot: {x: 0.5, y: 0.120238096}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ba055ddf1c638d04cb1dbed4aa093bdd
+      internalID: 38131720
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: runthrow_left_06
+      rect:
+        serializedVersion: 2
+        x: 1680
+        y: 1680
+        width: 840
+        height: 840
+      alignment: 9
+      pivot: {x: 0.5, y: 0.120238096}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 281d0fec74b8bb44395d1cc3238f6475
+      internalID: 924105488
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: runthrow_left_07
+      rect:
+        serializedVersion: 2
+        x: 2520
+        y: 1680
+        width: 840
+        height: 840
+      alignment: 9
+      pivot: {x: 0.5, y: 0.120238096}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 20a3aa8b813225a4a8aafc581ac218ff
+      internalID: -145161487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: runthrow_left_08
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 840
+        width: 840
+        height: 840
+      alignment: 9
+      pivot: {x: 0.5, y: 0.120238096}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c84fd7e4f6d395a4593835ffbe3488f1
+      internalID: -554210767
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: runthrow_left_09
+      rect:
+        serializedVersion: 2
+        x: 840
+        y: 840
+        width: 840
+        height: 840
+      alignment: 9
+      pivot: {x: 0.5, y: 0.120238096}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 83008312502a3374fb23929904d22559
+      internalID: 1382800398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: runthrow_left_10
+      rect:
+        serializedVersion: 2
+        x: 1680
+        y: 840
+        width: 840
+        height: 840
+      alignment: 9
+      pivot: {x: 0.5, y: 0.120238096}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 623043609b525e94daab00569284e11e
+      internalID: -3675166005613305887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: runthrow_left_11
+      rect:
+        serializedVersion: 2
+        x: 2520
+        y: 840
+        width: 840
+        height: 840
+      alignment: 9
+      pivot: {x: 0.5, y: 0.120238096}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1b9d88ced69e04e4e9383c7aca1e880d
+      internalID: -4986302044045705931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: runthrow_left_12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 840
+        height: 840
+      alignment: 9
+      pivot: {x: 0.5, y: 0.120238096}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b40dac0424e0dd44c92eb6eb07f0ea02
+      internalID: -3616958779485742417
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: runthrow_left_13
+      rect:
+        serializedVersion: 2
+        x: 840
+        y: 0
+        width: 840
+        height: 840
+      alignment: 9
+      pivot: {x: 0.5, y: 0.120238096}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e2c26231af3ecbe4191ed495ac04fc20
+      internalID: -818509011290670466
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: runthrow_left_14
+      rect:
+        serializedVersion: 2
+        x: 1680
+        y: 0
+        width: 840
+        height: 840
+      alignment: 9
+      pivot: {x: 0.5, y: 0.120238096}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b050ff41525782a44b24f2ea5cd2f680
+      internalID: -6432556741404260169
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: runthrow_left_15
+      rect:
+        serializedVersion: 2
+        x: 2520
+        y: 0
+        width: 840
+        height: 840
+      alignment: 9
+      pivot: {x: 0.5, y: 0.120238096}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e52e364789bb5d64e96771eed9528cf9
+      internalID: -1826507526620788788
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: c5dd3f18614c94444bd5088c7d245836
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      runthrow_left_00: -1322736256
+      runthrow_left_01: 294784876
+      runthrow_left_02: 1257318196
+      runthrow_left_03: 1006149090
+      runthrow_left_04: 1253538514
+      runthrow_left_05: 38131720
+      runthrow_left_06: 924105488
+      runthrow_left_07: -145161487
+      runthrow_left_08: -554210767
+      runthrow_left_09: 1382800398
+      runthrow_left_10: -3675166005613305887
+      runthrow_left_11: -4986302044045705931
+      runthrow_left_12: -3616958779485742417
+      runthrow_left_13: -818509011290670466
+      runthrow_left_14: -6432556741404260169
+      runthrow_left_15: -1826507526620788788
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+  script: {fileID: 21037, guid: 0000000000000000e000000000000000, type: 0}

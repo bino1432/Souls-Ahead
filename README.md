@@ -1,0 +1,63 @@
+# Souls Ahead
+
+A 2D game made to honor two games I love: **Cuphead** and **Dark Souls**. It combines Cuphead's gameplay with the style of Dark Souls.
+
+![The knight about to throw a lightning spear in the ruined arena](Docs/screenshot.jpg)
+
+> **Status:** early development. You can move and attack in the first arena. There are no enemies or bosses yet.
+
+## What's in the game so far
+
+- **Artorias's Arena:** a hand-drawn style background with moving plants, drifting shadows, light shafts, birds, and eyes that watch from the dark.
+- **The Astora Knight:** runs, crouches, jumps, rolls and dashes, with separate drawings for left and right.
+- **Invincible roll and dash:** nothing can hurt the knight during either move.
+- **Stormthorn Spear:** a lightning spear you can throw while standing, running, crouching or jumping.
+
+## Controls
+
+| Action | Keyboard and mouse | Gamepad (Xbox / PlayStation) |
+|---|---|---|
+| Move | A / D | Left stick or D-pad |
+| Jump (hold to go higher) | W or Space | A / Cross |
+| Crouch | S | Down |
+| Roll (on the ground) | Shift | B / Circle |
+| Dash (in the air, once per jump) | Shift | B / Circle |
+| Throw (hold to keep throwing) | C or left click | X / Square |
+
+Gamepad controls are set up but haven't been tested yet.
+
+## How to open the project
+
+You need [Unity](https://unity.com/download) **6000.7.1f1** and [Git LFS](https://git-lfs.com), which stores the artwork.
+
+1. Clone the project:
+
+   ```
+   git lfs install
+   git clone https://github.com/bino1432/Souls-Ahead.git
+   ```
+
+2. In Unity Hub, choose **Add project from disk** and select the `Souls-Ahead` folder.
+3. Open `Assets/Scenes/SampleScene.unity` and press **Play**.
+
+If the images look broken or empty, run `git lfs pull` inside the folder.
+
+## Project structure
+
+| Folder | Contents |
+|---|---|
+| `Assets/Art/Backgrounds` | Arena layers, materials and prefab |
+| `Assets/Art/Characters` | Character sprite sheets and prefab |
+| `Assets/Art/Weapons` | Weapon sprite sheets and prefab |
+| `Assets/Scenes` | Game scenes |
+| `Assets/Scripts` | Gameplay code |
+| `Assets/Shaders` | The wind effect for plants |
+
+## Made with
+
+- Unity 6 with the Universal Render Pipeline (2D)
+- [Claude](https://claude.com), which helped create the game
+
+## Disclaimer
+
+This is a fan-made project. It is not affiliated with or endorsed by Studio MDHR, FromSoftware or Bandai Namco. Cuphead and Dark Souls belong to their respective owners.

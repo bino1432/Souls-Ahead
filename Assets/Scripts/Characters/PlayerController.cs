@@ -3,14 +3,14 @@ using UnityEngine;
 using UnityEngine.InputSystem;
 
 /// <summary>
-/// The player's knight: runs, jumps, rolls on the ground and dashes in the air.
+/// The player's knight: runs, crouches, jumps, throws, rolls on the ground and dashes in the air.
 /// Speeds are in world units per second (1 unit = 216 artwork pixels).
 /// The transform sits at the feet.
 /// </summary>
-[RequireComponent(typeof(Rigidbody2D))]
+[RequireComponent(typeof(Rigidbody2D), typeof(BoxCollider2D))]
 public class PlayerController : MonoBehaviour
 {
-    enum State { Idle, Run, Air, Land, Roll, Dash }
+    enum State { Idle, Run, Crouch, Stand, Air, Land, Roll, Dash, Throw, RunThrow, CrouchThrow, AirThrow }
 
     [Serializable]
     class Clip
@@ -22,56 +22,79 @@ public class PlayerController : MonoBehaviour
     const int LaunchFrame = 4, LastFallFrame = 17, LandFrame = 18;
     const float LaunchSeconds = 0.09f;
 
+    // Frames of the crouch clip: down first, then a breathing loop. Standing up plays the first ones backwards.
+    const int CrouchLoopFrame = 4, StandFrames = 4;
+
+    // The throws share their timing: these offsets switch between them without losing the weapon.
+    const int RunToStandThrow = 4, RunToAirThrow = 1;
+    const int AirThrowReleasedFrame = 9, LandedThrowFrame = 10;
+    const int StandThrowReleasedFrame = 12, RunThrowReleasedFrame = 8, CrouchThrowReleasedFrame = 9;
+
     // Vertical speed below which each airborne frame gives way to the next, from frame 7 to 16.
-    static readonly float[] AirFrameSpeeds = { 6.9f, 4.2f, 2.1f, 0.55f, -0.9f, -2.3f, -4.2f, -6.5f, -8.8f, -11.1f };
+    static readonly float[] AirFrameSpeeds = { 8f, 4.9f, 2.5f, 0.65f, -1.1f, -2.7f, -4.9f, -7.6f, -10.3f, -12.9f };
 
     const float GroundTolerance = 0.04f, GroundProbeLength = 30f, MinGroundNormalY = 0.7f;
 
     [Header("Run")]
-    [SerializeField] float runSpeed = 3f;
+    [SerializeField] float runSpeed = 4.5f;
     [SerializeField] float groundResponse = 18f;
     [SerializeField] float airResponse = 9f;
 
+    [Header("Crouch")]
+    [SerializeField, Tooltip("Height of the hitbox while crouching.")]
+    float crouchHeight = 1.5f;
+
     [Header("Jump")]
-    [SerializeField] float jumpSpeed = 12.7f;
-    [SerializeField] float gravity = 33.8f;
+    [SerializeField] float jumpSpeed = 14.8f;
+    [SerializeField] float gravity = 46f;
     [SerializeField, Tooltip("Gravity while rising after jump is released, for short hops.")]
-    float releasedGravity = 60f;
+    float releasedGravity = 82f;
     [SerializeField, Tooltip("Seconds a button press is remembered if it comes slightly early.")]
     float inputBuffer = 0.13f;
     [SerializeField, Tooltip("Seconds after leaving the ground when a jump still counts.")]
     float coyoteTime = 0.09f;
 
     [Header("Roll (ground) and dash (air), invincible throughout")]
-    [SerializeField] float rollSpeed = 4.9f;
+    [SerializeField] float rollSpeed = 6.5f;
     [SerializeField] float rollSeconds = 0.75f;
-    [SerializeField] float dashSpeed = 7.6f;
+    [SerializeField] float dashSpeed = 9.5f;
     [SerializeField] float dashSeconds = 0.5f;
+
+    [Header("Throw")]
+    [SerializeField, Min(0.1f), Tooltip("Seconds each throw lasts, which is also the wait between throws. The animation speeds up to match.")]
+    float throwSeconds = 0.48f;
 
     [Header("Animation")]
     [SerializeField, Range(1, 60)] int framesPerSecond = 24;
     [SerializeField, Range(1, 60)] int idleFramesPerSecond = 12;
     [SerializeField] SpriteRenderer body;
     [SerializeField] SpriteRenderer shadow;
-    [SerializeField] Clip idle, run, jump, roll, dash;
+    [SerializeField] Clip idle, run, crouch, jump, roll, dash;
+    [SerializeField] Clip standThrow, runThrow, crouchThrow, airThrow;
 
     [Header("Controls")]
     [SerializeField] InputAction moveAction;
     [SerializeField] InputAction jumpAction;
     [SerializeField] InputAction rollAction;
+    [SerializeField] InputAction crouchAction;
+    [SerializeField] InputAction throwAction;
 
     readonly RaycastHit2D[] hits = new RaycastHit2D[8];
     Rigidbody2D rb;
+    BoxCollider2D box;
+    Vector2 standingSize, standingOffset;
     ContactFilter2D solid;
     State state;
     float stateTime;
-    float jumpPressed, rollPressed, lastGrounded;
+    float jumpPressed, rollPressed, throwPressed, lastGrounded;
     float groundY, verticalSpeed;
     int facing = 1;
     bool canDash = true;
 
     /// <summary>True during the whole roll or dash. Attacks should check this before dealing damage.</summary>
     public bool IsInvincible => state is State.Roll or State.Dash;
+
+    bool IsThrowing => state is State.Throw or State.RunThrow or State.CrouchThrow or State.AirThrow;
 
     void Reset()
     {
@@ -88,11 +111,24 @@ public class PlayerController : MonoBehaviour
         rollAction = new InputAction("Roll", InputActionType.Button);
         rollAction.AddBinding("<Keyboard>/shift");
         rollAction.AddBinding("<Gamepad>/buttonEast");
+
+        crouchAction = new InputAction("Crouch", InputActionType.Button);
+        crouchAction.AddBinding("<Keyboard>/s");
+        crouchAction.AddBinding("<Gamepad>/dpad/down");
+        crouchAction.AddBinding("<Gamepad>/leftStick/down");
+
+        throwAction = new InputAction("Throw", InputActionType.Button);
+        throwAction.AddBinding("<Keyboard>/c");
+        throwAction.AddBinding("<Mouse>/leftButton");
+        throwAction.AddBinding("<Gamepad>/buttonWest");
     }
 
     void Awake()
     {
         rb = GetComponent<Rigidbody2D>();
+        box = GetComponent<BoxCollider2D>();
+        standingSize = box.size;
+        standingOffset = box.offset;
         solid = new ContactFilter2D { useTriggers = false };
         solid.SetLayerMask(Physics2D.GetLayerCollisionMask(gameObject.layer));
         groundY = rb.position.y;
@@ -103,7 +139,9 @@ public class PlayerController : MonoBehaviour
         moveAction.Enable();
         jumpAction.Enable();
         rollAction.Enable();
-        jumpPressed = rollPressed = lastGrounded = float.NegativeInfinity;
+        crouchAction.Enable();
+        throwAction.Enable();
+        jumpPressed = rollPressed = throwPressed = lastGrounded = float.NegativeInfinity;
     }
 
     void OnDisable()
@@ -111,12 +149,15 @@ public class PlayerController : MonoBehaviour
         moveAction.Disable();
         jumpAction.Disable();
         rollAction.Disable();
+        crouchAction.Disable();
+        throwAction.Disable();
     }
 
     void Update()
     {
         if (jumpAction.WasPressedThisFrame()) jumpPressed = Time.time;
         if (rollAction.WasPressedThisFrame()) rollPressed = Time.time;
+        if (throwAction.WasPressedThisFrame()) throwPressed = Time.time;
     }
 
     void FixedUpdate()
@@ -133,11 +174,19 @@ public class PlayerController : MonoBehaviour
         {
             lastGrounded = Time.time;
             canDash = true;
-            if (state == State.Air) Enter(State.Land);
+            if (state == State.Air || (state == State.AirThrow && HasReleased)) Enter(State.Land);
+            else if (state == State.AirThrow) Enter(State.Throw, ThrowTime(standThrow, LandedThrowFrame));
+        }
+
+        if (IsThrowing && grounded && !HasReleased)
+        {
+            // Too early to interrupt the throw: remember the press until the weapon leaves the hand.
+            if (Time.time - rollPressed < inputBuffer) rollPressed = Time.time;
+            if (Time.time - jumpPressed < inputBuffer) jumpPressed = Time.time;
         }
 
         bool rollWanted = Time.time - rollPressed < inputBuffer;
-        if (rollWanted && !IsInvincible && (grounded || canDash))
+        if (rollWanted && !IsInvincible && (grounded ? !IsThrowing || HasReleased : canDash))
         {
             rollPressed = float.NegativeInfinity;
             if (direction != 0) facing = direction;
@@ -145,26 +194,43 @@ public class PlayerController : MonoBehaviour
             Enter(grounded ? State.Roll : State.Dash);
         }
 
+        // Holding the button keeps throwing.
+        bool throwWanted = throwAction.IsPressed() || Time.time - throwPressed < inputBuffer;
+        if (throwWanted && !IsInvincible && !IsThrowing)
+        {
+            throwPressed = float.NegativeInfinity;
+            if (direction != 0) facing = direction;
+            Enter(!grounded ? State.AirThrow
+                : crouchAction.IsPressed() ? State.CrouchThrow
+                : direction != 0 ? State.RunThrow
+                : State.Throw);
+        }
+        if (IsThrowing) ContinueThrow(direction, grounded);
+
         if (state == State.Roll && stateTime >= rollSeconds) Enter(State.Idle);
         if (state == State.Dash && stateTime >= dashSeconds) Enter(State.Air, LaunchSeconds);
 
         if (state == State.Roll) velocity.x = facing * RollSpeedNow();
         else if (state == State.Dash) velocity.x = facing * DashSpeedNow();
+        else if (IsThrowing) velocity.x = Approach(velocity.x, ThrowDirection(direction), grounded, dt);
         else velocity.x = Run(velocity.x, direction, grounded, dt);
 
         bool jumpWanted = Time.time - jumpPressed < inputBuffer && Time.time - lastGrounded < coyoteTime;
-        if (jumpWanted && !IsInvincible)
+        if (jumpWanted && !IsInvincible && (!IsThrowing || state is State.Throw or State.RunThrow || (state == State.CrouchThrow && HasReleased)))
         {
             jumpPressed = lastGrounded = float.NegativeInfinity;
             velocity.y = jumpSpeed;
             grounded = false;
-            Enter(State.Air);
+            if (state == State.RunThrow) Enter(State.AirThrow, ThrowTime(airThrow, ThrowFrame(stateTime) + RunToAirThrow));
+            else if (state == State.Throw) Enter(State.AirThrow, ThrowTime(airThrow, ThrowFrame(stateTime) + RunToAirThrow - RunToStandThrow));
+            else Enter(State.Air);
         }
         else if (state == State.Dash || grounded) velocity.y = 0f;
         else velocity.y -= (velocity.y > 0f && !jumpAction.IsPressed() ? releasedGravity : gravity) * dt;
 
         rb.linearVelocity = velocity;
         verticalSpeed = velocity.y;
+        SetHitboxHeight(state is State.Crouch or State.CrouchThrow ? crouchHeight : standingSize.y);
     }
 
     float Run(float speed, int direction, bool grounded, float dt)
@@ -176,12 +242,88 @@ public class PlayerController : MonoBehaviour
             // Skip the launch frames when falling off a ledge or out of a roll.
             if (state != State.Air) Enter(State.Air, LaunchSeconds);
         }
-        else if (state != State.Land || direction != 0 || stateTime > (jump.right.Length - LandFrame) / (float)framesPerSecond)
+        else if (crouchAction.IsPressed())
         {
-            Enter(direction != 0 ? State.Run : State.Idle);
+            // Crouching holds position; left and right only turn the knight.
+            Enter(State.Crouch);
+            direction = 0;
         }
+        else if (direction != 0) Enter(State.Run);
+        else if (state == State.Crouch) Enter(State.Stand);
+        else if (!IsFinishing()) Enter(State.Idle);
 
+        return Approach(speed, direction, grounded, dt);
+    }
+
+    float Approach(float speed, int direction, bool grounded, float dt)
+    {
         return Mathf.Lerp(speed, direction * runSpeed, 1f - Mathf.Exp(-(grounded ? groundResponse : airResponse) * dt));
+    }
+
+    void ContinueThrow(int direction, bool grounded)
+    {
+        // On the ground the knight can start, stop or turn at any time: same moment of the matching throw.
+        if (direction != 0 && (state is State.Throw or State.RunThrow)) facing = direction;
+        if (state == State.Throw && direction != 0) Enter(State.RunThrow, ThrowTime(runThrow, ThrowFrame(stateTime) - RunToStandThrow));
+        else if (state == State.RunThrow && direction == 0) Enter(State.Throw, ThrowTime(standThrow, ThrowFrame(stateTime) + RunToStandThrow));
+
+        if (!grounded && state != State.AirThrow) Enter(State.Air, LaunchSeconds);
+        else if (stateTime >= throwSeconds)
+        {
+            if (state == State.AirThrow) Enter(State.Air, LaunchSeconds);
+            else if (state == State.RunThrow) Enter(State.Run);
+            else if (state == State.Throw) Enter(State.Idle);
+            else if (crouchAction.IsPressed()) Enter(State.Crouch, Seconds(CrouchLoopFrame));
+            else Enter(State.Stand);
+        }
+    }
+
+    // The knight keeps running, drifts in the air, and stands still for the other throws.
+    int ThrowDirection(int direction)
+    {
+        return state == State.RunThrow ? facing : state == State.AirThrow ? direction : 0;
+    }
+
+    Clip ThrowClip()
+    {
+        return state switch
+        {
+            State.RunThrow => runThrow,
+            State.CrouchThrow => crouchThrow,
+            State.AirThrow => airThrow,
+            _ => standThrow
+        };
+    }
+
+    // Every throw lasts throwSeconds, whatever its number of frames. These convert between time and frames.
+    float ThrowFrame(float time) => time / throwSeconds * ThrowClip().right.Length;
+
+    float ThrowTime(Clip clip, float frame) => Mathf.Max(0f, frame) / clip.right.Length * throwSeconds;
+
+    /// <summary>True once the weapon has left the hand in the current throw.</summary>
+    bool HasReleased => ThrowFrame(stateTime) >= state switch
+    {
+        State.RunThrow => RunThrowReleasedFrame,
+        State.CrouchThrow => CrouchThrowReleasedFrame,
+        State.AirThrow => AirThrowReleasedFrame,
+        _ => StandThrowReleasedFrame
+    };
+
+    float Seconds(int frames) => frames / (float)framesPerSecond;
+
+    /// <summary>True while a landing or standing-up animation still has frames to show.</summary>
+    bool IsFinishing()
+    {
+        int frames = state == State.Land ? jump.right.Length - LandFrame : state == State.Stand ? StandFrames : 0;
+        return stateTime < Seconds(frames);
+    }
+
+    // Keeps the feet in place.
+    void SetHitboxHeight(float height)
+    {
+        if (Mathf.Approximately(box.size.y, height)) return;
+        box.size = new Vector2(standingSize.x, height);
+        box.offset = new Vector2(standingOffset.x, standingOffset.y - (standingSize.y - height) / 2f);
     }
 
     // Slow push off, fast tumble, slow stand up.
@@ -228,12 +370,22 @@ public class PlayerController : MonoBehaviour
         {
             case State.Idle: Show(idle, (int)(time * idleFramesPerSecond) % idle.right.Length); break;
             case State.Run: Show(run, frame % run.right.Length); break;
+            case State.Crouch: Show(crouch, CrouchFrame(time, frame)); break;
+            case State.Stand: Show(crouch, Mathf.Max(0, StandFrames - 1 - frame)); break;
             case State.Roll: Show(roll, frame); break;
             case State.Dash: Show(dash, frame); break;
             case State.Land: Show(jump, LandFrame + frame); break;
             case State.Air: Show(jump, AirFrame(time, frame)); break;
+            default: Show(ThrowClip(), (int)ThrowFrame(time)); break;
         }
         PlaceShadow();
+    }
+
+    int CrouchFrame(float time, int frame)
+    {
+        if (frame < CrouchLoopFrame) return frame;
+        float loopTime = time - Seconds(CrouchLoopFrame);
+        return CrouchLoopFrame + (int)(loopTime * idleFramesPerSecond) % (crouch.right.Length - CrouchLoopFrame);
     }
 
     int AirFrame(float time, int frame)
