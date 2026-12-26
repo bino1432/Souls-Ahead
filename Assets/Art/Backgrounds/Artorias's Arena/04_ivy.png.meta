@@ -1,0 +1,1017 @@
+fileFormatVersion: 2
+guid: d69f7136a37eb714d9f4b814e25a521f
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3275861861644097093
+    second: 04_ivy_0
+  - first:
+      213: 2300837867695256269
+    second: 04_ivy_1
+  - first:
+      213: -8400269020390308461
+    second: 04_ivy_2
+  - first:
+      213: -274125098653840812
+    second: 04_ivy_3
+  - first:
+      213: -2818087778288269516
+    second: 04_ivy_4
+  - first:
+      213: -8687960985140463954
+    second: 04_ivy_5
+  - first:
+      213: 1791892686671378927
+    second: 04_ivy_6
+  - first:
+      213: -825926981586489644
+    second: 04_ivy_7
+  - first:
+      213: -6556428602231778240
+    second: 04_ivy_8
+  - first:
+      213: 7094218892925933335
+    second: 04_ivy_9
+  - first:
+      213: 8133529665847215869
+    second: 04_ivy_10
+  - first:
+      213: -4028729385957206378
+    second: 04_ivy_11
+  - first:
+      213: -2783959353485884900
+    second: 04_ivy_12
+  - first:
+      213: -1269547136574325282
+    second: 04_ivy_13
+  - first:
+      213: 1567479855408957562
+    second: 04_ivy_14
+  - first:
+      213: -6104552546187058828
+    second: 04_ivy_15
+  - first:
+      213: 4960277108388059213
+    second: 04_ivy_16
+  - first:
+      213: -4563415444163853152
+    second: 04_ivy_17
+  - first:
+      213: 1771326262718436961
+    second: 04_ivy_18
+  - first:
+      213: -2438983491101563308
+    second: 04_ivy_19
+  - first:
+      213: -1621886229055483113
+    second: 04_ivy_20
+  - first:
+      213: -3892483276689748257
+    second: 04_ivy_21
+  - first:
+      213: -767995886718055320
+    second: 04_ivy_22
+  - first:
+      213: -7722771217771248309
+    second: 04_ivy_23
+  - first:
+      213: 1046887808604674477
+    second: 04_ivy_24
+  - first:
+      213: 5260688146041180131
+    second: 04_ivy_25
+  - first:
+      213: 5135028999860430670
+    second: 04_ivy_26
+  - first:
+      213: -1204662821056896809
+    second: 04_ivy_27
+  - first:
+      213: 2178146571108262763
+    second: 04_ivy_28
+  - first:
+      213: -7684339288239018581
+    second: 04_ivy_29
+  - first:
+      213: -2774583657514268680
+    second: 04_ivy_30
+  - first:
+      213: -7055334427446643251
+    second: 04_ivy_31
+  - first:
+      213: 7051799902323209373
+    second: 04_ivy_32
+  - first:
+      213: 3494445410872529835
+    second: 04_ivy_33
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 216
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: 04_ivy_0
+      rect:
+        serializedVersion: 2
+        x: 566
+        y: 2112
+        width: 249
+        height: 192
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb9247b3efcc982d0800000000000000
+      internalID: -3275861861644097093
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_ivy_1
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1478
+        width: 115
+        height: 581
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc23ebda9d73eef10800000000000000
+      internalID: 2300837867695256269
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_ivy_2
+      rect:
+        serializedVersion: 2
+        x: 3726
+        y: 1508
+        width: 319
+        height: 508
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 395caed15df3c6b80800000000000000
+      internalID: -8400269020390308461
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_ivy_3
+      rect:
+        serializedVersion: 2
+        x: 4074
+        y: 1992
+        width: 22
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45a08b6dcac123cf0800000000000000
+      internalID: -274125098653840812
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_ivy_4
+      rect:
+        serializedVersion: 2
+        x: 269
+        y: 1493
+        width: 197
+        height: 458
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4370245b81424e8d0800000000000000
+      internalID: -2818087778288269516
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_ivy_5
+      rect:
+        serializedVersion: 2
+        x: 583
+        y: 1507
+        width: 59
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea6ff3ac3892e6780800000000000000
+      internalID: -8687960985140463954
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_ivy_6
+      rect:
+        serializedVersion: 2
+        x: 584
+        y: 1305
+        width: 325
+        height: 549
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe9faa897e41ed810800000000000000
+      internalID: 1791892686671378927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_ivy_7
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 1489
+        width: 276
+        height: 297
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4de602449c7b984f0800000000000000
+      internalID: -825926981586489644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_ivy_8
+      rect:
+        serializedVersion: 2
+        x: 2506
+        y: 1538
+        width: 185
+        height: 186
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04493c87ce2e205a0800000000000000
+      internalID: -6556428602231778240
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_ivy_9
+      rect:
+        serializedVersion: 2
+        x: 2600
+        y: 1454
+        width: 75
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71717bf0f7ab37260800000000000000
+      internalID: 7094218892925933335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_ivy_10
+      rect:
+        serializedVersion: 2
+        x: 2942
+        y: 1463
+        width: 176
+        height: 322
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df6cce6432a10e070800000000000000
+      internalID: 8133529665847215869
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_ivy_11
+      rect:
+        serializedVersion: 2
+        x: 3300
+        y: 1538
+        width: 305
+        height: 340
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 696d7d5f7f31718c0800000000000000
+      internalID: -4028729385957206378
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_ivy_12
+      rect:
+        serializedVersion: 2
+        x: 1016
+        y: 1482
+        width: 58
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c120952d7b36d59d0800000000000000
+      internalID: -2783959353485884900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_ivy_13
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1383
+        width: 20
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: edd7fda0b99a16ee0800000000000000
+      internalID: -1269547136574325282
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_ivy_14
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 1406
+        width: 68
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a784b36af9ec0c510800000000000000
+      internalID: 1567479855408957562
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_ivy_15
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1363
+        width: 39
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47160d37dc5484ba0800000000000000
+      internalID: -6104552546187058828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_ivy_16
+      rect:
+        serializedVersion: 2
+        x: 382
+        y: 1057
+        width: 151
+        height: 178
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d48d8f8dfb176d440800000000000000
+      internalID: 4960277108388059213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_ivy_17
+      rect:
+        serializedVersion: 2
+        x: 552
+        y: 999
+        width: 218
+        height: 237
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a40510e4dd7ba0c0800000000000000
+      internalID: -4563415444163853152
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_ivy_18
+      rect:
+        serializedVersion: 2
+        x: 1085
+        y: 716
+        width: 214
+        height: 472
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16617aed9d3059810800000000000000
+      internalID: 1771326262718436961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_ivy_19
+      rect:
+        serializedVersion: 2
+        x: 1627
+        y: 1072
+        width: 158
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45669d7ef6df62ed0800000000000000
+      internalID: -2438983491101563308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_ivy_20
+      rect:
+        serializedVersion: 2
+        x: 1709
+        y: 835
+        width: 871
+        height: 440
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 713dc0b5117ed79e0800000000000000
+      internalID: -1621886229055483113
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_ivy_21
+      rect:
+        serializedVersion: 2
+        x: 3109
+        y: 901
+        width: 272
+        height: 323
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fde42c6451f1bf9c0800000000000000
+      internalID: -3892483276689748257
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_ivy_22
+      rect:
+        serializedVersion: 2
+        x: 3372
+        y: 970
+        width: 115
+        height: 237
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86c853f5fc78755f0800000000000000
+      internalID: -767995886718055320
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_ivy_23
+      rect:
+        serializedVersion: 2
+        x: 3536
+        y: 940
+        width: 161
+        height: 284
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4542239e7433d490800000000000000
+      internalID: -7722771217771248309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_ivy_24
+      rect:
+        serializedVersion: 2
+        x: 4037
+        y: 1045
+        width: 59
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da9919f4aea478e00800000000000000
+      internalID: 1046887808604674477
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_ivy_25
+      rect:
+        serializedVersion: 2
+        x: 4047
+        y: 1147
+        width: 49
+        height: 133
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ef84ea1ff7b10940800000000000000
+      internalID: 5260688146041180131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_ivy_26
+      rect:
+        serializedVersion: 2
+        x: 456
+        y: 996
+        width: 51
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e47a2083ba9434740800000000000000
+      internalID: 5135028999860430670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_ivy_27
+      rect:
+        serializedVersion: 2
+        x: 477
+        y: 960
+        width: 65
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d0a8ccfb8d284fe0800000000000000
+      internalID: -1204662821056896809
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_ivy_28
+      rect:
+        serializedVersion: 2
+        x: 4075
+        y: 965
+        width: 21
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b63a4af14c45a3e10800000000000000
+      internalID: 2178146571108262763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_ivy_29
+      rect:
+        serializedVersion: 2
+        x: 3376
+        y: 878
+        width: 55
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bad6fe6712ebb5590800000000000000
+      internalID: -7684339288239018581
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_ivy_30
+      rect:
+        serializedVersion: 2
+        x: 3411
+        y: 921
+        width: 43
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f702462dd2be79d0800000000000000
+      internalID: -2774583657514268680
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_ivy_31
+      rect:
+        serializedVersion: 2
+        x: 3593
+        y: 893
+        width: 51
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc5757018ba661e90800000000000000
+      internalID: -7055334427446643251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_ivy_32
+      rect:
+        serializedVersion: 2
+        x: 3184
+        y: 806
+        width: 59
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d94fb1d26a60dd160800000000000000
+      internalID: 7051799902323209373
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_ivy_33
+      rect:
+        serializedVersion: 2
+        x: 3554
+        y: 853
+        width: 61
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba31d0a3693ce7030800000000000000
+      internalID: 3494445410872529835
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      04_ivy_0: -3275861861644097093
+      04_ivy_1: 2300837867695256269
+      04_ivy_10: 8133529665847215869
+      04_ivy_11: -4028729385957206378
+      04_ivy_12: -2783959353485884900
+      04_ivy_13: -1269547136574325282
+      04_ivy_14: 1567479855408957562
+      04_ivy_15: -6104552546187058828
+      04_ivy_16: 4960277108388059213
+      04_ivy_17: -4563415444163853152
+      04_ivy_18: 1771326262718436961
+      04_ivy_19: -2438983491101563308
+      04_ivy_2: -8400269020390308461
+      04_ivy_20: -1621886229055483113
+      04_ivy_21: -3892483276689748257
+      04_ivy_22: -767995886718055320
+      04_ivy_23: -7722771217771248309
+      04_ivy_24: 1046887808604674477
+      04_ivy_25: 5260688146041180131
+      04_ivy_26: 5135028999860430670
+      04_ivy_27: -1204662821056896809
+      04_ivy_28: 2178146571108262763
+      04_ivy_29: -7684339288239018581
+      04_ivy_3: -274125098653840812
+      04_ivy_30: -2774583657514268680
+      04_ivy_31: -7055334427446643251
+      04_ivy_32: 7051799902323209373
+      04_ivy_33: 3494445410872529835
+      04_ivy_4: -2818087778288269516
+      04_ivy_5: -8687960985140463954
+      04_ivy_6: 1791892686671378927
+      04_ivy_7: -825926981586489644
+      04_ivy_8: -6556428602231778240
+      04_ivy_9: 7094218892925933335
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+  script: {fileID: 21037, guid: 0000000000000000e000000000000000, type: 0}
