@@ -86,6 +86,7 @@ public class PlayerController : MonoBehaviour
     Rigidbody2D rb;
     BoxCollider2D box;
     FightIntro intro;
+    PlayerHealth health;
     Vector2 standingSize, standingOffset;
     ContactFilter2D solid;
     State state;
@@ -98,9 +99,10 @@ public class PlayerController : MonoBehaviour
     /// <summary>True during the whole roll or dash. Attacks should check this before dealing damage.</summary>
     public bool IsInvincible => state is State.Roll or State.Dash;
 
-    // The controls do nothing until the introductions end.
-    bool CrouchHeld => FightIntro.FightStarted && crouchAction.IsPressed();
-    bool ThrowHeld => FightIntro.FightStarted && throwAction.IsPressed();
+    // The controls do nothing until the introductions end, or after losing the last life.
+    bool HasControl => FightIntro.FightStarted && (health == null || !health.IsDead);
+    bool CrouchHeld => HasControl && crouchAction.IsPressed();
+    bool ThrowHeld => HasControl && throwAction.IsPressed();
 
     bool IsThrowing => state is State.Throw or State.RunThrow or State.CrouchThrow or State.AirThrow;
 
@@ -136,6 +138,7 @@ public class PlayerController : MonoBehaviour
         rb = GetComponent<Rigidbody2D>();
         box = GetComponent<BoxCollider2D>();
         intro = GetComponent<FightIntro>();
+        health = GetComponent<PlayerHealth>();
         standingSize = box.size;
         standingOffset = box.offset;
         solid = new ContactFilter2D { useTriggers = false };
@@ -164,7 +167,7 @@ public class PlayerController : MonoBehaviour
 
     void Update()
     {
-        if (!FightIntro.FightStarted) return;
+        if (!HasControl) return;
         if (jumpAction.WasPressedThisFrame()) jumpPressed = Time.time;
         if (rollAction.WasPressedThisFrame()) rollPressed = Time.time;
         if (throwAction.WasPressedThisFrame()) throwPressed = Time.time;
@@ -177,7 +180,7 @@ public class PlayerController : MonoBehaviour
         stateTime = intro != null && intro.IsPlaying ? 0f : stateTime + dt;
 
         Vector2 velocity = rb.linearVelocity;
-        float input = FightIntro.FightStarted ? moveAction.ReadValue<float>() : 0f;
+        float input = HasControl ? moveAction.ReadValue<float>() : 0f;
         int direction = Mathf.Abs(input) < 0.3f ? 0 : (int)Mathf.Sign(input);
 
         bool grounded = FindGround() && velocity.y <= 0.01f;

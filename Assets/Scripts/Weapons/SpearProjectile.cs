@@ -6,6 +6,7 @@ public class SpearProjectile : MonoBehaviour
 {
     public Sprite[] flySprites;            // stormthorn_fly, 6 sprites
     public Sprite[] impactSprites;         // stormthorn_impact, 8 sprites
+    public int damage = 1;
     public float speed = 18f;              // units per second
     public float lifetime = 3f;
     public float framesPerSecond = 24f;
@@ -55,6 +56,6 @@ public class SpearProjectile : MonoBehaviour
         // Burst on the side of the target that faces the thrower.
         rb.interpolation = RigidbodyInterpolation2D.None;
         transform.position = other.ClosestPoint(new Vector2(throwerX, rb.position.y));
-        // Deal damage to "other" here.
+        if (other.TryGetComponent(out BossHealth boss)) boss.TakeDamage(damage);
     }
 }

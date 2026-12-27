@@ -4,13 +4,15 @@ A 2D game made to honor two games I love: **Cuphead** and **Dark Souls**. It com
 
 ![The knight about to throw a lightning spear in the ruined arena](Docs/screenshot.jpg)
 
-> **Status:** early development. You can move and attack in the first arena. There are no enemies or bosses yet.
+> **Status:** early development. The first boss fight is playable from start to finish.
 
 ## What's in the game so far
 
 - **Artorias's Arena:** a hand-drawn style background with moving plants, drifting shadows, light shafts, birds, and eyes that watch from the dark.
 - **The Astora Knight:** runs, crouches, jumps, rolls and dashes, with separate drawings for left and right.
-- **Fight introduction:** the knight absorbs a light into his chest before the fight starts. Bosses can have their own introduction too.
+- **First boss, the fallen knight Artorias:** three phases with eight attacks, a transformation between phases, and a defeat animation.
+- **Fight introductions:** the knight and the boss each play theirs, and the fight starts when both end.
+- **Lives:** you have three. Lose them all and the fight starts again.
 - **Invincible roll and dash:** nothing can hurt the knight during either move.
 - **Stormthorn Spear:** a lightning spear you can throw while standing, running, crouching or jumping.
 
@@ -48,11 +50,13 @@ If the images look broken or empty, run `git lfs pull` inside the folder.
 | Folder | Contents |
 |---|---|
 | `Assets/Art/Backgrounds` | Arena layers, materials and prefab |
+| `Assets/Art/Bosses` | Boss images, sprite atlases, animations and prefabs |
 | `Assets/Art/Characters` | Character sprite sheets and prefab |
 | `Assets/Art/Weapons` | Weapon sprite sheets and prefab |
 | `Assets/Scenes` | Game scenes |
 | `Assets/Scripts` | Gameplay code |
 | `Assets/Shaders` | The wind effect for plants |
+| `Assets/UI` | On-screen display |
 
 ## Made with
 

@@ -106,6 +106,7 @@ GameObject:
   - component: {fileID: 3110860095093920181}
   - component: {fileID: 8489312997226105831}
   - component: {fileID: 6793466397538122509}
+  - component: {fileID: 762038680795746732}
   m_Layer: 0
   m_Name: Astora Knight
   m_TagString: Player
@@ -1025,6 +1026,23 @@ MonoBehaviour:
   - {fileID: -8851693851294726823, guid: 6588d08a0e3b4a841adb71583728bb93, type: 3}
   - {fileID: 4196135834925735632, guid: 6588d08a0e3b4a841adb71583728bb93, type: 3}
   - {fileID: -4170369387212201265, guid: 6588d08a0e3b4a841adb71583728bb93, type: 3}
+--- !u!114 &762038680795746732
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4121241270067220989}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5ccbb16a18566f9458130515265538eb, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerHealth
+  lives: 3
+  safeSeconds: 1.5
+  restartSeconds: 3
+  body: {fileID: 113817896573476328}
+  shadow: {fileID: 2292830286362035320}
 --- !u!1 &4228282967514369873
 GameObject:
   m_ObjectHideFlags: 0

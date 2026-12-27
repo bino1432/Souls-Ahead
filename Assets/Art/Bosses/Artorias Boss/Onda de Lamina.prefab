@@ -1,0 +1,133 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &3224275594512524610
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 6078466340316899949}
+  - component: {fileID: 3082805897466280143}
+  - component: {fileID: 5892032000837593396}
+  m_Layer: 0
+  m_Name: Onda de Lamina
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &6078466340316899949
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3224275594512524610}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!212 &3082805897466280143
+SpriteRenderer:
+  serializedVersion: 3
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3224275594512524610}
+  m_Enabled: 1
+  m_CastShadows: 0
+  m_ReceiveShadows: 0
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 0
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 0
+  m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
+  m_ForceMeshLod: -1
+  m_MeshLodSelectionBias: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 2100000, guid: 9dfc825aed78fcd4ba02077103263b40, type: 2}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 0
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_GlobalIlluminationMeshLod: 0
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 4
+  m_MaskInteraction: 0
+  m_Sprite: {fileID: 21300000, guid: b32ce2500ba84c9489ddccd65865b413, type: 3}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_FlipX: 0
+  m_FlipY: 0
+  m_DrawMode: 0
+  m_Size: {x: 2.5925925, y: 3.5185184}
+  m_AdaptiveModeThreshold: 0.5
+  m_SpriteTileMode: 0
+  m_WasSpriteAssigned: 1
+  m_SpriteSortPoint: 0
+  m_BlendShapeWeights: []
+--- !u!114 &5892032000837593396
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3224275594512524610}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3225e2e437b27894996f010c61c361cf, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::BossWave
+  framesPerSecond: 24
+  hitbox:
+    serializedVersion: 2
+    x: -0.6944444
+    y: -1.3425926
+    width: 1.0185186
+    height: 2.6851852
+  flyFrames:
+  - {fileID: 21300000, guid: b32ce2500ba84c9489ddccd65865b413, type: 3}
+  - {fileID: 21300000, guid: bc96fcf36a7eeda49babda384ab1dbc2, type: 3}
+  - {fileID: 21300000, guid: be46844f7a039244997da2f401dcc63f, type: 3}
+  - {fileID: 21300000, guid: 0ba157fbb0c8a6744ac16b1d0f9fffa1, type: 3}
+  - {fileID: 21300000, guid: 22505f8009218a043b59a377a919e324, type: 3}
+  - {fileID: 21300000, guid: e4dec718a704cc847b903dd32deeed17, type: 3}
+  - {fileID: 21300000, guid: 7d5d8bac92569204db96a417650c0b5b, type: 3}
+  - {fileID: 21300000, guid: ba4034a0910005c43b58d1713cf63bc7, type: 3}
+  vanishFrames:
+  - {fileID: 21300000, guid: af5d45aa8c3cfb843b39b4c91b148e30, type: 3}
+  - {fileID: 21300000, guid: 8474bcd3e0052e940a66525c6acd8a9b, type: 3}
+  - {fileID: 21300000, guid: 257e04e257894f2458cc93b619828d4c, type: 3}
+  - {fileID: 21300000, guid: 1f8a243de3c88c34f93670024a133ef2, type: 3}
+  - {fileID: 21300000, guid: d7c0e4708ffacd64188e88c2523776c3, type: 3}
+  - {fileID: 21300000, guid: 8de1bf444650af9488d96338cd157dc1, type: 3}
+  - {fileID: 21300000, guid: d211750e15b77fb4fbe7552c3242da45, type: 3}
+  - {fileID: 21300000, guid: b95316e7695e1c248a9ab611f25f7c78, type: 3}
+  speed: 8
