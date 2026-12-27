@@ -1,0 +1,1371 @@
+fileFormatVersion: 2
+guid: 6588d08a0e3b4a841adb71583728bb93
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2578496797207009923
+    second: absorb_light_right_0
+  - first:
+      213: 6958375996617763393
+    second: absorb_light_right_1
+  - first:
+      213: -6992922557287154250
+    second: absorb_light_right_2
+  - first:
+      213: -2780875064487362483
+    second: absorb_light_right_3
+  - first:
+      213: -7368341877721254489
+    second: absorb_light_right_4
+  - first:
+      213: -6248004052627916404
+    second: absorb_light_right_5
+  - first:
+      213: 2109319297437984080
+    second: absorb_light_right_6
+  - first:
+      213: 1521076567906805250
+    second: absorb_light_right_7
+  - first:
+      213: 7384488818899593556
+    second: absorb_light_right_8
+  - first:
+      213: 4721131215945128460
+    second: absorb_light_right_9
+  - first:
+      213: 7038724225627088728
+    second: absorb_light_right_10
+  - first:
+      213: 3191880009616930398
+    second: absorb_light_right_11
+  - first:
+      213: 2781152290678897079
+    second: absorb_light_right_12
+  - first:
+      213: -8918486372746023222
+    second: absorb_light_right_13
+  - first:
+      213: 7995183444983260763
+    second: absorb_light_right_14
+  - first:
+      213: -8488541849341052309
+    second: absorb_light_right_15
+  - first:
+      213: -5398973480222157865
+    second: absorb_light_right_16
+  - first:
+      213: -2000687227533756120
+    second: absorb_light_right_17
+  - first:
+      213: -5065279276952693128
+    second: absorb_light_right_18
+  - first:
+      213: 5073816997590570883
+    second: absorb_light_right_19
+  - first:
+      213: -3816405345187820639
+    second: absorb_light_right_20
+  - first:
+      213: -7453906706676418064
+    second: absorb_light_right_21
+  - first:
+      213: -4875582445325895301
+    second: absorb_light_right_22
+  - first:
+      213: -2191053218445906760
+    second: absorb_light_right_23
+  - first:
+      213: -3237640267527902024
+    second: absorb_light_right_24
+  - first:
+      213: -6400801960649966232
+    second: absorb_light_right_25
+  - first:
+      213: 8013716819639832894
+    second: absorb_light_right_26
+  - first:
+      213: -6841132994891673642
+    second: absorb_light_right_27
+  - first:
+      213: -1139227349209939023
+    second: absorb_light_right_28
+  - first:
+      213: 7390334757811149890
+    second: absorb_light_right_29
+  - first:
+      213: 4484556278197867287
+    second: absorb_light_right_30
+  - first:
+      213: -1286155451324936666
+    second: absorb_light_right_31
+  - first:
+      213: 824958446321303809
+    second: absorb_light_right_32
+  - first:
+      213: 7407152307110640098
+    second: absorb_light_right_33
+  - first:
+      213: 2127660531716637393
+    second: absorb_light_right_34
+  - first:
+      213: 3752989588783107805
+    second: absorb_light_right_35
+  - first:
+      213: -3991335040960444190
+    second: absorb_light_right_36
+  - first:
+      213: -7181010239054823283
+    second: absorb_light_right_37
+  - first:
+      213: -1268114956588678786
+    second: absorb_light_right_38
+  - first:
+      213: -875907145971866471
+    second: absorb_light_right_39
+  - first:
+      213: 2532903279830070204
+    second: absorb_light_right_40
+  - first:
+      213: 5005468002162787679
+    second: absorb_light_right_41
+  - first:
+      213: -277609534269486267
+    second: absorb_light_right_42
+  - first:
+      213: -8851693851294726823
+    second: absorb_light_right_43
+  - first:
+      213: 4196135834925735632
+    second: absorb_light_right_44
+  - first:
+      213: -4170369387212201265
+    second: absorb_light_right_45
+  - first:
+      213: 251878735725307120
+    second: absorb_light_right_46
+  - first:
+      213: 8417783963848653121
+    second: absorb_light_right_47
+  - first:
+      213: 5706446249253244093
+    second: absorb_light_right_48
+  - first:
+      213: -1209208304200902259
+    second: absorb_light_right_49
+  - first:
+      213: 7769185038874747528
+    second: absorb_light_right_50
+  - first:
+      213: -816394446227476668
+    second: absorb_light_right_51
+  - first:
+      213: -2990165350001209272
+    second: absorb_light_right_52
+  - first:
+      213: 4861364743237603503
+    second: absorb_light_right_53
+  - first:
+      213: 8455098284043793832
+    second: absorb_light_right_54
+  - first:
+      213: 267432812368572331
+    second: absorb_light_right_55
+  - first:
+      213: 6771397973911139111
+    second: absorb_light_right_56
+  - first:
+      213: 6373558535334958749
+    second: absorb_light_right_57
+  - first:
+      213: 8523963736841428969
+    second: absorb_light_right_58
+  - first:
+      213: 5031303879527840363
+    second: absorb_light_right_59
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 216
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: absorb_light_right_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 4200
+        width: 840
+        height: 840
+      alignment: 9
+      pivot: {x: 0.5, y: 0.120238096}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e3b45375b71636140b323623085000e4
+      internalID: 503525621
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: absorb_light_right_01
+      rect:
+        serializedVersion: 2
+        x: 840
+        y: 4200
+        width: 840
+        height: 840
+      alignment: 9
+      pivot: {x: 0.5, y: 0.120238096}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3b7128baac2fbc443833b7bdfb19d326
+      internalID: 1611211981
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: absorb_light_right_02
+      rect:
+        serializedVersion: 2
+        x: 1680
+        y: 4200
+        width: 840
+        height: 840
+      alignment: 9
+      pivot: {x: 0.5, y: 0.120238096}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7bd0d1356fa7ccf449962bfb4076a0c7
+      internalID: -1487013331
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: absorb_light_right_03
+      rect:
+        serializedVersion: 2
+        x: 2520
+        y: 4200
+        width: 840
+        height: 840
+      alignment: 9
+      pivot: {x: 0.5, y: 0.120238096}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 74a8acfc42bb93d43b920286b1ea2185
+      internalID: -740529381
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: absorb_light_right_04
+      rect:
+        serializedVersion: 2
+        x: 3360
+        y: 4200
+        width: 840
+        height: 840
+      alignment: 9
+      pivot: {x: 0.5, y: 0.120238096}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f9b90242e7ed3c948a1fb4debecb9d07
+      internalID: -141178170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: absorb_light_right_05
+      rect:
+        serializedVersion: 2
+        x: 4200
+        y: 4200
+        width: 840
+        height: 840
+      alignment: 9
+      pivot: {x: 0.5, y: 0.120238096}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1398dc93d82e70f43b3f4518e23908e5
+      internalID: -1405346935
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: absorb_light_right_06
+      rect:
+        serializedVersion: 2
+        x: 5040
+        y: 4200
+        width: 840
+        height: 840
+      alignment: 9
+      pivot: {x: 0.5, y: 0.120238096}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0ef2abdae5952e144925e9def25c8d40
+      internalID: 148016165
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: absorb_light_right_07
+      rect:
+        serializedVersion: 2
+        x: 5880
+        y: 4200
+        width: 840
+        height: 840
+      alignment: 9
+      pivot: {x: 0.5, y: 0.120238096}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 96a5e2ed6f1ff5247941e4559c792d23
+      internalID: 1642110553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: absorb_light_right_08
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 3360
+        width: 840
+        height: 840
+      alignment: 9
+      pivot: {x: 0.5, y: 0.120238096}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e176f849b6ab04943945096ccd1e069d
+      internalID: 470553486
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: absorb_light_right_09
+      rect:
+        serializedVersion: 2
+        x: 840
+        y: 3360
+        width: 840
+        height: 840
+      alignment: 9
+      pivot: {x: 0.5, y: 0.120238096}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6f1352d747f7bd34c88472e29a15b103
+      internalID: -802841569
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: absorb_light_right_10
+      rect:
+        serializedVersion: 2
+        x: 1680
+        y: 3360
+        width: 840
+        height: 840
+      alignment: 9
+      pivot: {x: 0.5, y: 0.120238096}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1251f8c725025c241afc0ce9a63687d4
+      internalID: 7038724225627088728
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: absorb_light_right_11
+      rect:
+        serializedVersion: 2
+        x: 2520
+        y: 3360
+        width: 840
+        height: 840
+      alignment: 9
+      pivot: {x: 0.5, y: 0.120238096}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c3c35d88ae0aca84b8923254e85404bc
+      internalID: 3191880009616930398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: absorb_light_right_12
+      rect:
+        serializedVersion: 2
+        x: 3360
+        y: 3360
+        width: 840
+        height: 840
+      alignment: 9
+      pivot: {x: 0.5, y: 0.120238096}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7606061a327595b4e86ec8eb9835f118
+      internalID: 2781152290678897079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: absorb_light_right_13
+      rect:
+        serializedVersion: 2
+        x: 4200
+        y: 3360
+        width: 840
+        height: 840
+      alignment: 9
+      pivot: {x: 0.5, y: 0.120238096}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 541de7ae8793aaa42a07b0e3c87e374d
+      internalID: -8918486372746023222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: absorb_light_right_14
+      rect:
+        serializedVersion: 2
+        x: 5040
+        y: 3360
+        width: 840
+        height: 840
+      alignment: 9
+      pivot: {x: 0.5, y: 0.120238096}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3cc4835482c00d54c876c77bab127a57
+      internalID: 7995183444983260763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: absorb_light_right_15
+      rect:
+        serializedVersion: 2
+        x: 5880
+        y: 3360
+        width: 840
+        height: 840
+      alignment: 9
+      pivot: {x: 0.5, y: 0.120238096}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ec4897828006f774aa0e87bd269a0df8
+      internalID: -8488541849341052309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: absorb_light_right_16
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2520
+        width: 840
+        height: 840
+      alignment: 9
+      pivot: {x: 0.5, y: 0.120238096}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8f33ce616f234bf4b9f80cfb1baf3eb3
+      internalID: -5398973480222157865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: absorb_light_right_17
+      rect:
+        serializedVersion: 2
+        x: 840
+        y: 2520
+        width: 840
+        height: 840
+      alignment: 9
+      pivot: {x: 0.5, y: 0.120238096}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1b1f36ebbf5492a4d8b6dff69356592e
+      internalID: -2000687227533756120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: absorb_light_right_18
+      rect:
+        serializedVersion: 2
+        x: 1680
+        y: 2520
+        width: 840
+        height: 840
+      alignment: 9
+      pivot: {x: 0.5, y: 0.120238096}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8bf00382175bbf44c93147e8829c5127
+      internalID: -5065279276952693128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: absorb_light_right_19
+      rect:
+        serializedVersion: 2
+        x: 2520
+        y: 2520
+        width: 840
+        height: 840
+      alignment: 9
+      pivot: {x: 0.5, y: 0.120238096}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: be92a3722d2e59d459900f639ee82000
+      internalID: 5073816997590570883
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: absorb_light_right_20
+      rect:
+        serializedVersion: 2
+        x: 3360
+        y: 2520
+        width: 840
+        height: 840
+      alignment: 9
+      pivot: {x: 0.5, y: 0.120238096}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c17bee0c98a74864ab2f2ad2c1a9a60d
+      internalID: -3816405345187820639
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: absorb_light_right_21
+      rect:
+        serializedVersion: 2
+        x: 4200
+        y: 2520
+        width: 840
+        height: 840
+      alignment: 9
+      pivot: {x: 0.5, y: 0.120238096}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7a7b7506d8c6d3f45aea46aace0ddd4c
+      internalID: -7453906706676418064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: absorb_light_right_22
+      rect:
+        serializedVersion: 2
+        x: 5040
+        y: 2520
+        width: 840
+        height: 840
+      alignment: 9
+      pivot: {x: 0.5, y: 0.120238096}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c565ee8d9c10f934b8e747470c991cf6
+      internalID: -4875582445325895301
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: absorb_light_right_23
+      rect:
+        serializedVersion: 2
+        x: 5880
+        y: 2520
+        width: 840
+        height: 840
+      alignment: 9
+      pivot: {x: 0.5, y: 0.120238096}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9f217b39438b6044bbfaf016082b1605
+      internalID: -2191053218445906760
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: absorb_light_right_24
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1680
+        width: 840
+        height: 840
+      alignment: 9
+      pivot: {x: 0.5, y: 0.120238096}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d3287eaa866880545a09054018f80bae
+      internalID: -3237640267527902024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: absorb_light_right_25
+      rect:
+        serializedVersion: 2
+        x: 840
+        y: 1680
+        width: 840
+        height: 840
+      alignment: 9
+      pivot: {x: 0.5, y: 0.120238096}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 21a0377b7b2739a45813fa1c95c6826b
+      internalID: -6400801960649966232
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: absorb_light_right_26
+      rect:
+        serializedVersion: 2
+        x: 1680
+        y: 1680
+        width: 840
+        height: 840
+      alignment: 9
+      pivot: {x: 0.5, y: 0.120238096}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f2de11f5024dd224795576b8c2dcf40f
+      internalID: 8013716819639832894
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: absorb_light_right_27
+      rect:
+        serializedVersion: 2
+        x: 2520
+        y: 1680
+        width: 840
+        height: 840
+      alignment: 9
+      pivot: {x: 0.5, y: 0.120238096}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 25e6cefc195ab45498e352dd15828eee
+      internalID: -6841132994891673642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: absorb_light_right_28
+      rect:
+        serializedVersion: 2
+        x: 3360
+        y: 1680
+        width: 840
+        height: 840
+      alignment: 9
+      pivot: {x: 0.5, y: 0.120238096}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b17d391be72e66645925fab959c5b2f2
+      internalID: -1139227349209939023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: absorb_light_right_29
+      rect:
+        serializedVersion: 2
+        x: 4200
+        y: 1680
+        width: 840
+        height: 840
+      alignment: 9
+      pivot: {x: 0.5, y: 0.120238096}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aeabe224cd0f233428a385807afaca1c
+      internalID: 7390334757811149890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: absorb_light_right_30
+      rect:
+        serializedVersion: 2
+        x: 5040
+        y: 1680
+        width: 840
+        height: 840
+      alignment: 9
+      pivot: {x: 0.5, y: 0.120238096}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c13e1c8e1fe716e4696050e19c0df232
+      internalID: 4484556278197867287
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: absorb_light_right_31
+      rect:
+        serializedVersion: 2
+        x: 5880
+        y: 1680
+        width: 840
+        height: 840
+      alignment: 9
+      pivot: {x: 0.5, y: 0.120238096}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4648b432c6d58cc41a9184acd6756804
+      internalID: -1286155451324936666
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: absorb_light_right_32
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 840
+        width: 840
+        height: 840
+      alignment: 9
+      pivot: {x: 0.5, y: 0.120238096}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6e9ae4e69ed6d704387256d602119d38
+      internalID: 824958446321303809
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: absorb_light_right_33
+      rect:
+        serializedVersion: 2
+        x: 840
+        y: 840
+        width: 840
+        height: 840
+      alignment: 9
+      pivot: {x: 0.5, y: 0.120238096}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6085c058e8850d64891ab50314f621be
+      internalID: 7407152307110640098
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: absorb_light_right_34
+      rect:
+        serializedVersion: 2
+        x: 1680
+        y: 840
+        width: 840
+        height: 840
+      alignment: 9
+      pivot: {x: 0.5, y: 0.120238096}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5f1b8ca7cd3ada649b026b1395df175b
+      internalID: 2127660531716637393
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: absorb_light_right_35
+      rect:
+        serializedVersion: 2
+        x: 2520
+        y: 840
+        width: 840
+        height: 840
+      alignment: 9
+      pivot: {x: 0.5, y: 0.120238096}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6fa9aa4f3d6317547998ba39642fa20c
+      internalID: 3752989588783107805
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: absorb_light_right_36
+      rect:
+        serializedVersion: 2
+        x: 3360
+        y: 840
+        width: 840
+        height: 840
+      alignment: 9
+      pivot: {x: 0.5, y: 0.120238096}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 71a3837000308364abfd4055b053459d
+      internalID: -3991335040960444190
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: absorb_light_right_37
+      rect:
+        serializedVersion: 2
+        x: 4200
+        y: 840
+        width: 840
+        height: 840
+      alignment: 9
+      pivot: {x: 0.5, y: 0.120238096}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5e4e653b6d7e4a24c939aa52e3608f34
+      internalID: -7181010239054823283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: absorb_light_right_38
+      rect:
+        serializedVersion: 2
+        x: 5040
+        y: 840
+        width: 840
+        height: 840
+      alignment: 9
+      pivot: {x: 0.5, y: 0.120238096}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7bd7e8529e601eb4294bbcfb0c607962
+      internalID: -1268114956588678786
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: absorb_light_right_39
+      rect:
+        serializedVersion: 2
+        x: 5880
+        y: 840
+        width: 840
+        height: 840
+      alignment: 9
+      pivot: {x: 0.5, y: 0.120238096}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5f4e48c58ea81204586c81e5ce82ce20
+      internalID: -875907145971866471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: absorb_light_right_40
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 840
+        height: 840
+      alignment: 9
+      pivot: {x: 0.5, y: 0.120238096}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4f1fe375b44cb0a49b330047e4b407d9
+      internalID: 2532903279830070204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: absorb_light_right_41
+      rect:
+        serializedVersion: 2
+        x: 840
+        y: 0
+        width: 840
+        height: 840
+      alignment: 9
+      pivot: {x: 0.5, y: 0.120238096}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 07f4761cbf7ac3547b2108d03d613abe
+      internalID: 5005468002162787679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: absorb_light_right_42
+      rect:
+        serializedVersion: 2
+        x: 1680
+        y: 0
+        width: 840
+        height: 840
+      alignment: 9
+      pivot: {x: 0.5, y: 0.120238096}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9471c4a71bb4ec24caadd3a9da0b1050
+      internalID: -277609534269486267
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: absorb_light_right_43
+      rect:
+        serializedVersion: 2
+        x: 2520
+        y: 0
+        width: 840
+        height: 840
+      alignment: 9
+      pivot: {x: 0.5, y: 0.120238096}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b253c509b6c338d49b93acf7a62f024f
+      internalID: -8851693851294726823
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: absorb_light_right_44
+      rect:
+        serializedVersion: 2
+        x: 3360
+        y: 0
+        width: 840
+        height: 840
+      alignment: 9
+      pivot: {x: 0.5, y: 0.120238096}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4877c0e03233fe84e853c901a51b8366
+      internalID: 4196135834925735632
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: absorb_light_right_45
+      rect:
+        serializedVersion: 2
+        x: 4200
+        y: 0
+        width: 840
+        height: 840
+      alignment: 9
+      pivot: {x: 0.5, y: 0.120238096}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0d7e9e12cf7a4d846a8f320b90ecd8dd
+      internalID: -4170369387212201265
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: e5e997887ff41134582d0e2f2604d4a6
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      absorb_light_right_00: 503525621
+      absorb_light_right_01: 1611211981
+      absorb_light_right_02: -1487013331
+      absorb_light_right_03: -740529381
+      absorb_light_right_04: -141178170
+      absorb_light_right_05: -1405346935
+      absorb_light_right_06: 148016165
+      absorb_light_right_07: 1642110553
+      absorb_light_right_08: 470553486
+      absorb_light_right_09: -802841569
+      absorb_light_right_10: 7038724225627088728
+      absorb_light_right_11: 3191880009616930398
+      absorb_light_right_12: 2781152290678897079
+      absorb_light_right_13: -8918486372746023222
+      absorb_light_right_14: 7995183444983260763
+      absorb_light_right_15: -8488541849341052309
+      absorb_light_right_16: -5398973480222157865
+      absorb_light_right_17: -2000687227533756120
+      absorb_light_right_18: -5065279276952693128
+      absorb_light_right_19: 5073816997590570883
+      absorb_light_right_20: -3816405345187820639
+      absorb_light_right_21: -7453906706676418064
+      absorb_light_right_22: -4875582445325895301
+      absorb_light_right_23: -2191053218445906760
+      absorb_light_right_24: -3237640267527902024
+      absorb_light_right_25: -6400801960649966232
+      absorb_light_right_26: 8013716819639832894
+      absorb_light_right_27: -6841132994891673642
+      absorb_light_right_28: -1139227349209939023
+      absorb_light_right_29: 7390334757811149890
+      absorb_light_right_30: 4484556278197867287
+      absorb_light_right_31: -1286155451324936666
+      absorb_light_right_32: 824958446321303809
+      absorb_light_right_33: 7407152307110640098
+      absorb_light_right_34: 2127660531716637393
+      absorb_light_right_35: 3752989588783107805
+      absorb_light_right_36: -3991335040960444190
+      absorb_light_right_37: -7181010239054823283
+      absorb_light_right_38: -1268114956588678786
+      absorb_light_right_39: -875907145971866471
+      absorb_light_right_40: 2532903279830070204
+      absorb_light_right_41: 5005468002162787679
+      absorb_light_right_42: -277609534269486267
+      absorb_light_right_43: -8851693851294726823
+      absorb_light_right_44: 4196135834925735632
+      absorb_light_right_45: -4170369387212201265
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+  script: {fileID: 21037, guid: 0000000000000000e000000000000000, type: 0}

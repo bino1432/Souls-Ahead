@@ -10,6 +10,7 @@ A 2D game made to honor two games I love: **Cuphead** and **Dark Souls**. It com
 
 - **Artorias's Arena:** a hand-drawn style background with moving plants, drifting shadows, light shafts, birds, and eyes that watch from the dark.
 - **The Astora Knight:** runs, crouches, jumps, rolls and dashes, with separate drawings for left and right.
+- **Fight introduction:** the knight absorbs a light into his chest before the fight starts. Bosses can have their own introduction too.
 - **Invincible roll and dash:** nothing can hurt the knight during either move.
 - **Stormthorn Spear:** a lightning spear you can throw while standing, running, crouching or jumping.
 

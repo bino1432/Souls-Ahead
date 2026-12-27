@@ -26,6 +26,9 @@ public class PlayerController : MonoBehaviour
     const int CrouchLoopFrame = 4, StandFrames = 4;
 
     // The throws share their timing: these offsets switch between them without losing the weapon.
+    // The standing and crouching clips are longer, so they start later: every throw plays at the same speed
+    // and lets go at the same moment.
+    const int StandThrowStartFrame = 4, CrouchThrowStartFrame = 1;
     const int RunToStandThrow = 4, RunToAirThrow = 1;
     const int AirThrowReleasedFrame = 9, LandedThrowFrame = 10;
     const int StandThrowReleasedFrame = 12, RunThrowReleasedFrame = 8, CrouchThrowReleasedFrame = 9;
@@ -82,6 +85,7 @@ public class PlayerController : MonoBehaviour
     readonly RaycastHit2D[] hits = new RaycastHit2D[8];
     Rigidbody2D rb;
     BoxCollider2D box;
+    FightIntro intro;
     Vector2 standingSize, standingOffset;
     ContactFilter2D solid;
     State state;
@@ -93,6 +97,10 @@ public class PlayerController : MonoBehaviour
 
     /// <summary>True during the whole roll or dash. Attacks should check this before dealing damage.</summary>
     public bool IsInvincible => state is State.Roll or State.Dash;
+
+    // The controls do nothing until the introductions end.
+    bool CrouchHeld => FightIntro.FightStarted && crouchAction.IsPressed();
+    bool ThrowHeld => FightIntro.FightStarted && throwAction.IsPressed();
 
     bool IsThrowing => state is State.Throw or State.RunThrow or State.CrouchThrow or State.AirThrow;
 
@@ -127,6 +135,7 @@ public class PlayerController : MonoBehaviour
     {
         rb = GetComponent<Rigidbody2D>();
         box = GetComponent<BoxCollider2D>();
+        intro = GetComponent<FightIntro>();
         standingSize = box.size;
         standingOffset = box.offset;
         solid = new ContactFilter2D { useTriggers = false };
@@ -155,6 +164,7 @@ public class PlayerController : MonoBehaviour
 
     void Update()
     {
+        if (!FightIntro.FightStarted) return;
         if (jumpAction.WasPressedThisFrame()) jumpPressed = Time.time;
         if (rollAction.WasPressedThisFrame()) rollPressed = Time.time;
         if (throwAction.WasPressedThisFrame()) throwPressed = Time.time;
@@ -163,10 +173,11 @@ public class PlayerController : MonoBehaviour
     void FixedUpdate()
     {
         float dt = Time.fixedDeltaTime;
-        stateTime += dt;
+        // The idle animation starts from its first frame when the introduction ends.
+        stateTime = intro != null && intro.IsPlaying ? 0f : stateTime + dt;
 
         Vector2 velocity = rb.linearVelocity;
-        float input = moveAction.ReadValue<float>();
+        float input = FightIntro.FightStarted ? moveAction.ReadValue<float>() : 0f;
         int direction = Mathf.Abs(input) < 0.3f ? 0 : (int)Mathf.Sign(input);
 
         bool grounded = FindGround() && velocity.y <= 0.01f;
@@ -195,13 +206,13 @@ public class PlayerController : MonoBehaviour
         }
 
         // Holding the button keeps throwing.
-        bool throwWanted = throwAction.IsPressed() || Time.time - throwPressed < inputBuffer;
+        bool throwWanted = ThrowHeld || Time.time - throwPressed < inputBuffer;
         if (throwWanted && !IsInvincible && !IsThrowing)
         {
             throwPressed = float.NegativeInfinity;
             if (direction != 0) facing = direction;
             Enter(!grounded ? State.AirThrow
-                : crouchAction.IsPressed() ? State.CrouchThrow
+                : CrouchHeld ? State.CrouchThrow
                 : direction != 0 ? State.RunThrow
                 : State.Throw);
         }
@@ -242,7 +253,7 @@ public class PlayerController : MonoBehaviour
             // Skip the launch frames when falling off a ledge or out of a roll.
             if (state != State.Air) Enter(State.Air, LaunchSeconds);
         }
-        else if (crouchAction.IsPressed())
+        else if (CrouchHeld)
         {
             // Crouching holds position; left and right only turn the knight.
             Enter(State.Crouch);
@@ -273,7 +284,7 @@ public class PlayerController : MonoBehaviour
             if (state == State.AirThrow) Enter(State.Air, LaunchSeconds);
             else if (state == State.RunThrow) Enter(State.Run);
             else if (state == State.Throw) Enter(State.Idle);
-            else if (crouchAction.IsPressed()) Enter(State.Crouch, Seconds(CrouchLoopFrame));
+            else if (CrouchHeld) Enter(State.Crouch, Seconds(CrouchLoopFrame));
             else Enter(State.Stand);
         }
     }
@@ -295,10 +306,12 @@ public class PlayerController : MonoBehaviour
         };
     }
 
-    // Every throw lasts throwSeconds, whatever its number of frames. These convert between time and frames.
-    float ThrowFrame(float time) => time / throwSeconds * ThrowClip().right.Length;
+    // Every throw shows as many frames as the running throw, in throwSeconds. These convert between time and frames.
+    float ThrowFrame(float time) => StartFrame(ThrowClip()) + time / throwSeconds * runThrow.right.Length;
 
-    float ThrowTime(Clip clip, float frame) => Mathf.Max(0f, frame) / clip.right.Length * throwSeconds;
+    float ThrowTime(Clip clip, float frame) => Mathf.Max(0f, frame - StartFrame(clip)) / runThrow.right.Length * throwSeconds;
+
+    int StartFrame(Clip clip) => clip == standThrow ? StandThrowStartFrame : clip == crouchThrow ? CrouchThrowStartFrame : 0;
 
     /// <summary>True once the weapon has left the hand in the current throw.</summary>
     bool HasReleased => ThrowFrame(stateTime) >= state switch

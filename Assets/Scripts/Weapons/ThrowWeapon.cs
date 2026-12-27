@@ -27,6 +27,8 @@ public class ThrowWeapon : MonoBehaviour
 
     HandData data;
     bool released;
+    Clip lastClip;
+    int lastFrame;
 
     void Awake()
     {
@@ -36,9 +38,11 @@ public class ThrowWeapon : MonoBehaviour
 
     void LateUpdate()                      // after PlayerController has chosen this frame's sprite
     {
-        if (!TryGetFrame(out Clip clip, out int frame, out bool right)) { released = false; Hide(); return; }
-        // A new throw starts before the weapon appears. Changing clip mid-throw never goes back that far, so it can't throw twice.
-        if (frame < clip.spawnFrame) released = false;
+        if (!TryGetFrame(out Clip clip, out int frame, out bool right)) { released = false; lastClip = null; Hide(); return; }
+        // The same clip going back to an earlier frame is a new throw. Changing clip mid-throw is not, so it can't throw twice.
+        if (frame < clip.spawnFrame || (clip == lastClip && frame < lastFrame)) released = false;
+        lastClip = clip;
+        lastFrame = frame;
 
         Point p = (right ? clip.right : clip.left)[frame];
         float ppu = body.sprite.pixelsPerUnit;
