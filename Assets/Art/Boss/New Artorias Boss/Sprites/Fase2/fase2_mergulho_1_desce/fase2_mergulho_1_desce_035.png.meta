@@ -1,0 +1,653 @@
+fileFormatVersion: 2
+guid: b5d7a8054f168c449b5e6efa94b86ca8
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4578437011366671667
+    second: fase2_mergulho_1_desce_035_0
+  - first:
+      213: -8068104546587818754
+    second: fase2_mergulho_1_desce_035_1
+  - first:
+      213: 3855407761565100552
+    second: fase2_mergulho_1_desce_035_2
+  - first:
+      213: -6597545615956761397
+    second: fase2_mergulho_1_desce_035_3
+  - first:
+      213: -2333339799719887381
+    second: fase2_mergulho_1_desce_035_4
+  - first:
+      213: 2480765413219528194
+    second: fase2_mergulho_1_desce_035_5
+  - first:
+      213: 5937958320708019541
+    second: fase2_mergulho_1_desce_035_6
+  - first:
+      213: -2323755120564202130
+    second: fase2_mergulho_1_desce_035_7
+  - first:
+      213: 634925122479713061
+    second: fase2_mergulho_1_desce_035_8
+  - first:
+      213: 7954316734393065369
+    second: fase2_mergulho_1_desce_035_9
+  - first:
+      213: -8668426017316702974
+    second: fase2_mergulho_1_desce_035_10
+  - first:
+      213: -2866594306283394684
+    second: fase2_mergulho_1_desce_035_11
+  - first:
+      213: 7749524821016870721
+    second: fase2_mergulho_1_desce_035_12
+  - first:
+      213: -1157164187717586410
+    second: fase2_mergulho_1_desce_035_13
+  - first:
+      213: -2642106105616945793
+    second: fase2_mergulho_1_desce_035_14
+  - first:
+      213: -4545669737724800116
+    second: fase2_mergulho_1_desce_035_15
+  - first:
+      213: -6361140793772785262
+    second: fase2_mergulho_1_desce_035_16
+  - first:
+      213: 6752477041346002138
+    second: fase2_mergulho_1_desce_035_17
+  - first:
+      213: -766413388558207339
+    second: fase2_mergulho_1_desce_035_18
+  - first:
+      213: 7080400639747089444
+    second: fase2_mergulho_1_desce_035_19
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 9
+  spritePivot: {x: 0.6416, y: 0.0569}
+  spritePixelsToUnits: 108
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: fase2_mergulho_1_desce_035_0
+      rect:
+        serializedVersion: 2
+        x: 890
+        y: 290
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dca0df6bbcf1670c0800000000000000
+      internalID: -4578437011366671667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fase2_mergulho_1_desce_035_1
+      rect:
+        serializedVersion: 2
+        x: 911
+        y: 262
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef44be959a5580090800000000000000
+      internalID: -8068104546587818754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fase2_mergulho_1_desce_035_2
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 271
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80a2f5caee8218530800000000000000
+      internalID: 3855407761565100552
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fase2_mergulho_1_desce_035_3
+      rect:
+        serializedVersion: 2
+        x: 785
+        y: 241
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc42673b73fc074a0800000000000000
+      internalID: -6597545615956761397
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fase2_mergulho_1_desce_035_4
+      rect:
+        serializedVersion: 2
+        x: 1124
+        y: 246
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bed3a6190df4e9fd0800000000000000
+      internalID: -2333339799719887381
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fase2_mergulho_1_desce_035_5
+      rect:
+        serializedVersion: 2
+        x: 1233
+        y: 208
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20e660aeff27d6220800000000000000
+      internalID: 2480765413219528194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fase2_mergulho_1_desce_035_6
+      rect:
+        serializedVersion: 2
+        x: 1051
+        y: 175
+        width: 18
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55560ecc1add76250800000000000000
+      internalID: 5937958320708019541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fase2_mergulho_1_desce_035_7
+      rect:
+        serializedVersion: 2
+        x: 1164
+        y: 191
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6596c5970d50cfd0800000000000000
+      internalID: -2323755120564202130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fase2_mergulho_1_desce_035_8
+      rect:
+        serializedVersion: 2
+        x: 1021
+        y: 149
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52bef50f805bfc800800000000000000
+      internalID: 634925122479713061
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fase2_mergulho_1_desce_035_9
+      rect:
+        serializedVersion: 2
+        x: 1095
+        y: 154
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99f91781de8636e60800000000000000
+      internalID: 7954316734393065369
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fase2_mergulho_1_desce_035_10
+      rect:
+        serializedVersion: 2
+        x: 1300
+        y: 156
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 205751ce67093b780800000000000000
+      internalID: -8668426017316702974
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fase2_mergulho_1_desce_035_11
+      rect:
+        serializedVersion: 2
+        x: 1422
+        y: 149
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48922d29aafc738d0800000000000000
+      internalID: -2866594306283394684
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fase2_mergulho_1_desce_035_12
+      rect:
+        serializedVersion: 2
+        x: 689
+        y: 138
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14f78c614c7db8b60800000000000000
+      internalID: 7749524821016870721
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fase2_mergulho_1_desce_035_13
+      rect:
+        serializedVersion: 2
+        x: 849
+        y: 136
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6123a4c5d4de0ffe0800000000000000
+      internalID: -1157164187717586410
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fase2_mergulho_1_desce_035_14
+      rect:
+        serializedVersion: 2
+        x: 935
+        y: 132
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7dafc3de7a555bd0800000000000000
+      internalID: -2642106105616945793
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fase2_mergulho_1_desce_035_15
+      rect:
+        serializedVersion: 2
+        x: 958
+        y: 127
+        width: 19
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c839ba025798ae0c0800000000000000
+      internalID: -4545669737724800116
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fase2_mergulho_1_desce_035_16
+      rect:
+        serializedVersion: 2
+        x: 981
+        y: 132
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2914dec9620b8b7a0800000000000000
+      internalID: -6361140793772785262
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fase2_mergulho_1_desce_035_17
+      rect:
+        serializedVersion: 2
+        x: 1220
+        y: 138
+        width: 16
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: adcb86bc71e95bd50800000000000000
+      internalID: 6752477041346002138
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fase2_mergulho_1_desce_035_18
+      rect:
+        serializedVersion: 2
+        x: 824
+        y: 112
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59672ef65172d55f0800000000000000
+      internalID: -766413388558207339
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fase2_mergulho_1_desce_035_19
+      rect:
+        serializedVersion: 2
+        x: 874
+        y: 42
+        width: 377
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 424e2974ed2a24260800000000000000
+      internalID: 7080400639747089444
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      fase2_mergulho_1_desce_035_0: -4578437011366671667
+      fase2_mergulho_1_desce_035_1: -8068104546587818754
+      fase2_mergulho_1_desce_035_10: -8668426017316702974
+      fase2_mergulho_1_desce_035_11: -2866594306283394684
+      fase2_mergulho_1_desce_035_12: 7749524821016870721
+      fase2_mergulho_1_desce_035_13: -1157164187717586410
+      fase2_mergulho_1_desce_035_14: -2642106105616945793
+      fase2_mergulho_1_desce_035_15: -4545669737724800116
+      fase2_mergulho_1_desce_035_16: -6361140793772785262
+      fase2_mergulho_1_desce_035_17: 6752477041346002138
+      fase2_mergulho_1_desce_035_18: -766413388558207339
+      fase2_mergulho_1_desce_035_19: 7080400639747089444
+      fase2_mergulho_1_desce_035_2: 3855407761565100552
+      fase2_mergulho_1_desce_035_3: -6597545615956761397
+      fase2_mergulho_1_desce_035_4: -2333339799719887381
+      fase2_mergulho_1_desce_035_5: 2480765413219528194
+      fase2_mergulho_1_desce_035_6: 5937958320708019541
+      fase2_mergulho_1_desce_035_7: -2323755120564202130
+      fase2_mergulho_1_desce_035_8: 634925122479713061
+      fase2_mergulho_1_desce_035_9: 7954316734393065369
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+  script: {fileID: 21037, guid: 0000000000000000e000000000000000, type: 0}

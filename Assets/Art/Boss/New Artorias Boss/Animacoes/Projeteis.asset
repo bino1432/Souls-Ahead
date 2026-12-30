@@ -1,0 +1,304 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7f8c94c2244c6ee43947ac6e00cbac8a, type: 3}
+  m_Name: Projeteis
+  m_EditorClassIdentifier: Assembly-CSharp::BossAnimations
+  clips:
+  - name: corte_sombrio_some
+    framesPerSecond: 24
+    loop: 0
+    frames:
+    - {fileID: 21300000, guid: 6d7adf222c863c24d8adab83b76f7ed6, type: 3}
+    - {fileID: 21300000, guid: 89fa18c07021dc646a40b8109c53677b, type: 3}
+    - {fileID: 21300000, guid: 66b1a2eff41af3a42839fc65dda2b783, type: 3}
+    - {fileID: 21300000, guid: cc26194060922594aa51af8b12938288, type: 3}
+    - {fileID: 21300000, guid: 964feff34d365ec4daeb7f8d5c458f1e, type: 3}
+    - {fileID: 21300000, guid: 2d42c42f8349c7740b736e858af80de8, type: 3}
+    - {fileID: 21300000, guid: 47cc99c46613bed48b09b21d80ebf645, type: 3}
+    - {fileID: 21300000, guid: fd80f0a2703d0e449a54efc2c84fb161, type: 3}
+  - name: corte_sombrio_voo
+    framesPerSecond: 24
+    loop: 1
+    frames:
+    - {fileID: 21300000, guid: 139cbcba3c7e65b4fa8e619c544ed7c5, type: 3}
+    - {fileID: 21300000, guid: 304704c1b54104a40af6e10c3ba6a1f7, type: 3}
+    - {fileID: 21300000, guid: 6174a7e2c3bdf2f448d0e5de4e1c14b8, type: 3}
+    - {fileID: 21300000, guid: b126aa601a29d6d4eb2914f466e9f77f, type: 3}
+    - {fileID: 21300000, guid: 80a6ff372fa7e9d48aa9cd77dee67449, type: 3}
+    - {fileID: 21300000, guid: 6b81ac611f19af24094b2f02f3d709c5, type: 3}
+    - {fileID: 21300000, guid: 55a0a2b3d7bfdd3478576ff8ab990016, type: 3}
+    - {fileID: 21300000, guid: 4797d4bf968382c4e93eee8aaa993fde, type: 3}
+  - name: espada_sombria_a_1_aviso
+    framesPerSecond: 24
+    loop: 1
+    frames:
+    - {fileID: 21300000, guid: 2090501b1a98d974eb624448418f59ca, type: 3}
+    - {fileID: 21300000, guid: 5396bd2a0047e4a4e9da0fb1c9537cd8, type: 3}
+    - {fileID: 21300000, guid: 816e7d5e808d8ec4a9befb5729aba3e4, type: 3}
+    - {fileID: 21300000, guid: b73bf6ebff3815e44b3ea7fef07a0396, type: 3}
+    - {fileID: 21300000, guid: c448addae39c2924a93ee660ca6d6e7b, type: 3}
+    - {fileID: 21300000, guid: 7cc9285ba905b694a97508900382f177, type: 3}
+    - {fileID: 21300000, guid: 4023966429411d148ab880c0de103154, type: 3}
+    - {fileID: 21300000, guid: eeec6aeff8351e9409cea1cfdbe93ba1, type: 3}
+    - {fileID: 21300000, guid: ce5c39b1dac30a248912c1c3ff1ddb2c, type: 3}
+    - {fileID: 21300000, guid: 1885f1094e844fa4bb77f6c778b0d104, type: 3}
+    - {fileID: 21300000, guid: 05e36003f5cd577479f1e6b4076e82ca, type: 3}
+    - {fileID: 21300000, guid: 7ba22d089d2081342b151c9469a35201, type: 3}
+  - name: espada_sombria_a_2_sai
+    framesPerSecond: 24
+    loop: 0
+    frames:
+    - {fileID: 21300000, guid: e05ff7b2ec49c0e4f94e25baaed344e3, type: 3}
+    - {fileID: 21300000, guid: 9de26caaddbf9434aa08857d0c6a6bcd, type: 3}
+    - {fileID: 21300000, guid: 2af96ee7109743c46b062255e2699b4b, type: 3}
+    - {fileID: 21300000, guid: 775b6173df5729746bdf48944292e498, type: 3}
+    - {fileID: 21300000, guid: a84b2d33d8455094c929ef99749f7684, type: 3}
+    - {fileID: 21300000, guid: 54e39a58aa92a63429bc0179b4a8bd51, type: 3}
+    - {fileID: 21300000, guid: e7d2e456aa48ee84595d3fcc6fcb2fbc, type: 3}
+    - {fileID: 21300000, guid: 70cb4ed50c2dea749b15e82e513294d0, type: 3}
+    - {fileID: 21300000, guid: 9eeae875228b7864fab6cf70fe156534, type: 3}
+  - name: espada_sombria_a_3_fica
+    framesPerSecond: 24
+    loop: 1
+    frames:
+    - {fileID: 21300000, guid: 87fba6ae5fac42a4ba7ef621f683c4bc, type: 3}
+    - {fileID: 21300000, guid: 7f537d410816a44478a250b50efd95a7, type: 3}
+    - {fileID: 21300000, guid: 071221328793c62409d7dbbb86d14a24, type: 3}
+    - {fileID: 21300000, guid: 664805905b81232449e6cdbbe4c26f1e, type: 3}
+    - {fileID: 21300000, guid: 044e7c6a51f2f8645aa27f391fa756ca, type: 3}
+    - {fileID: 21300000, guid: 91f2c7f7aa2347a4d93e1523603d45da, type: 3}
+    - {fileID: 21300000, guid: d16463c57f266b0429418ddc9f46750d, type: 3}
+    - {fileID: 21300000, guid: 64e7210a56e82564b80c9f620ea60c42, type: 3}
+    - {fileID: 21300000, guid: a6fe45eb5c83524488b0dbfe413b4170, type: 3}
+    - {fileID: 21300000, guid: 5bbae0cb15915fb439e440d18854380c, type: 3}
+    - {fileID: 21300000, guid: 734f6fe1f7f6443469d982695eaf40c6, type: 3}
+    - {fileID: 21300000, guid: 33212235f7bcb7440ad95d794481f7fb, type: 3}
+    - {fileID: 21300000, guid: 7dc26ca3e35432a48bd0ae1050dddb60, type: 3}
+    - {fileID: 21300000, guid: 8fd8565d27b7b1d44b32b9d3dd63fa7f, type: 3}
+    - {fileID: 21300000, guid: f9ddcbd78113d9c409047d25ba0c2e1a, type: 3}
+    - {fileID: 21300000, guid: 6846f36d8f407cd4caf3b384a1adf121, type: 3}
+  - name: espada_sombria_a_4_some
+    framesPerSecond: 24
+    loop: 0
+    frames:
+    - {fileID: 21300000, guid: 28be81b03007b3f4faefa7d24d654a5b, type: 3}
+    - {fileID: 21300000, guid: 9b41693bf158d2946bdae52c7dc1b1e0, type: 3}
+    - {fileID: 21300000, guid: 569b754c4a88c99408fd3c1e896b5558, type: 3}
+    - {fileID: 21300000, guid: f092f38a94fd94c448041403cae8ce21, type: 3}
+    - {fileID: 21300000, guid: 5e46e844a7899254fb4261e0866fc0d0, type: 3}
+    - {fileID: 21300000, guid: 34e1ed3b43630c444ae4037675116887, type: 3}
+    - {fileID: 21300000, guid: c549412756345e043a606bc86952b09d, type: 3}
+    - {fileID: 21300000, guid: 2ee54088f8498f249bba998f317d93f0, type: 3}
+    - {fileID: 21300000, guid: 22183f2f7dc2ab8468b7f3016f414029, type: 3}
+    - {fileID: 21300000, guid: 8f33d335fb6e8394894324dd706bbf05, type: 3}
+  - name: espada_sombria_b_1_aviso
+    framesPerSecond: 24
+    loop: 1
+    frames:
+    - {fileID: 21300000, guid: 14495d4a530adc445b8f714e6141335d, type: 3}
+    - {fileID: 21300000, guid: e9b714e60e51e684f8305c36a7340efc, type: 3}
+    - {fileID: 21300000, guid: 5c5f23058db609a41892f3d958508321, type: 3}
+    - {fileID: 21300000, guid: 205f44d2fc9f2ca40bf2d53764d4ef48, type: 3}
+    - {fileID: 21300000, guid: 5ec1dedec3fc2074d97beaa39ea5fc7c, type: 3}
+    - {fileID: 21300000, guid: 2dd703c9d163234449644a9f79fa1a38, type: 3}
+    - {fileID: 21300000, guid: 7d11dee0b20a6dd43aaeda20b80e12e6, type: 3}
+    - {fileID: 21300000, guid: 30f0d73c091ed314bb11b665227b45a9, type: 3}
+    - {fileID: 21300000, guid: 7d86e792cfa2f564487cc2e506bb0860, type: 3}
+    - {fileID: 21300000, guid: 8bbef75f053016d44805384709a70feb, type: 3}
+    - {fileID: 21300000, guid: e623c9feef685db47a580cc8eec0956a, type: 3}
+    - {fileID: 21300000, guid: e42ebf4d59d3dc14e8df1deb2c2225ae, type: 3}
+  - name: espada_sombria_b_2_sai
+    framesPerSecond: 24
+    loop: 0
+    frames:
+    - {fileID: 21300000, guid: e7d8062cd5bda434ca676d16f2168283, type: 3}
+    - {fileID: 21300000, guid: 49243816d142bb041863d8d08e8d5c86, type: 3}
+    - {fileID: 21300000, guid: d8b5818c62ea50e4ba68d88c6a5de973, type: 3}
+    - {fileID: 21300000, guid: d604a47f24a81bd4baef9bbe82d8c7f1, type: 3}
+    - {fileID: 21300000, guid: 375f80ea02fe9f843b9f3223bdbec5ea, type: 3}
+    - {fileID: 21300000, guid: 80effba344e8c454b8ea1501fb030122, type: 3}
+    - {fileID: 21300000, guid: a13a799844b192f40ba6ce2e60523e03, type: 3}
+    - {fileID: 21300000, guid: 1abc2faa84b9d8243a44ee6557184eef, type: 3}
+    - {fileID: 21300000, guid: e83dcf53c837999479a51f9781baf0e8, type: 3}
+  - name: espada_sombria_b_3_fica
+    framesPerSecond: 24
+    loop: 1
+    frames:
+    - {fileID: 21300000, guid: 3864e646fdcbfab418fd84f674677cea, type: 3}
+    - {fileID: 21300000, guid: 7def417cc1d519f49ba48912edbce254, type: 3}
+    - {fileID: 21300000, guid: 7481437f37aa5fc47bdaa91e76789922, type: 3}
+    - {fileID: 21300000, guid: 683bf4bd310c20c47ae9863246d3ea9a, type: 3}
+    - {fileID: 21300000, guid: 1022055101da488448d249043cc40a4d, type: 3}
+    - {fileID: 21300000, guid: 4149335e9309b344ea5ea1638ea6c988, type: 3}
+    - {fileID: 21300000, guid: 22ea13439e0c5704c83c4a85f47a6244, type: 3}
+    - {fileID: 21300000, guid: df4ba2a8f95f0614ebc8dd2d93f0544c, type: 3}
+    - {fileID: 21300000, guid: 924b06d791a71f2408e69903734c9114, type: 3}
+    - {fileID: 21300000, guid: dae916135be25ea48a7293b3a87a5bec, type: 3}
+    - {fileID: 21300000, guid: cc4f9be53571e4b4da4d922900c33314, type: 3}
+    - {fileID: 21300000, guid: 6223dcf946d911c4c951ec9ea5729e18, type: 3}
+    - {fileID: 21300000, guid: b8fcac0716aa59e44bb67edeb9f3aae5, type: 3}
+    - {fileID: 21300000, guid: 3bdf951cb0627b547bc98ef96e252574, type: 3}
+    - {fileID: 21300000, guid: 912d0da3c0affdc4cafe4b4ca809647f, type: 3}
+    - {fileID: 21300000, guid: 1f0ccacb8b72cb4428d95d4c2b407f0e, type: 3}
+  - name: espada_sombria_b_4_some
+    framesPerSecond: 24
+    loop: 0
+    frames:
+    - {fileID: 21300000, guid: e6707e49bb1c6f84eb93eca9f3dd06e1, type: 3}
+    - {fileID: 21300000, guid: fa43d7cbe33dc324e9d1968206c54cc8, type: 3}
+    - {fileID: 21300000, guid: 36c1135377b84a249abd263491058519, type: 3}
+    - {fileID: 21300000, guid: ae9e06dc0a8e60646a246c56e59d4509, type: 3}
+    - {fileID: 21300000, guid: 75b1d899a4b0a034ba68fb32c2ea3019, type: 3}
+    - {fileID: 21300000, guid: facbd50aa7ba7db489db36d109bce77e, type: 3}
+    - {fileID: 21300000, guid: 0d2957f9860ab65449cc59732b4242ab, type: 3}
+    - {fileID: 21300000, guid: e6bd8188ff2c7fe4abee367ee4be3f61, type: 3}
+    - {fileID: 21300000, guid: 00d80c490df2bb9458c8ac39575f7254, type: 3}
+    - {fileID: 21300000, guid: aa688cc6cf5acdf438d386494e735916, type: 3}
+  - name: espada_sombria_c_1_aviso
+    framesPerSecond: 24
+    loop: 1
+    frames:
+    - {fileID: 21300000, guid: 8569e3e6682bdea4d99264b5f0386368, type: 3}
+    - {fileID: 21300000, guid: 6a1eeddb0aca0dc4eabbbcd40f3ee93e, type: 3}
+    - {fileID: 21300000, guid: c255da1f6ee872f4cb7a95bcdc9b3b64, type: 3}
+    - {fileID: 21300000, guid: 0f49c2aedd5d69e4baf7c01cf90991d7, type: 3}
+    - {fileID: 21300000, guid: 30d0432210559e0439a5d977dbba99f1, type: 3}
+    - {fileID: 21300000, guid: 172696bba2a958e4993f071eb207b727, type: 3}
+    - {fileID: 21300000, guid: e623937f6ee6cea47a7f2e5f1580f534, type: 3}
+    - {fileID: 21300000, guid: 3590ffac1d2a82748b1de4caf53d7119, type: 3}
+    - {fileID: 21300000, guid: e94ed4ba29f48a4439a148f9b2673da3, type: 3}
+    - {fileID: 21300000, guid: de929420c67569746826ddd1a39d93ef, type: 3}
+    - {fileID: 21300000, guid: e20ff0dcd9c418a4abc12487058a7070, type: 3}
+    - {fileID: 21300000, guid: 8a34cd4a31476714990b1fd243e597ff, type: 3}
+  - name: espada_sombria_c_2_sai
+    framesPerSecond: 24
+    loop: 0
+    frames:
+    - {fileID: 21300000, guid: de60dfe3ac38bc74ea199c32ffabfe26, type: 3}
+    - {fileID: 21300000, guid: 6f09160ce7cee114eb7f69f7259cee03, type: 3}
+    - {fileID: 21300000, guid: 53b3bd3f214f3224b85706dae87316c3, type: 3}
+    - {fileID: 21300000, guid: ca924ebb79fc7804ba7c2a833698166f, type: 3}
+    - {fileID: 21300000, guid: db28e5cc07edc444ba07166aff2b6616, type: 3}
+    - {fileID: 21300000, guid: a98ec85a5fcba744285a4564c6edac68, type: 3}
+    - {fileID: 21300000, guid: 9e39c1f35e2c3b7409a3f3b770913b8c, type: 3}
+    - {fileID: 21300000, guid: d4da210e76188c744b11424c4fc5422a, type: 3}
+    - {fileID: 21300000, guid: 0aa7b817e0379d14ca6609e799e2a5a5, type: 3}
+  - name: espada_sombria_c_3_fica
+    framesPerSecond: 24
+    loop: 1
+    frames:
+    - {fileID: 21300000, guid: 1fb1bb32d79f62b47894d4df3100ccd0, type: 3}
+    - {fileID: 21300000, guid: 0936fa1a9ea7cea4d9bd115fb4b9b50c, type: 3}
+    - {fileID: 21300000, guid: 2189f950e77b31c4ea93734d14c678e1, type: 3}
+    - {fileID: 21300000, guid: 54b2c18a7343f094e92626131c047ca3, type: 3}
+    - {fileID: 21300000, guid: a861f903980fa804c9dcf6a33b737eb7, type: 3}
+    - {fileID: 21300000, guid: bfd902c6d7dfe51438b66d49416ab9ab, type: 3}
+    - {fileID: 21300000, guid: e0abf93b510c8b34fbfbd41267402074, type: 3}
+    - {fileID: 21300000, guid: 49306ca505d609f47b8fee34dab05cd3, type: 3}
+    - {fileID: 21300000, guid: 344fd51b629f39f4aa47d45e8be41892, type: 3}
+    - {fileID: 21300000, guid: d7b4fa323df64b04c92d81dadc522f2f, type: 3}
+    - {fileID: 21300000, guid: 68ad0242d0c32aa419f503f5cdade0ae, type: 3}
+    - {fileID: 21300000, guid: d9718f087082a984c9f2eb6913159248, type: 3}
+    - {fileID: 21300000, guid: 15b768ced8d32f04f92b1b22872067d9, type: 3}
+    - {fileID: 21300000, guid: cb0a3ef1080dda149ad88f5861017d1f, type: 3}
+    - {fileID: 21300000, guid: 1a7973bf0b6e1de48b57f939e1909699, type: 3}
+    - {fileID: 21300000, guid: 418aa9ec9c29016448d38844d0b8812d, type: 3}
+  - name: espada_sombria_c_4_some
+    framesPerSecond: 24
+    loop: 0
+    frames:
+    - {fileID: 21300000, guid: 6f67dc9d5c354e543b7a3a57ce84cdce, type: 3}
+    - {fileID: 21300000, guid: b8025c497bc3e07449f59f6483b9bc9d, type: 3}
+    - {fileID: 21300000, guid: 2dd2bd32fc4a39449915b800d9d43527, type: 3}
+    - {fileID: 21300000, guid: be1eac8035a570845a47675bac2fe97d, type: 3}
+    - {fileID: 21300000, guid: 8428c866b22ff3746bbf50c4e8019438, type: 3}
+    - {fileID: 21300000, guid: 3d5f426dc52478e448f8c90daf59850f, type: 3}
+    - {fileID: 21300000, guid: eadb45a44a87be741ab6a4f50f828aa9, type: 3}
+    - {fileID: 21300000, guid: 93d545baf56d93240b093996ef63d97c, type: 3}
+    - {fileID: 21300000, guid: 146852a752edcfd4ab8da660593b02db, type: 3}
+    - {fileID: 21300000, guid: f1a2aad4ccaa73a4da9feb112a9c680d, type: 3}
+  - name: lamina_rasteira_1_aviso
+    framesPerSecond: 24
+    loop: 1
+    frames:
+    - {fileID: 21300000, guid: 15cf1e1f7e7261f4893857c47b394c20, type: 3}
+    - {fileID: 21300000, guid: 35d827166ccc7f244baf4db7318c159e, type: 3}
+    - {fileID: 21300000, guid: be04b3c9422c90c46b9ebe97c4394b35, type: 3}
+    - {fileID: 21300000, guid: 4482afa682682a545b4e265c13beefbd, type: 3}
+    - {fileID: 21300000, guid: 73f29e1b089686d4082606804024d390, type: 3}
+    - {fileID: 21300000, guid: 3016e925455f523479f183b7640d5aa0, type: 3}
+    - {fileID: 21300000, guid: 605a3b47b50d09e4bb98e9ad3dbde04a, type: 3}
+    - {fileID: 21300000, guid: 967b6080c8678a64084a2fc5888c960b, type: 3}
+    - {fileID: 21300000, guid: e945102a02d0a824f9af8ba2a326c306, type: 3}
+    - {fileID: 21300000, guid: 24f593c184d8f1f4aab3b74a975b97fc, type: 3}
+    - {fileID: 21300000, guid: fadb23eae43396b41936bad2e87411db, type: 3}
+    - {fileID: 21300000, guid: 88d340897bc33be4daf5d4b172cd3a41, type: 3}
+  - name: lamina_rasteira_2_corta
+    framesPerSecond: 24
+    loop: 0
+    frames:
+    - {fileID: 21300000, guid: 12e3339c57876de42a8a92fded616c67, type: 3}
+    - {fileID: 21300000, guid: 1221387be07e6ef449194c4f60de19b5, type: 3}
+    - {fileID: 21300000, guid: 61919e54e935c314a861b70e9ac53aa7, type: 3}
+    - {fileID: 21300000, guid: 96b625795e176934696b6aebc3112d89, type: 3}
+    - {fileID: 21300000, guid: b234cd2231cda5246b5cc96a9490c38b, type: 3}
+    - {fileID: 21300000, guid: e79d099ee1a6ff94da1f666f28dc9240, type: 3}
+    - {fileID: 21300000, guid: bf4db868c3ed22343ac91579198d56d1, type: 3}
+    - {fileID: 21300000, guid: 6aef85fb12fc48945ac9931290477e4a, type: 3}
+    - {fileID: 21300000, guid: 73db81b7b6986994b8473a38d0b165fd, type: 3}
+    - {fileID: 21300000, guid: 8b7549eb5a6bc744f94f330b9efd9e67, type: 3}
+    - {fileID: 21300000, guid: ddfd94a03fa4ddd49b8b247745090221, type: 3}
+    - {fileID: 21300000, guid: 3d48bd54b3f73d94fb966f657c0bcfc8, type: 3}
+    - {fileID: 21300000, guid: 79b92d6e7e3734f48b3acadede2d5e45, type: 3}
+    - {fileID: 21300000, guid: 379e0c352449a1b4f83ec009f4323e0c, type: 3}
+    - {fileID: 21300000, guid: 5bdf2be5b54fc944abf82b4b2c99b46c, type: 3}
+    - {fileID: 21300000, guid: 9a0cbc230be4a7147857f4be218656b8, type: 3}
+    - {fileID: 21300000, guid: 189fbb8cc888e9a4a891994d508e44da, type: 3}
+    - {fileID: 21300000, guid: c5649a6ef0bd6454da63eee055f21285, type: 3}
+  - name: mergulho_2_poca_andando
+    framesPerSecond: 24
+    loop: 1
+    frames:
+    - {fileID: 21300000, guid: d91954a44b8c8ef4f834c8eba671e08c, type: 3}
+    - {fileID: 21300000, guid: 8d80313088f6dca468e86f40ca3289c6, type: 3}
+    - {fileID: 21300000, guid: 0c8aea1cad9a0fa4589ecdefa1f2190f, type: 3}
+    - {fileID: 21300000, guid: 6300a566ac006ce4587529005f131225, type: 3}
+    - {fileID: 21300000, guid: e8cf4d5e525bf904aafdb0a02d9c6136, type: 3}
+    - {fileID: 21300000, guid: cd4ea4858e949d6448dbf213f35c3e05, type: 3}
+    - {fileID: 21300000, guid: 95ef405d6102fdf41bc803b637f9301d, type: 3}
+    - {fileID: 21300000, guid: 9b6f98950f39cf343bed306dfd0c6461, type: 3}
+  - name: projetil_gosma_impacto
+    framesPerSecond: 24
+    loop: 0
+    frames:
+    - {fileID: 21300000, guid: ec13e659c7f62ce4f895169096a610c4, type: 3}
+    - {fileID: 21300000, guid: 8a7d4178dd9c32643ad98282d542f3f4, type: 3}
+    - {fileID: 21300000, guid: 8fe46c4faa534cd47817bc6998994e94, type: 3}
+    - {fileID: 21300000, guid: 92ad01791cb73b441a261f9c216f45b9, type: 3}
+    - {fileID: 21300000, guid: 95107b8163e918340b6ca23928c55583, type: 3}
+    - {fileID: 21300000, guid: 66f053ae19041ee4d875d0590ff96f15, type: 3}
+    - {fileID: 21300000, guid: 013722623cf377f4185da95ac86fe6b0, type: 3}
+    - {fileID: 21300000, guid: 2cb66483603ebf1439e974c53df97ae8, type: 3}
+    - {fileID: 21300000, guid: 664ff077a4a926442ad6c38c317692fd, type: 3}
+    - {fileID: 21300000, guid: 88656085db408b649b6e363aeca4b467, type: 3}
+  - name: projetil_gosma_voo
+    framesPerSecond: 24
+    loop: 1
+    frames:
+    - {fileID: 21300000, guid: 3e207b7963caea943870b30c15dfc422, type: 3}
+    - {fileID: 21300000, guid: 4a78a694df9a5e84dbd1ffc925b1c33b, type: 3}
+    - {fileID: 21300000, guid: 0196b834aee892e4cb3a3c50e6a3e8e2, type: 3}
+    - {fileID: 21300000, guid: 05b9e03ed0295de4987282cd4f69744b, type: 3}
+    - {fileID: 21300000, guid: 03b673fca37408645bb541025daa487c, type: 3}
+    - {fileID: 21300000, guid: b4cb33c985b605349a71e57218918564, type: 3}
+    - {fileID: 21300000, guid: eac5aa16747eed84b9d61f77f2e6bc1e, type: 3}
+    - {fileID: 21300000, guid: 7556ac5886bcdda41a673fbbf2657514, type: 3}

@@ -56,6 +56,6 @@ public class SpearProjectile : MonoBehaviour
         // Burst on the side of the target that faces the thrower.
         rb.interpolation = RigidbodyInterpolation2D.None;
         transform.position = other.ClosestPoint(new Vector2(throwerX, rb.position.y));
-        if (other.TryGetComponent(out BossHealth boss)) boss.TakeDamage(damage);
+        if (other.TryGetComponent(out IDamageable target)) target.TakeDamage(damage);
     }
 }

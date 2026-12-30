@@ -1,0 +1,445 @@
+fileFormatVersion: 2
+guid: 967b6080c8678a64084a2fc5888c960b
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6719127172638261738
+    second: lamina_rasteira_1_aviso_007_0
+  - first:
+      213: 2872180925527318597
+    second: lamina_rasteira_1_aviso_007_1
+  - first:
+      213: 182022853339801348
+    second: lamina_rasteira_1_aviso_007_2
+  - first:
+      213: -1913723235729915110
+    second: lamina_rasteira_1_aviso_007_3
+  - first:
+      213: 7121965636325020080
+    second: lamina_rasteira_1_aviso_007_4
+  - first:
+      213: 3569962500932517303
+    second: lamina_rasteira_1_aviso_007_5
+  - first:
+      213: 3415011090349254417
+    second: lamina_rasteira_1_aviso_007_6
+  - first:
+      213: -8876390019292585682
+    second: lamina_rasteira_1_aviso_007_7
+  - first:
+      213: -7967226800680538917
+    second: lamina_rasteira_1_aviso_007_8
+  - first:
+      213: -5934238160246927713
+    second: lamina_rasteira_1_aviso_007_9
+  - first:
+      213: -3719266864689054518
+    second: lamina_rasteira_1_aviso_007_10
+  - first:
+      213: -587686745805126015
+    second: lamina_rasteira_1_aviso_007_11
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 9
+  spritePivot: {x: 0.978, y: 0.2273}
+  spritePixelsToUnits: 108
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: lamina_rasteira_1_aviso_007_0
+      rect:
+        serializedVersion: 2
+        x: 396
+        y: 91
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae147c560922f3d50800000000000000
+      internalID: 6719127172638261738
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lamina_rasteira_1_aviso_007_1
+      rect:
+        serializedVersion: 2
+        x: 993
+        y: 95
+        width: 13
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54065b495590cd720800000000000000
+      internalID: 2872180925527318597
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lamina_rasteira_1_aviso_007_2
+      rect:
+        serializedVersion: 2
+        x: 1596
+        y: 100
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 407625a12dca68200800000000000000
+      internalID: 182022853339801348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lamina_rasteira_1_aviso_007_3
+      rect:
+        serializedVersion: 2
+        x: 153
+        y: 77
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1348ef3bd61175e0800000000000000
+      internalID: -1913723235729915110
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lamina_rasteira_1_aviso_007_4
+      rect:
+        serializedVersion: 2
+        x: 752
+        y: 80
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b111bf230e46d260800000000000000
+      internalID: 7121965636325020080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lamina_rasteira_1_aviso_007_5
+      rect:
+        serializedVersion: 2
+        x: 1112
+        y: 72
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7bd3c89eafd0b8130800000000000000
+      internalID: 3569962500932517303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lamina_rasteira_1_aviso_007_6
+      rect:
+        serializedVersion: 2
+        x: 1354
+        y: 86
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11769404e7e846f20800000000000000
+      internalID: 3415011090349254417
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lamina_rasteira_1_aviso_007_7
+      rect:
+        serializedVersion: 2
+        x: 1714
+        y: 79
+        width: 12
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e212e3c7e4ab0d480800000000000000
+      internalID: -8876390019292585682
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lamina_rasteira_1_aviso_007_8
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 32
+        width: 1712
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bdce67cdf69be6190800000000000000
+      internalID: -7967226800680538917
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lamina_rasteira_1_aviso_007_9
+      rect:
+        serializedVersion: 2
+        x: 513
+        y: 68
+        width: 15
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9e0aed85d955ada0800000000000000
+      internalID: -5934238160246927713
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lamina_rasteira_1_aviso_007_10
+      rect:
+        serializedVersion: 2
+        x: 870
+        y: 58
+        width: 21
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: accf359fd72826cc0800000000000000
+      internalID: -3719266864689054518
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lamina_rasteira_1_aviso_007_11
+      rect:
+        serializedVersion: 2
+        x: 1471
+        y: 65
+        width: 19
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1868415b40e18d7f0800000000000000
+      internalID: -587686745805126015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      lamina_rasteira_1_aviso_007_0: 6719127172638261738
+      lamina_rasteira_1_aviso_007_1: 2872180925527318597
+      lamina_rasteira_1_aviso_007_10: -3719266864689054518
+      lamina_rasteira_1_aviso_007_11: -587686745805126015
+      lamina_rasteira_1_aviso_007_2: 182022853339801348
+      lamina_rasteira_1_aviso_007_3: -1913723235729915110
+      lamina_rasteira_1_aviso_007_4: 7121965636325020080
+      lamina_rasteira_1_aviso_007_5: 3569962500932517303
+      lamina_rasteira_1_aviso_007_6: 3415011090349254417
+      lamina_rasteira_1_aviso_007_7: -8876390019292585682
+      lamina_rasteira_1_aviso_007_8: -7967226800680538917
+      lamina_rasteira_1_aviso_007_9: -5934238160246927713
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+  script: {fileID: 21037, guid: 0000000000000000e000000000000000, type: 0}

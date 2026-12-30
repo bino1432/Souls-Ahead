@@ -10,10 +10,10 @@ A 2D game made to honor two games I love: **Cuphead** and **Dark Souls**. It com
 
 - **Artorias's Arena:** a hand-drawn style background with moving plants, drifting shadows, light shafts, birds, and eyes that watch from the dark.
 - **The Astora Knight:** runs, crouches, jumps, rolls and dashes, with separate drawings for left and right.
-- **First boss, the fallen knight Artorias:** three phases with eight attacks, a transformation between phases, and a defeat animation.
+- **First boss, the fallen knight Artorias:** three phases. He attacks with his sword, slime and dark blades, dives under the floor to change sides in the second phase, and calls a spirit wolf that fights beside him in the last one.
 - **Fight introductions:** the knight and the boss each play theirs, and the fight starts when both end.
-- **Lives:** you have three. Lose them all and the fight starts again.
-- **Invincible roll and dash:** nothing can hurt the knight during either move.
+- **Lives:** you have three, shown on screen. Lose them all and the fight starts again.
+- **Roll and dash:** quick moves to get out of the way. They do not protect the knight from damage.
 - **Stormthorn Spear:** a lightning spear you can throw while standing, running, crouching or jumping.
 
 ## Controls
@@ -50,7 +50,7 @@ If the images look broken or empty, run `git lfs pull` inside the folder.
 | Folder | Contents |
 |---|---|
 | `Assets/Art/Backgrounds` | Arena layers, materials and prefab |
-| `Assets/Art/Bosses` | Boss images, sprite atlases, animations and prefabs |
+| `Assets/Art/Boss` | Boss images, sprite atlases, animations and prefabs |
 | `Assets/Art/Characters` | Character sprite sheets and prefab |
 | `Assets/Art/Weapons` | Weapon sprite sheets and prefab |
 | `Assets/Scenes` | Game scenes |

@@ -5,100 +5,83 @@ using UnityEngine;
 using Random = UnityEngine.Random;
 
 /// <summary>
-/// The fallen knight: waits for the introductions, then attacks through three phases.
-/// Frames, hit areas and speeds come from the art kit (LEIA-ME.md), in artwork pixels from the feet, facing left.
-/// The transform sits at the feet; its scale resizes the boss together with all its attacks.
+/// The fallen knight. He stays at one side of the arena and attacks through three phases: in the second one he
+/// dives under the floor to change sides, and in the last one a spirit wolf helps him.
+/// Frames, positions and speeds come from the art kit (LEIA-ME.md), in artwork pixels from the feet, facing left.
 /// </summary>
 [RequireComponent(typeof(BossHealth), typeof(FightIntro))]
 public class ArtoriasBoss : MonoBehaviour
 {
-    const float PixelsPerUnit = 108f;
+    const int DivePhase = 1;
+    const float DiveSpeed = 800f;
+    const int WolfFrame = 60, WolfVanishFrame = 10;
 
-    const float WalkSpeed = 181f, ChargeSpeed = 584f, SpinSpeed = 350f;
-    const float LeapHeight = 700f, LeapSeconds = 1.1f;
-    const int ChargeStartFrame = 33, BrakeFrames = 9;
-    const float BladeThickness = 36f, BladeStep = 36f;
+    const float SweepStart = 244f, SlashStart = 373f, SlimeX = -84f, SlimeY = 626f;
+    const float SwordsStart = 420f, SwordSpacing = 150f;
+    static readonly (int frame, float height)[] slashes = { (11, 84f), (26, 244f), (40, 406f) };
+    static readonly int[] slimeFrames = { 22, 29, 36, 43, 50 };
+    static readonly float[] slimeTargets = { -245f, -115f, 15f, 155f, 290f };
 
-    static readonly Rect Body = Box(-20, 250, 300, 500);
-    static readonly Rect Frenzy1 = Box(-342, 363, 803, 726), Frenzy2 = Box(-390, 504, 895, 935), Frenzy3 = Box(-666, 65, 579, 131);
-    static readonly Rect Falling = Box(-40, 260, 420, 480), Landing = Box(-180, 110, 1000, 220);
-    static readonly Rect Charging = Box(-60, 210, 520, 400);
-    static readonly Rect WaveSlash = Box(-294, 482, 930, 964);
-    static readonly Rect SwordPlant = Box(-379, 90, 260, 180);
-    static readonly Rect ClawWhip = Box(-502, 254, 559, 480);
-    static readonly Rect Spin = Box(0, 230, 1080, 330);
-    static readonly Vector2 SpitOrigin = new(-286, 385), WaveOrigin = new(-400, 172);
-
-    class Attack
-    {
-        public int firstPhase;
-        public float minDistance, maxDistance; // From the player, in artwork pixels.
-        public Func<IEnumerator> run;
-    }
+    // His back reaches the wall, so there is no safe place behind him.
+    static readonly Rect touchArea = new(-170f, 0f, 440f, 500f);
+    const float BladeThickness = 36f;
 
     [Header("Animations")]
     [SerializeField, Tooltip("One per phase. All load with the scene, so changing phase never stutters.")]
     BossAnimations[] phaseAnimations;
     [SerializeField] BossAnimations defeatAnimation;
-    [SerializeField] SpriteRenderer body;
+    [SerializeField] ClipPlayer clips;
+    [SerializeField, Tooltip("The puddle he turns into to change sides.")]
+    ClipPlayer puddle;
 
-    [Header("Projectiles")]
-    [SerializeField] BossBlob blobPrefab;
-    [SerializeField] BossWave wavePrefab;
-    [SerializeField] BossTentacle tentaclePrefab;
+    [Header("Attacks")]
+    [SerializeField] SweepBlade sweepPrefab;
+    [SerializeField] DarkSlash slashPrefab;
+    [SerializeField] SlimeBall slimePrefab;
+    [SerializeField] GroundSword swordPrefab;
+
+    [Header("Last phase")]
+    [SerializeField] ArtoriasWolf wolfPrefab;
+    [SerializeField] BossShield shield;
+    [SerializeField, Tooltip("Left edge of the screen, where the wolf appears.")]
+    float wolfX = -8.89f;
 
     [Header("Difficulty, one value per phase")]
-    [SerializeField] float[] speeds = { 1.2f, 1.4f, 1.6f };
-    [SerializeField, Tooltip("Seconds of rest between attacks.")]
-    float[] restSeconds = { 0.7f, 0.55f, 0.4f };
-    [SerializeField, Tooltip("Seconds the blade is harmless after the boss turns around, because it switches sides at once.")]
-    float turnGrace = 0.35f;
-    [SerializeField] int[] tentacles = { 0, 3, 5 };
-    [SerializeField, Tooltip("Distance between tentacles, in world units.")]
-    float tentacleSpacing = 2.4f;
+    [SerializeField, Tooltip("How fast he moves and attacks. 1 is the speed of the drawings.")]
+    float[] speeds = { 1f, 1.25f, 1.25f };
+    [SerializeField, Tooltip("Seconds between attacks.")]
+    float[] restSeconds = { 0.7f, 0.55f, 0.7f };
+    [SerializeField, Range(0.3f, 1f), Tooltip("How fast he goes from one flying cut to the next. Lower leaves more distance between the three.")]
+    float tripleCutSpeed = 0.6f;
+    [SerializeField, Tooltip("Seconds the sword is harmless after he appears at a new side or starts a phase.")]
+    float bladeGrace = 0.35f;
 
     [Header("Arena")]
     [SerializeField, Tooltip("Distance from the center to the side walls.")]
     float arenaHalfWidth = 9f;
-    [SerializeField, Tooltip("How close to a wall the boss can stand.")]
-    float wallMargin = 1.4f;
 
     BossHealth health;
     FightIntro intro;
     PlayerHealth player;
-    Attack[] attacks;
-    Attack lastAttack;
-    BossAnimations animations;
-    BossAnimations.Clip clip;
-    float clipTime, floorY, speed = 1f, bladeSafeUntil;
+    SpriteRenderer body;
+    ArtoriasWolf wolf;
+    Func<IEnumerator>[] attacks;
+    Func<IEnumerator> lastAttack;
+    float bladeSafeUntil;
     int facing = -1;
 
-    int Frame => (int)(clipTime * clip.framesPerSecond);
-    float X => transform.position.x;
-    float PlayerX => player.transform.position.x;
-    float PixelSize => transform.localScale.y / PixelsPerUnit;
+    public bool IsPlantingSwords { get; private set; }
 
-    static Rect Box(float centerX, float centerY, float width, float height)
-    {
-        return new Rect(centerX - width / 2f, centerY - height / 2f, width, height);
-    }
+    /// <summary>False while he changes phase.</summary>
+    public bool IsFighting => !health.IsIntangible;
 
     void Awake()
     {
         health = GetComponent<BossHealth>();
         intro = GetComponent<FightIntro>();
-        floorY = transform.position.y;
-        attacks = new[]
-        {
-            new Attack { run = FrenzyAttack, maxDistance = 700 },
-            new Attack { run = LeapAttack, minDistance = 300, maxDistance = 2000 },
-            new Attack { run = ChargeAttack, minDistance = 450, maxDistance = 2000 },
-            new Attack { run = SpitAttack, minDistance = 450, maxDistance = 2000 },
-            new Attack { run = WaveAttack, maxDistance = 2000 },
-            new Attack { run = EruptionAttack, firstPhase = 1, maxDistance = 2000 },
-            new Attack { run = ClawAttack, firstPhase = 1, maxDistance = 750 },
-            new Attack { run = SpinAttack, firstPhase = 2, maxDistance = 800 }
-        };
+        body = clips.GetComponent<SpriteRenderer>();
+        puddle.gameObject.SetActive(false);
+        attacks = new Func<IEnumerator>[] { SweepAttack, SlashAttack, SlimeAttack, SwordsAttack };
     }
 
     void OnEnable() => health.PhaseEnded += OnPhaseEnded;
@@ -113,25 +96,17 @@ public class ArtoriasBoss : MonoBehaviour
 
     void Update()
     {
-        clipTime += Time.deltaTime * speed;
         // Touching the boss or his sword hurts.
         if (!FightIntro.FightStarted || health.IsIntangible) return;
-        Hit(Body);
+        Hit(touchArea);
         if (Time.time >= bladeSafeUntil) HitWithBlade();
-    }
-
-    void LateUpdate()
-    {
-        if (clip == null) return;
-        body.sprite = clip.frames[clip.loop ? Frame % clip.frames.Length : Mathf.Min(Frame, clip.frames.Length - 1)];
-        body.flipX = facing > 0;
     }
 
     IEnumerator WaitForFight()
     {
         while (intro.IsPlaying) yield return null;
-        animations = phaseAnimations[0];
-        Play("idle");
+        clips.Animations = phaseAnimations[0];
+        clips.Play("idle");
         while (!FightIntro.FightStarted) yield return null;
         StartCoroutine(Fight());
     }
@@ -141,293 +116,216 @@ public class ArtoriasBoss : MonoBehaviour
     void OnPhaseEnded()
     {
         StopAllCoroutines();
-        BossProjectile.VanishAll();
-        StartCoroutine(EndPhase());
+        IsPlantingSwords = false;
+        BossHazard.VanishAll();
+        StartCoroutine(health.IsLastPhase ? Fall() : ChangePhase());
     }
 
-    IEnumerator EndPhase()
+    IEnumerator ChangePhase()
     {
-        // Come down first if the last hit landed in the middle of a leap.
-        if (transform.position.y > floorY)
-        {
-            Play("salto_3_queda");
-            for (float fall = 0f; transform.position.y > floorY;)
-            {
-                fall += 40f * Time.deltaTime;
-                transform.position = new Vector3(X, Mathf.Max(floorY, transform.position.y - fall * Time.deltaTime));
-                yield return null;
-            }
-        }
+        int next = health.Phase + 1;
+        bool lastPhase = next == phaseAnimations.Length - 1;
 
-        speed = 1f;
-        if (health.IsLastPhase)
-        {
-            animations = defeatAnimation;
-            Play("derrota"); // Stays on its last frame.
-            yield break;
-        }
+        // The wolf needs the left side.
+        if (lastPhase && facing > 0) yield return Dive();
 
-        animations = phaseAnimations[health.Phase + 1];
-        Play("transicao");
+        clips.Speed = 1f;
+        clips.Animations = phaseAnimations[next];
+        clips.Play("transicao");
+        if (lastPhase)
+        {
+            yield return Until(WolfFrame);
+            wolf = Instantiate(wolfPrefab, new Vector3(wolfX, transform.position.y), Quaternion.identity);
+            wolf.Appear(this, shield, player);
+        }
         yield return ClipEnd();
+
         health.StartNextPhase();
         StartCoroutine(Fight());
+    }
+
+    IEnumerator Fall()
+    {
+        clips.Speed = 1f;
+        clips.Animations = defeatAnimation;
+        clips.Play("derrota"); // Stays on its last frame.
+        shield.Break();
+        yield return Until(WolfVanishFrame);
+        if (wolf != null) wolf.Vanish();
     }
 
     // ---------------------------------------------------------------- Choosing what to do
 
     IEnumerator Fight()
     {
-        speed = speeds[health.Phase];
-        bladeSafeUntil = Time.time + turnGrace;
+        clips.Speed = speeds[health.Phase];
+        bladeSafeUntil = Time.time + bladeGrace;
+        int attacksBeforeDive = Random.Range(1, 3);
         while (true)
         {
-            Play("idle");
-            for (float rest = restSeconds[health.Phase]; rest > 0f || player.IsDead; rest -= Time.deltaTime)
+            clips.Play("idle");
+            for (float rest = restSeconds[health.Phase]; rest > 0f || player.IsDead; rest -= Time.deltaTime) yield return null;
+
+            if (health.Phase == DivePhase && attacksBeforeDive-- == 0)
             {
-                FacePlayer();
-                yield return null;
+                attacksBeforeDive = Random.Range(1, 3);
+                yield return Dive();
+                continue;
             }
 
-            // Sometimes close in before attacking.
-            if (Distance() > 700f && Random.value < 0.4f) yield return Walk(Random.Range(0.8f, 1.6f));
-
-            FacePlayer();
             lastAttack = ChooseAttack();
-            yield return lastAttack.run();
+            yield return lastAttack();
         }
     }
 
-    Attack ChooseAttack()
+    Func<IEnumerator> ChooseAttack()
     {
-        float distance = Distance();
-        var options = new List<Attack>();
-        foreach (Attack attack in attacks)
-            if (attack != lastAttack && health.Phase >= attack.firstPhase && distance >= attack.minDistance && distance <= attack.maxDistance)
-                options.Add(attack);
+        var options = new List<Func<IEnumerator>>(attacks);
+        options.Remove(lastAttack);
+        // The swords leave little room, and so do some of the wolf's moves.
+        if (wolf != null && wolf.IsThreatening) options.Remove(SwordsAttack);
         return options[Random.Range(0, options.Count)];
     }
 
-    IEnumerator Walk(float seconds)
+    /// <summary>Sinks into the floor and comes out at the other side of the arena.</summary>
+    IEnumerator Dive()
     {
-        Play("andar");
-        for (; seconds > 0f && Distance() > 500f; seconds -= Time.deltaTime)
+        clips.Play("mergulho_1_desce");
+        yield return Until(26);
+        health.Hidden = true;
+        yield return ClipEnd();
+
+        body.enabled = false;
+        puddle.gameObject.SetActive(true);
+        puddle.Play("mergulho_2_poca_andando");
+        Vector3 target = transform.position;
+        target.x = -target.x;
+        while (transform.position != target)
         {
-            FacePlayer();
-            Advance(WalkSpeed);
+            transform.position = Vector3.MoveTowards(transform.position, target, DiveSpeed / Artwork.PixelsPerUnit * Time.deltaTime);
             yield return null;
         }
+
+        puddle.gameObject.SetActive(false);
+        facing = -facing;
+        transform.localScale = new Vector3(-facing, 1f, 1f);
+        clips.Play("mergulho_3_sobe");
+        body.enabled = true;
+        yield return Until(7);
+        health.Hidden = false;
+        yield return ClipEnd();
+        bladeSafeUntil = Time.time + bladeGrace;
     }
 
     // ---------------------------------------------------------------- Attacks
 
-    IEnumerator FrenzyAttack()
+    /// <summary>A blade along the whole floor.</summary>
+    IEnumerator SweepAttack()
     {
-        Play("frenesi");
-        yield return Strike(10, 13, Frenzy1);
-        yield return Strike(20, 23, Frenzy2);
-        yield return Strike(35, 38, Frenzy3);
+        clips.Play("espada_rasteira");
+        yield return Until(4);
+        SweepBlade blade = Launch(sweepPrefab, Ahead(SweepStart, 0f));
+        blade.Warn();
+        yield return Until(23);
+        blade.Cut();
         yield return ClipEnd();
     }
 
-    IEnumerator LeapAttack()
+    /// <summary>Three flying cuts: jump the first, crouch under the second and stay down for the third.</summary>
+    IEnumerator SlashAttack()
     {
-        Play("salto_1_preparo");
-        yield return ClipEnd();
-
-        FacePlayer();
-        float startX = X, targetX = ClampX(PlayerX);
-        bool falling = false;
-        Play("salto_2_subida");
-        for (float t = 0f; t < 1f; t += Time.deltaTime * speed / LeapSeconds)
+        // The same in every phase: the player needs time to land from the jump over the first cut.
+        clips.Speed = 1f;
+        clips.Play("corte_triplo");
+        foreach ((int frame, float height) in slashes)
         {
-            transform.position = new Vector3(Mathf.Lerp(startX, targetX, t), floorY + LeapHeight * PixelSize * 4f * t * (1f - t));
-            if (t >= 0.5f && !falling)
-            {
-                falling = true;
-                Play("salto_3_queda");
-            }
-            if (falling) Hit(Falling);
-            yield return null;
+            yield return Until(frame);
+            Launch(slashPrefab, Ahead(SlashStart, height)).Launch(facing, arenaHalfWidth);
+            clips.Speed = tripleCutSpeed;
         }
-
-        transform.position = new Vector3(targetX, floorY);
-        Play("salto_4_impacto");
-        yield return Strike(1, 6, Landing);
+        clips.Speed = 1f;
         yield return ClipEnd();
+        clips.Speed = speeds[health.Phase];
     }
 
-    IEnumerator ChargeAttack()
+    /// <summary>Slime balls that rain around the player.</summary>
+    IEnumerator SlimeAttack()
     {
-        Play("investida_1_preparo");
-        yield return Until(ChargeStartFrame);
-        while (!ClipEnded())
+        clips.Play("chuva_de_gosma");
+        var targets = new List<float>(slimeTargets);
+        foreach (int frame in slimeFrames)
         {
-            Advance(ChargeSpeed);
-            yield return null;
-        }
-
-        // Runs past the player, or up to the wall.
-        Play("investida_2_corrida");
-        while ((X - PlayerX) * facing < 250f * PixelSize && !AtWall())
-        {
-            Advance(ChargeSpeed);
-            Hit(Charging);
-            yield return null;
-        }
-
-        Play("investida_3_freada");
-        while (!ClipEnded())
-        {
-            Advance(ChargeSpeed * Mathf.Clamp01(1f - Frame / (float)BrakeFrames));
-            yield return null;
-        }
-    }
-
-    IEnumerator SpitAttack()
-    {
-        // Three balls, each one landing closer than the last. The first aims at the player.
-        float distance = Mathf.Max(Distance(), 500f) * PixelSize;
-        Play("cuspe_triplo");
-        yield return Until(19);
-        Spit(distance);
-        yield return Until(30);
-        Spit(distance * 0.7f);
-        yield return Until(41);
-        Spit(distance * 0.4f);
-        yield return ClipEnd();
-    }
-
-    void Spit(float distance)
-    {
-        Launch(blobPrefab, Point(SpitOrigin)).Launch(new Vector2(X + facing * distance, floorY), player);
-    }
-
-    IEnumerator WaveAttack()
-    {
-        Play("onda_de_lamina");
-        yield return Strike(15, 16, WaveSlash);
-        Launch(wavePrefab, Point(WaveOrigin)).Launch(facing, arenaHalfWidth, player);
-        yield return Strike(17, 19, WaveSlash);
-        yield return ClipEnd();
-    }
-
-    IEnumerator EruptionAttack()
-    {
-        Play("erupcao");
-        yield return Strike(20, 23, SwordPlant);
-
-        int count = tentacles[health.Phase];
-        float middle = PlayerX;
-        for (int i = 0; i < count; i++)
-        {
-            float x = middle + (i - (count - 1) / 2f) * tentacleSpacing;
-            if (Mathf.Abs(x) < arenaHalfWidth) Launch(tentaclePrefab, new Vector2(x, floorY)).Launch(player);
+            yield return Until(frame);
+            int pick = Random.Range(0, targets.Count);
+            float x = player.transform.position.x + targets[pick] / Artwork.PixelsPerUnit;
+            targets.RemoveAt(pick);
+            x = Mathf.Clamp(x, -arenaHalfWidth, arenaHalfWidth);
+            Launch(slimePrefab, Ahead(SlimeX, SlimeY)).Launch(new Vector2(x, transform.position.y));
         }
         yield return ClipEnd();
     }
 
-    IEnumerator ClawAttack()
+    /// <summary>Swords from the floor: two swords, a gap, two swords, a gap.</summary>
+    IEnumerator SwordsAttack()
     {
-        Play("chicote_garra");
-        yield return Strike(17, 31, ClawWhip);
-        yield return ClipEnd();
-    }
-
-    IEnumerator SpinAttack()
-    {
-        Play("giro");
-        yield return Until(13);
-        while (Frame <= 41)
+        IsPlantingSwords = true;
+        clips.Play("enfincar_espada");
+        yield return Until(22);
+        var swords = new List<GroundSword>();
+        int gap = Random.Range(0, 3);
+        for (int i = 0; ; i++)
         {
-            Advance(SpinSpeed);
-            Hit(Spin);
-            yield return null;
+            Vector2 place = Ahead(SwordsStart + i * SwordSpacing, 0f);
+            if (Mathf.Abs(place.x) > arenaHalfWidth) break;
+            if (i % 3 == gap) continue;
+            GroundSword sword = Launch(swordPrefab, place);
+            sword.Warn();
+            swords.Add(sword);
         }
+
+        yield return Until(40);
+        foreach (GroundSword sword in swords) sword.Rise();
+        yield return Until(70);
+        foreach (GroundSword sword in swords) sword.Leave();
+        IsPlantingSwords = false;
         yield return ClipEnd();
     }
 
     // ---------------------------------------------------------------- Helpers
 
-    void Play(string clipName)
+    IEnumerator ClipEnd()
     {
-        clip = animations.Find(clipName);
-        clipTime = 0f;
+        while (!clips.Ended) yield return null;
     }
-
-    bool ClipEnded() => Frame >= clip.frames.Length;
-
-    IEnumerator ClipEnd() => Until(clip.frames.Length);
 
     IEnumerator Until(int frame)
     {
-        while (Frame < frame) yield return null;
+        while (clips.Frame < frame) yield return null;
     }
 
-    /// <summary>Waits for the first frame, then hurts the player in the area until the last one ends.</summary>
-    IEnumerator Strike(int firstFrame, int lastFrame, Rect area)
+    /// <summary>A place in front of him, in artwork pixels from his feet.</summary>
+    Vector2 Ahead(float distance, float height) => Artwork.Point(transform, -distance, height);
+
+    T Launch<T>(T prefab, Vector2 position) where T : BossHazard
     {
-        yield return Until(firstFrame);
-        do
-        {
-            Hit(area);
-            yield return null;
-        }
-        while (Frame <= lastFrame);
+        T hazard = Instantiate(prefab, position, Quaternion.identity);
+        // The slime turns by itself; everything else faces the same way as he does.
+        if (hazard is not SlimeBall) hazard.transform.localScale = transform.localScale;
+        hazard.SetTarget(player);
+        return hazard;
     }
 
-    void Hit(Rect area)
-    {
-        Vector2 a = Point(area.min), b = Point(area.max);
-        Vector2 min = Vector2.Min(a, b);
-        player.TryHit(new Rect(min, Vector2.Max(a, b) - min));
-    }
+    void Hit(Rect area) => player.TryHit(Artwork.Area(transform, area));
 
     void HitWithBlade()
     {
-        if (clip == null) return;
-        int shown = clip.loop ? Frame % clip.frames.Length : Frame;
-        if (!ArtoriasSword.TryGet(clip.name, shown, out Vector2 hilt, out Vector2 tip)) return;
+        if (!ArtoriasSword.TryGet(clips.ClipName, clips.Frame, out Vector2 hilt, out Vector2 tip)) return;
 
-        int steps = Mathf.Max(1, Mathf.CeilToInt(Vector2.Distance(hilt, tip) / BladeStep));
+        int steps = Mathf.Max(1, Mathf.CeilToInt(Vector2.Distance(hilt, tip) / BladeThickness));
         for (int i = 0; i <= steps; i++)
         {
-            Vector2 point = Vector2.Lerp(hilt, tip, i / (float)steps);
-            Hit(Box(point.x, point.y, BladeThickness, BladeThickness));
+            Vector2 center = Vector2.Lerp(hilt, tip, i / (float)steps);
+            Hit(new Rect(center.x - BladeThickness / 2f, center.y - BladeThickness / 2f, BladeThickness, BladeThickness));
         }
     }
-
-    /// <summary>Converts artwork pixels from the feet, facing left, to a world position.</summary>
-    Vector2 Point(Vector2 pixels)
-    {
-        return (Vector2)transform.position + new Vector2(pixels.x * -facing, pixels.y) * PixelSize;
-    }
-
-    T Launch<T>(T prefab, Vector2 position) where T : BossProjectile
-    {
-        T projectile = Instantiate(prefab, position, Quaternion.identity);
-        projectile.transform.localScale = transform.localScale;
-        return projectile;
-    }
-
-    /// <summary>Distance to the player, in artwork pixels.</summary>
-    float Distance() => Mathf.Abs(PlayerX - X) / PixelSize;
-
-    void FacePlayer()
-    {
-        int side = PlayerX > X ? 1 : -1;
-        if (side == facing) return;
-        facing = side;
-        bladeSafeUntil = Time.time + turnGrace;
-    }
-
-    void Advance(float pixelsPerSecond)
-    {
-        float x = ClampX(X + facing * pixelsPerSecond * PixelSize * speed * Time.deltaTime);
-        transform.position = new Vector3(x, transform.position.y);
-    }
-
-    float ClampX(float x) => Mathf.Clamp(x, wallMargin - arenaHalfWidth, arenaHalfWidth - wallMargin);
-
-    bool AtWall() => X * facing >= arenaHalfWidth - wallMargin - 0.001f;
 }

@@ -5,7 +5,7 @@ using UnityEngine.SceneManagement;
 
 /// <summary>The player's lives. Losing the last one restarts the fight.</summary>
 [DefaultExecutionOrder(20)] // After PlayerController, which sets the shadow's color.
-[RequireComponent(typeof(PlayerController), typeof(BoxCollider2D))]
+[RequireComponent(typeof(BoxCollider2D))]
 public class PlayerHealth : MonoBehaviour
 {
     const float BlinkSeconds = 0.08f, BlinkAlpha = 0.35f, FadeSeconds = 0.8f;
@@ -17,7 +17,6 @@ public class PlayerHealth : MonoBehaviour
     float restartSeconds = 3f;
     [SerializeField] SpriteRenderer body, shadow;
 
-    PlayerController controller;
     BoxCollider2D box;
     float hitTime = float.NegativeInfinity;
 
@@ -28,14 +27,13 @@ public class PlayerHealth : MonoBehaviour
 
     void Awake()
     {
-        controller = GetComponent<PlayerController>();
         box = GetComponent<BoxCollider2D>();
     }
 
     /// <summary>Takes one life if the area touches the player and nothing protects them. True if it did.</summary>
     public bool TryHit(Rect area)
     {
-        if (IsDead || controller.IsInvincible || Time.time - hitTime < safeSeconds) return false;
+        if (IsDead || Time.time - hitTime < safeSeconds) return false;
 
         Bounds bounds = box.bounds;
         if (!area.Overlaps(new Rect(bounds.min, bounds.size))) return false;

@@ -1,7 +1,7 @@
 using System;
 using UnityEngine;
 
-/// <summary>The animations a boss uses in one phase.</summary>
+/// <summary>A set of named animations, such as everything a boss does in one phase.</summary>
 [CreateAssetMenu(menuName = "Souls Ahead/Boss Animations")]
 public class BossAnimations : ScriptableObject
 {

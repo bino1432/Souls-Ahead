@@ -1,0 +1,691 @@
+{
+ "cavaleiro": {
+  "quadro_px": [
+   1652,
+   1212
+  ],
+  "pivot": [
+   0.6416,
+   0.0569
+  ],
+  "virado_para": "esquerda",
+  "animacoes": {
+   "idle": {
+    "fases": [
+     1,
+     2,
+     3
+    ],
+    "quadros": 32,
+    "fps": 12,
+    "loop": true,
+    "eventos_quadro": {},
+    "pastas": [
+     "Fase1/fase1_idle",
+     "Fase2/fase2_idle",
+     "Fase3/fase3_idle"
+    ]
+   },
+   "espada_rasteira": {
+    "fases": [
+     1,
+     2,
+     3
+    ],
+    "quadros": 60,
+    "fps": 24,
+    "loop": false,
+    "eventos_quadro": {
+     "aviso_no_chao": 4,
+     "lancar_lamina": 23
+    },
+    "pastas": [
+     "Fase1/fase1_espada_rasteira",
+     "Fase2/fase2_espada_rasteira",
+     "Fase3/fase3_espada_rasteira"
+    ]
+   },
+   "corte_triplo": {
+    "fases": [
+     1,
+     2,
+     3
+    ],
+    "quadros": 70,
+    "fps": 24,
+    "loop": false,
+    "eventos_quadro": {
+     "projetil_baixo": 11,
+     "projetil_medio": 26,
+     "projetil_alto": 40
+    },
+    "pastas": [
+     "Fase1/fase1_corte_triplo",
+     "Fase2/fase2_corte_triplo",
+     "Fase3/fase3_corte_triplo"
+    ]
+   },
+   "chuva_de_gosma": {
+    "fases": [
+     1,
+     2,
+     3
+    ],
+    "quadros": 84,
+    "fps": 24,
+    "loop": false,
+    "eventos_quadro": {
+     "projetil1": 22,
+     "projetil2": 29,
+     "projetil3": 36,
+     "projetil4": 43,
+     "projetil5": 50
+    },
+    "pastas": [
+     "Fase1/fase1_chuva_de_gosma",
+     "Fase2/fase2_chuva_de_gosma",
+     "Fase3/fase3_chuva_de_gosma"
+    ]
+   },
+   "enfincar_espada": {
+    "fases": [
+     1,
+     2,
+     3
+    ],
+    "quadros": 92,
+    "fps": 24,
+    "loop": false,
+    "eventos_quadro": {
+     "cravar": 20,
+     "espadas_avisam": 22,
+     "espadas_saem": 40,
+     "soltar": 73
+    },
+    "pastas": [
+     "Fase1/fase1_enfincar_espada",
+     "Fase2/fase2_enfincar_espada",
+     "Fase3/fase3_enfincar_espada"
+    ]
+   },
+   "mergulho_1_desce": {
+    "fases": [
+     2
+    ],
+    "quadros": 36,
+    "fps": 24,
+    "loop": false,
+    "eventos_quadro": {
+     "sumiu": 26
+    },
+    "pastas": [
+     "Fase2/fase2_mergulho_1_desce"
+    ]
+   },
+   "mergulho_3_sobe": {
+    "fases": [
+     2
+    ],
+    "quadros": 46,
+    "fps": 24,
+    "loop": false,
+    "eventos_quadro": {
+     "sai_do_chao": 7,
+     "aterrissa": 19
+    },
+    "pastas": [
+     "Fase2/fase2_mergulho_3_sobe"
+    ]
+   },
+   "intro_rugido": {
+    "fases": [],
+    "quadros": 116,
+    "fps": 24,
+    "loop": false,
+    "eventos_quadro": {
+     "sacudida": 43,
+     "rugido_inicio": 72,
+     "rugido_fim": 94
+    },
+    "pastas": [
+     "Especiais/intro_rugido"
+    ]
+   },
+   "transicao_1_para_2": {
+    "fases": [],
+    "quadros": 112,
+    "fps": 24,
+    "loop": false,
+    "eventos_quadro": {
+     "troca_visual": 44,
+     "rugido_inicio": 71,
+     "rugido_fim": 92
+    },
+    "pastas": [
+     "Especiais/transicao_1_para_2"
+    ]
+   },
+   "transicao_2_para_3": {
+    "fases": [],
+    "quadros": 120,
+    "fps": 24,
+    "loop": false,
+    "eventos_quadro": {
+     "troca_visual": 56,
+     "rugido_inicio": 74,
+     "rugido_fim": 97
+    },
+    "pastas": [
+     "Especiais/transicao_2_para_3"
+    ]
+   },
+   "derrota": {
+    "fases": [],
+    "quadros": 132,
+    "fps": 24,
+    "loop": false,
+    "eventos_quadro": {
+     "espada_cai": 30,
+     "afunda": 66,
+     "elmo_cai": 78
+    },
+    "pastas": [
+     "Especiais/derrota"
+    ]
+   }
+  }
+ },
+ "lobo": {
+  "quadro_px": [
+   976,
+   1172
+  ],
+  "pivot": [
+   0.0615,
+   0.0614
+  ],
+  "virado_para": "direita",
+  "animacoes": {
+   "lobo_idle": {
+    "quadros": 32,
+    "fps": 12,
+    "loop": true,
+    "eventos_quadro": {}
+   },
+   "lobo_1_invocacao": {
+    "quadros": 76,
+    "fps": 24,
+    "loop": false,
+    "eventos_quadro": {
+     "formado": 44,
+     "rosnado": 48
+    }
+   },
+   "lobo_2_rugido_empurra": {
+    "quadros": 86,
+    "fps": 24,
+    "loop": false,
+    "eventos_quadro": {
+     "ondas_inicio": 20,
+     "ondas_fim": 60
+    }
+   },
+   "lobo_3a_sobe": {
+    "quadros": 38,
+    "fps": 24,
+    "loop": false,
+    "eventos_quadro": {
+     "sumiu": 28
+    }
+   },
+   "lobo_3c_desce": {
+    "quadros": 48,
+    "fps": 24,
+    "loop": false,
+    "eventos_quadro": {
+     "aterrissa": 11
+    }
+   },
+   "lobo_4_uivo_escudo": {
+    "quadros": 100,
+    "fps": 24,
+    "loop": false,
+    "eventos_quadro": {
+     "uivo_inicio": 24,
+     "escudo_surge": 34,
+     "uivo_fim": 76
+    }
+   },
+   "lobo_5_some": {
+    "quadros": 56,
+    "fps": 24,
+    "loop": false,
+    "eventos_quadro": {
+     "sumiu": 50
+    }
+   }
+  }
+ },
+ "efeitos": {
+  "lamina_rasteira_1_aviso": {
+   "pasta": "Projeteis",
+   "quadros": 12,
+   "fps": 24,
+   "loop": true,
+   "quadro_px": [
+    1820,
+    220
+   ],
+   "pivot": [
+    0.978,
+    0.2273
+   ]
+  },
+  "lamina_rasteira_2_corta": {
+   "pasta": "Projeteis",
+   "quadros": 18,
+   "fps": 24,
+   "loop": false,
+   "quadro_px": [
+    1820,
+    220
+   ],
+   "pivot": [
+    0.978,
+    0.2273
+   ]
+  },
+  "corte_sombrio_voo": {
+   "pasta": "Projeteis",
+   "quadros": 8,
+   "fps": 24,
+   "loop": true,
+   "quadro_px": [
+    140,
+    184
+   ],
+   "pivot": [
+    0.4,
+    0.5
+   ]
+  },
+  "corte_sombrio_some": {
+   "pasta": "Projeteis",
+   "quadros": 8,
+   "fps": 24,
+   "loop": false,
+   "quadro_px": [
+    180,
+    220
+   ],
+   "pivot": [
+    0.4444,
+    0.5
+   ]
+  },
+  "projetil_gosma_voo": {
+   "pasta": "Projeteis",
+   "quadros": 8,
+   "fps": 24,
+   "loop": true,
+   "quadro_px": [
+    220,
+    152
+   ],
+   "pivot": [
+    0.3409,
+    0.5066
+   ]
+  },
+  "projetil_gosma_impacto": {
+   "pasta": "Projeteis",
+   "quadros": 10,
+   "fps": 24,
+   "loop": false,
+   "quadro_px": [
+    304,
+    172
+   ],
+   "pivot": [
+    0.5,
+    0.1163
+   ]
+  },
+  "espada_sombria_a_1_aviso": {
+   "pasta": "Projeteis",
+   "quadros": 12,
+   "fps": 24,
+   "loop": true,
+   "quadro_px": [
+    240,
+    600
+   ],
+   "pivot": [
+    0.5,
+    0.0667
+   ]
+  },
+  "espada_sombria_a_2_sai": {
+   "pasta": "Projeteis",
+   "quadros": 9,
+   "fps": 24,
+   "loop": false,
+   "quadro_px": [
+    240,
+    600
+   ],
+   "pivot": [
+    0.5,
+    0.0667
+   ]
+  },
+  "espada_sombria_a_3_fica": {
+   "pasta": "Projeteis",
+   "quadros": 16,
+   "fps": 24,
+   "loop": true,
+   "quadro_px": [
+    240,
+    600
+   ],
+   "pivot": [
+    0.5,
+    0.0667
+   ]
+  },
+  "espada_sombria_a_4_some": {
+   "pasta": "Projeteis",
+   "quadros": 10,
+   "fps": 24,
+   "loop": false,
+   "quadro_px": [
+    240,
+    600
+   ],
+   "pivot": [
+    0.5,
+    0.0667
+   ]
+  },
+  "espada_sombria_b_1_aviso": {
+   "pasta": "Projeteis",
+   "quadros": 12,
+   "fps": 24,
+   "loop": true,
+   "quadro_px": [
+    240,
+    600
+   ],
+   "pivot": [
+    0.5,
+    0.0667
+   ]
+  },
+  "espada_sombria_b_2_sai": {
+   "pasta": "Projeteis",
+   "quadros": 9,
+   "fps": 24,
+   "loop": false,
+   "quadro_px": [
+    240,
+    600
+   ],
+   "pivot": [
+    0.5,
+    0.0667
+   ]
+  },
+  "espada_sombria_b_3_fica": {
+   "pasta": "Projeteis",
+   "quadros": 16,
+   "fps": 24,
+   "loop": true,
+   "quadro_px": [
+    240,
+    600
+   ],
+   "pivot": [
+    0.5,
+    0.0667
+   ]
+  },
+  "espada_sombria_b_4_some": {
+   "pasta": "Projeteis",
+   "quadros": 10,
+   "fps": 24,
+   "loop": false,
+   "quadro_px": [
+    240,
+    600
+   ],
+   "pivot": [
+    0.5,
+    0.0667
+   ]
+  },
+  "espada_sombria_c_1_aviso": {
+   "pasta": "Projeteis",
+   "quadros": 12,
+   "fps": 24,
+   "loop": true,
+   "quadro_px": [
+    240,
+    600
+   ],
+   "pivot": [
+    0.5,
+    0.0667
+   ]
+  },
+  "espada_sombria_c_2_sai": {
+   "pasta": "Projeteis",
+   "quadros": 9,
+   "fps": 24,
+   "loop": false,
+   "quadro_px": [
+    240,
+    600
+   ],
+   "pivot": [
+    0.5,
+    0.0667
+   ]
+  },
+  "espada_sombria_c_3_fica": {
+   "pasta": "Projeteis",
+   "quadros": 16,
+   "fps": 24,
+   "loop": true,
+   "quadro_px": [
+    240,
+    600
+   ],
+   "pivot": [
+    0.5,
+    0.0667
+   ]
+  },
+  "espada_sombria_c_4_some": {
+   "pasta": "Projeteis",
+   "quadros": 10,
+   "fps": 24,
+   "loop": false,
+   "quadro_px": [
+    240,
+    600
+   ],
+   "pivot": [
+    0.5,
+    0.0667
+   ]
+  },
+  "mergulho_2_poca_andando": {
+   "pasta": "Projeteis",
+   "quadros": 8,
+   "fps": 24,
+   "loop": true,
+   "quadro_px": [
+    460,
+    200
+   ],
+   "pivot": [
+    0.4783,
+    0.25
+   ]
+  },
+  "onda_sonora": {
+   "pasta": "Lobo",
+   "quadros": 8,
+   "fps": 24,
+   "loop": true,
+   "quadro_px": [
+    260,
+    580
+   ],
+   "pivot": [
+    0.6538,
+    0.5
+   ]
+  },
+  "lobo_3b_pata_1_aviso": {
+   "pasta": "Lobo",
+   "quadros": 16,
+   "fps": 24,
+   "loop": true,
+   "quadro_px": [
+    640,
+    1172
+   ],
+   "pivot": [
+    0.5,
+    0.0614
+   ]
+  },
+  "lobo_3b_pata_2_golpe": {
+   "pasta": "Lobo",
+   "quadros": 30,
+   "fps": 24,
+   "loop": false,
+   "quadro_px": [
+    640,
+    1172
+   ],
+   "pivot": [
+    0.5,
+    0.0614
+   ]
+  },
+  "lobo_3b_pata_3_sobe": {
+   "pasta": "Lobo",
+   "quadros": 14,
+   "fps": 24,
+   "loop": false,
+   "quadro_px": [
+    640,
+    1172
+   ],
+   "pivot": [
+    0.5,
+    0.0614
+   ]
+  },
+  "escudo_1_surge": {
+   "pasta": "Escudo",
+   "quadros": 14,
+   "fps": 24,
+   "loop": false,
+   "quadro_px": [
+    880,
+    880
+   ],
+   "pivot": [
+    0.5,
+    0.5
+   ]
+  },
+  "escudo_2_inteiro": {
+   "pasta": "Escudo",
+   "quadros": 16,
+   "fps": 24,
+   "loop": true,
+   "quadro_px": [
+    880,
+    880
+   ],
+   "pivot": [
+    0.5,
+    0.5
+   ]
+  },
+  "escudo_3_primeiro_tiro": {
+   "pasta": "Escudo",
+   "quadros": 7,
+   "fps": 24,
+   "loop": false,
+   "quadro_px": [
+    880,
+    880
+   ],
+   "pivot": [
+    0.5,
+    0.5
+   ]
+  },
+  "escudo_4_trincado": {
+   "pasta": "Escudo",
+   "quadros": 16,
+   "fps": 24,
+   "loop": true,
+   "quadro_px": [
+    880,
+    880
+   ],
+   "pivot": [
+    0.5,
+    0.5
+   ]
+  },
+  "escudo_5_segundo_tiro": {
+   "pasta": "Escudo",
+   "quadros": 7,
+   "fps": 24,
+   "loop": false,
+   "quadro_px": [
+    880,
+    880
+   ],
+   "pivot": [
+    0.5,
+    0.5
+   ]
+  },
+  "escudo_6_quase_quebrando": {
+   "pasta": "Escudo",
+   "quadros": 16,
+   "fps": 24,
+   "loop": true,
+   "quadro_px": [
+    880,
+    880
+   ],
+   "pivot": [
+    0.5,
+    0.5
+   ]
+  },
+  "escudo_7_quebra": {
+   "pasta": "Escudo",
+   "quadros": 16,
+   "fps": 24,
+   "loop": false,
+   "quadro_px": [
+    880,
+    880
+   ],
+   "pivot": [
+    0.5,
+    0.5
+   ]
+  }
+ }
+}

@@ -29,7 +29,7 @@ public class PlayerController : MonoBehaviour
     // The standing and crouching clips are longer, so they start later: every throw plays at the same speed
     // and lets go at the same moment.
     const int StandThrowStartFrame = 4, CrouchThrowStartFrame = 1;
-    const int RunToStandThrow = 4, RunToAirThrow = 1;
+    const int RunToStandThrow = 4, RunToAirThrow = 1, RunToCrouchThrow = 1;
     const int AirThrowReleasedFrame = 9, LandedThrowFrame = 10;
     const int StandThrowReleasedFrame = 12, RunThrowReleasedFrame = 8, CrouchThrowReleasedFrame = 9;
 
@@ -44,8 +44,10 @@ public class PlayerController : MonoBehaviour
     [SerializeField] float airResponse = 9f;
 
     [Header("Crouch")]
-    [SerializeField, Tooltip("Height of the hitbox while crouching.")]
+    [SerializeField, Tooltip("Height of the hitbox while crouching or rolling.")]
     float crouchHeight = 1.5f;
+    [SerializeField, Range(1, 60), Tooltip("Speed of the drawings that go down and stand up.")]
+    int crouchFramesPerSecond = 60;
 
     [Header("Jump")]
     [SerializeField] float jumpSpeed = 14.8f;
@@ -57,7 +59,7 @@ public class PlayerController : MonoBehaviour
     [SerializeField, Tooltip("Seconds after leaving the ground when a jump still counts.")]
     float coyoteTime = 0.09f;
 
-    [Header("Roll (ground) and dash (air), invincible throughout")]
+    [Header("Roll (ground) and dash (air)")]
     [SerializeField] float rollSpeed = 6.5f;
     [SerializeField] float rollSeconds = 0.75f;
     [SerializeField] float dashSpeed = 9.5f;
@@ -92,12 +94,14 @@ public class PlayerController : MonoBehaviour
     State state;
     float stateTime;
     float jumpPressed, rollPressed, throwPressed, lastGrounded;
-    float groundY, verticalSpeed;
+    float groundY, verticalSpeed, appliedPush;
     int facing = 1;
     bool canDash = true;
 
-    /// <summary>True during the whole roll or dash. Attacks should check this before dealing damage.</summary>
-    public bool IsInvincible => state is State.Roll or State.Dash;
+    bool IsRolling => state is State.Roll or State.Dash;
+
+    /// <summary>Speed something else gives the knight, in units per second, positive to the right.</summary>
+    public float Push { get; set; }
 
     // The controls do nothing until the introductions end, or after losing the last life.
     bool HasControl => FightIntro.FightStarted && (health == null || !health.IsDead);
@@ -180,6 +184,7 @@ public class PlayerController : MonoBehaviour
         stateTime = intro != null && intro.IsPlaying ? 0f : stateTime + dt;
 
         Vector2 velocity = rb.linearVelocity;
+        velocity.x -= appliedPush;
         float input = HasControl ? moveAction.ReadValue<float>() : 0f;
         int direction = Mathf.Abs(input) < 0.3f ? 0 : (int)Mathf.Sign(input);
 
@@ -200,7 +205,7 @@ public class PlayerController : MonoBehaviour
         }
 
         bool rollWanted = Time.time - rollPressed < inputBuffer;
-        if (rollWanted && !IsInvincible && (grounded ? !IsThrowing || HasReleased : canDash))
+        if (rollWanted && !IsRolling && (grounded ? !IsThrowing || HasReleased : canDash))
         {
             rollPressed = float.NegativeInfinity;
             if (direction != 0) facing = direction;
@@ -210,7 +215,7 @@ public class PlayerController : MonoBehaviour
 
         // Holding the button keeps throwing.
         bool throwWanted = ThrowHeld || Time.time - throwPressed < inputBuffer;
-        if (throwWanted && !IsInvincible && !IsThrowing)
+        if (throwWanted && !IsRolling && !IsThrowing)
         {
             throwPressed = float.NegativeInfinity;
             if (direction != 0) facing = direction;
@@ -230,7 +235,7 @@ public class PlayerController : MonoBehaviour
         else velocity.x = Run(velocity.x, direction, grounded, dt);
 
         bool jumpWanted = Time.time - jumpPressed < inputBuffer && Time.time - lastGrounded < coyoteTime;
-        if (jumpWanted && !IsInvincible && (!IsThrowing || state is State.Throw or State.RunThrow || (state == State.CrouchThrow && HasReleased)))
+        if (jumpWanted && !IsRolling && (!IsThrowing || state is State.Throw or State.RunThrow || (state == State.CrouchThrow && HasReleased)))
         {
             jumpPressed = lastGrounded = float.NegativeInfinity;
             velocity.y = jumpSpeed;
@@ -242,9 +247,11 @@ public class PlayerController : MonoBehaviour
         else if (state == State.Dash || grounded) velocity.y = 0f;
         else velocity.y -= (velocity.y > 0f && !jumpAction.IsPressed() ? releasedGravity : gravity) * dt;
 
+        appliedPush = Push;
+        velocity.x += appliedPush;
         rb.linearVelocity = velocity;
         verticalSpeed = velocity.y;
-        SetHitboxHeight(state is State.Crouch or State.CrouchThrow ? crouchHeight : standingSize.y);
+        SetHitboxHeight(state is State.Crouch or State.CrouchThrow or State.Roll ? crouchHeight : standingSize.y);
     }
 
     float Run(float speed, int direction, bool grounded, float dt)
@@ -278,7 +285,9 @@ public class PlayerController : MonoBehaviour
     {
         // On the ground the knight can start, stop or turn at any time: same moment of the matching throw.
         if (direction != 0 && (state is State.Throw or State.RunThrow)) facing = direction;
-        if (state == State.Throw && direction != 0) Enter(State.RunThrow, ThrowTime(runThrow, ThrowFrame(stateTime) - RunToStandThrow));
+        if (CrouchHeld && state == State.RunThrow) Enter(State.CrouchThrow, ThrowTime(crouchThrow, ThrowFrame(stateTime) + RunToCrouchThrow));
+        else if (CrouchHeld && state == State.Throw) Enter(State.CrouchThrow, ThrowTime(crouchThrow, ThrowFrame(stateTime) + RunToCrouchThrow - RunToStandThrow));
+        else if (state == State.Throw && direction != 0) Enter(State.RunThrow, ThrowTime(runThrow, ThrowFrame(stateTime) - RunToStandThrow));
         else if (state == State.RunThrow && direction == 0) Enter(State.Throw, ThrowTime(standThrow, ThrowFrame(stateTime) + RunToStandThrow));
 
         if (!grounded && state != State.AirThrow) Enter(State.Air, LaunchSeconds);
@@ -287,7 +296,7 @@ public class PlayerController : MonoBehaviour
             if (state == State.AirThrow) Enter(State.Air, LaunchSeconds);
             else if (state == State.RunThrow) Enter(State.Run);
             else if (state == State.Throw) Enter(State.Idle);
-            else if (CrouchHeld) Enter(State.Crouch, Seconds(CrouchLoopFrame));
+            else if (CrouchHeld) Enter(State.Crouch, CrouchSeconds(CrouchLoopFrame));
             else Enter(State.Stand);
         }
     }
@@ -327,11 +336,17 @@ public class PlayerController : MonoBehaviour
 
     float Seconds(int frames) => frames / (float)framesPerSecond;
 
+    float CrouchSeconds(int frames) => frames / (float)crouchFramesPerSecond;
+
     /// <summary>True while a landing or standing-up animation still has frames to show.</summary>
     bool IsFinishing()
     {
-        int frames = state == State.Land ? jump.right.Length - LandFrame : state == State.Stand ? StandFrames : 0;
-        return stateTime < Seconds(frames);
+        return state switch
+        {
+            State.Land => stateTime < Seconds(jump.right.Length - LandFrame),
+            State.Stand => stateTime < CrouchSeconds(StandFrames),
+            _ => false
+        };
     }
 
     // Keeps the feet in place.
@@ -386,8 +401,8 @@ public class PlayerController : MonoBehaviour
         {
             case State.Idle: Show(idle, (int)(time * idleFramesPerSecond) % idle.right.Length); break;
             case State.Run: Show(run, frame % run.right.Length); break;
-            case State.Crouch: Show(crouch, CrouchFrame(time, frame)); break;
-            case State.Stand: Show(crouch, Mathf.Max(0, StandFrames - 1 - frame)); break;
+            case State.Crouch: Show(crouch, CrouchFrame(time)); break;
+            case State.Stand: Show(crouch, Mathf.Max(0, StandFrames - 1 - (int)(time * crouchFramesPerSecond))); break;
             case State.Roll: Show(roll, frame); break;
             case State.Dash: Show(dash, frame); break;
             case State.Land: Show(jump, LandFrame + frame); break;
@@ -397,10 +412,11 @@ public class PlayerController : MonoBehaviour
         PlaceShadow();
     }
 
-    int CrouchFrame(float time, int frame)
+    int CrouchFrame(float time)
     {
+        int frame = (int)(time * crouchFramesPerSecond);
         if (frame < CrouchLoopFrame) return frame;
-        float loopTime = time - Seconds(CrouchLoopFrame);
+        float loopTime = time - CrouchSeconds(CrouchLoopFrame);
         return CrouchLoopFrame + (int)(loopTime * idleFramesPerSecond) % (crouch.right.Length - CrouchLoopFrame);
     }
 
@@ -423,7 +439,7 @@ public class PlayerController : MonoBehaviour
     {
         float height = Mathf.Max(0f, transform.position.y - groundY);
         float shrink = Mathf.Max(0.6f, 1f - height / 6.5f);
-        float width = IsInvincible ? 1.25f : state == State.Run ? 1.53f : 1.39f;
+        float width = IsRolling ? 1.25f : state == State.Run ? 1.53f : 1.39f;
         Vector2 size = shadow.sprite.bounds.size;
 
         shadow.transform.position = new Vector3(transform.position.x + facing * 0.03f, groundY - 0.014f, transform.position.z);
