@@ -149,3 +149,6 @@ MonoBehaviour:
     - {fileID: 21300000, guid: 80cdc4a31cd527748b605934159a0fd5, type: 3}
     - {fileID: 21300000, guid: 2a194e5f97a7ffb4cb4c4a5878963dae, type: 3}
     - {fileID: 21300000, guid: 1af8218a51e7f1e46b8492d5b7fd162f, type: 3}
+    sounds:
+    - frame: 0
+      sound: {fileID: 11400000, guid: 096d541420cce424f8ac9b2cb93f1ccd, type: 2}

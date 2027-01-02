@@ -15,6 +15,7 @@ A 2D game made to honor two games I love: **Cuphead** and **Dark Souls**. It com
 - **Lives:** you have three, shown on screen. Lose them all and the fight starts again.
 - **Roll and dash:** quick moves to get out of the way. They do not protect the knight from damage.
 - **Stormthorn Spear:** a lightning spear you can throw while standing, running, crouching or jumping.
+- **Sound:** orchestral music that changes in the last phase, a victory theme, and sound effects for the knight, the spear, the boss and his wolf.
 
 ## Controls
 
@@ -53,6 +54,7 @@ If the images look broken or empty, run `git lfs pull` inside the folder.
 | `Assets/Art/Boss` | Boss images, sprite atlases, animations and prefabs |
 | `Assets/Art/Characters` | Character sprite sheets and prefab |
 | `Assets/Art/Weapons` | Weapon sprite sheets and prefab |
+| `Assets/Audio` | Music and sounds. The files in `Sound Effects` hold the volume of each one |
 | `Assets/Scenes` | Game scenes |
 | `Assets/Scripts` | Gameplay code |
 | `Assets/Shaders` | The wind effect for plants |
@@ -62,6 +64,12 @@ If the images look broken or empty, run `git lfs pull` inside the folder.
 
 - Unity 6 with the Universal Render Pipeline (2D)
 - [Claude](https://claude.com), which helped create the game
+
+## Music and sound credits
+
+> Orchestral and choir samples: Sonatina Symphonic Orchestra, by Mattias Westlund and contributors, licensed under [Creative Commons Sampling Plus 1.0](https://creativecommons.org/licenses/sampling+/1.0/), modified for this game.
+
+Organ, drums and bells in the music, and sound effects, built from CC0 recordings: VSCO 2 CE and VCSL (Versilian Studios), Superpowers Asset Packs (Sparklin Labs), Sonic Pi samples, and freesound.org contributors. The full list is in `Assets/Audio/LEIA-ME_SONS_ESSENCIAIS.md`.
 
 ## Disclaimer
 

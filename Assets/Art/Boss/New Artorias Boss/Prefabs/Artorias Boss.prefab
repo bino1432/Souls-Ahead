@@ -120,6 +120,7 @@ GameObject:
   - component: {fileID: 6295501930203567355}
   - component: {fileID: 4213843765905029621}
   - component: {fileID: 7122424973232687467}
+  - component: {fileID: 3718278867429627600}
   m_Layer: 0
   m_Name: Artorias Boss
   m_TagString: Untagged
@@ -233,6 +234,7 @@ MonoBehaviour:
   phaseHealth: 140000000f0000000f000000i
   hurtbox: {fileID: 7447441359493282818}
   shield: {fileID: 5386165917655084705}
+  hurtSound: {fileID: 11400000, guid: f581360eb5950e348a221b1e5e0a006f, type: 2}
   health: 0
 --- !u!114 &4213843765905029621
 MonoBehaviour:
@@ -367,6 +369,9 @@ MonoBehaviour:
   - {fileID: 21300000, guid: 5f6c3e26be7199f4bb39c3979de69892, type: 3}
   effect: {fileID: 0}
   effectFrames: []
+  sounds:
+  - frame: 60
+    sound: {fileID: 11400000, guid: 335e6802810a33b47a86ddb9fa7c5b84, type: 2}
 --- !u!114 &7122424973232687467
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -401,8 +406,26 @@ MonoBehaviour:
   - 0.7
   - 0.55
   - 0.7
+  tripleCutSpeed: 0.6
   bladeGrace: 0.35
   arenaHalfWidth: 9
+--- !u!114 &3718278867429627600
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1230390478124735466}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b93a72c2b4312104b8028002c39b014c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::FightMusic
+  volume: 0.55
+  victoryVolume: 0.7
+  firstPhases: {fileID: 8300000, guid: 51b0edfa84c0a4345980e4e312246512, type: 3}
+  lastPhase: {fileID: 8300000, guid: f661e928d401512418c86b7ae64b378c, type: 3}
+  victory: {fileID: 8300000, guid: 1852e2daffb80c140a9d499356c2a049, type: 3}
 --- !u!1 &6352906009219737995
 GameObject:
   m_ObjectHideFlags: 0

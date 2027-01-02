@@ -18,6 +18,7 @@ public class FightIntro : MonoBehaviour
     [SerializeField, Tooltip("Optional effect drawn over the character, frame for frame.")]
     SpriteRenderer effect;
     [SerializeField] Sprite[] effectFrames;
+    [SerializeField] SoundCue[] sounds;
 
     float time;
 
@@ -27,9 +28,13 @@ public class FightIntro : MonoBehaviour
     /// <summary>True while this character's introduction is on screen.</summary>
     public bool IsPlaying => playing.Contains(this);
 
+    /// <summary>Frame on screen, from 0.</summary>
+    public int Frame { get; private set; }
+
     void OnEnable()
     {
         time = 0f;
+        Frame = -1;
         playing.Add(this);
     }
 
@@ -46,6 +51,8 @@ public class FightIntro : MonoBehaviour
             return;
         }
 
+        SoundCue.Play(sounds, Frame, frame);
+        Frame = frame;
         body.sprite = bodyFrames[frame];
         if (effect != null)
         {

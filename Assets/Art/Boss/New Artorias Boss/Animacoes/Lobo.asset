@@ -93,6 +93,9 @@ MonoBehaviour:
     - {fileID: 21300000, guid: 375bff1e057ccba46bf42ba1326b4b45, type: 3}
     - {fileID: 21300000, guid: 8b49f7c503b9f4848bbb70f1c48f6eb7, type: 3}
     - {fileID: 21300000, guid: 7fa380a6e913a534cb98800ed6cc0392, type: 3}
+    sounds:
+    - frame: 0
+      sound: {fileID: 11400000, guid: db6903e50d625594f93a976fa835bff6, type: 2}
   - name: lobo_2_rugido_empurra
     framesPerSecond: 24
     loop: 0
@@ -183,6 +186,9 @@ MonoBehaviour:
     - {fileID: 21300000, guid: 206bc417ce30faa4e90a19ff329024db, type: 3}
     - {fileID: 21300000, guid: 439953c7aa707b0499ca9ea44571b242, type: 3}
     - {fileID: 21300000, guid: 3cb9a3bfea1fd954fba8da6fa21660d2, type: 3}
+    sounds:
+    - frame: 17
+      sound: {fileID: 11400000, guid: 64423ee1d19bd074d83857be2b474aeb, type: 2}
   - name: lobo_3a_sobe
     framesPerSecond: 24
     loop: 0
@@ -225,6 +231,7 @@ MonoBehaviour:
     - {fileID: 21300000, guid: c3b7d95691358b64097bb4735baf5e44, type: 3}
     - {fileID: 21300000, guid: 9739ce0bad8cdf7419f025727a333c52, type: 3}
     - {fileID: 21300000, guid: b14592c14c5784347a33688f74336361, type: 3}
+    sounds: []
   - name: lobo_3b_pata_1_aviso
     framesPerSecond: 24
     loop: 1
@@ -245,6 +252,7 @@ MonoBehaviour:
     - {fileID: 21300000, guid: ba9c883bbba58e9448e5a56124cecacb, type: 3}
     - {fileID: 21300000, guid: 47f54c29f96a9b5449e974abcd2f4bd3, type: 3}
     - {fileID: 21300000, guid: 00a87f344dae30f428ca5b7f37db2c36, type: 3}
+    sounds: []
   - name: lobo_3b_pata_2_golpe
     framesPerSecond: 24
     loop: 0
@@ -279,6 +287,9 @@ MonoBehaviour:
     - {fileID: 21300000, guid: a98da89937564ae47950db2583d6cf13, type: 3}
     - {fileID: 21300000, guid: 2f8ea0e14ca732c458aba92866958c69, type: 3}
     - {fileID: 21300000, guid: 50363861157476544a6d92bb50548585, type: 3}
+    sounds:
+    - frame: 0
+      sound: {fileID: 11400000, guid: a876ebdc1891ce74f8af77f0a9ecbba2, type: 2}
   - name: lobo_3b_pata_3_sobe
     framesPerSecond: 24
     loop: 0
@@ -297,6 +308,7 @@ MonoBehaviour:
     - {fileID: 21300000, guid: fe37812902b41c34fafb5ae06ecc2895, type: 3}
     - {fileID: 21300000, guid: b5c34de1db7bb56408649baa90194ec3, type: 3}
     - {fileID: 21300000, guid: 2d21a6bd1e6a9894fa0de97e66fba5d1, type: 3}
+    sounds: []
   - name: lobo_3c_desce
     framesPerSecond: 24
     loop: 0
@@ -349,6 +361,7 @@ MonoBehaviour:
     - {fileID: 21300000, guid: bb6ecd6268691b1449093147280957af, type: 3}
     - {fileID: 21300000, guid: 25a1f1dfd8bdebd479d9ab7df0d6fe9f, type: 3}
     - {fileID: 21300000, guid: 1d803e9e1011f884892bd62c84a5ca58, type: 3}
+    sounds: []
   - name: lobo_4_uivo_escudo
     framesPerSecond: 24
     loop: 0
@@ -453,6 +466,9 @@ MonoBehaviour:
     - {fileID: 21300000, guid: b16928c18728b724b936953a6838e0e6, type: 3}
     - {fileID: 21300000, guid: ab6af731604749c498847314cd1acbf3, type: 3}
     - {fileID: 21300000, guid: 1ea04a215a20f0b45bd3c04dada3d287, type: 3}
+    sounds:
+    - frame: 23
+      sound: {fileID: 11400000, guid: 1168c7952cd9ca842822dadfea2d6e5f, type: 2}
   - name: lobo_5_some
     framesPerSecond: 24
     loop: 0
@@ -513,6 +529,9 @@ MonoBehaviour:
     - {fileID: 21300000, guid: b4a1cde2f31acb546987ac5b3b3be129, type: 3}
     - {fileID: 21300000, guid: 3fbb51c22a0833240a99710ed42d86cf, type: 3}
     - {fileID: 21300000, guid: 8480ad37bdb51cd4d8278c29b83eff0f, type: 3}
+    sounds:
+    - frame: 2
+      sound: {fileID: 11400000, guid: db6903e50d625594f93a976fa835bff6, type: 2}
   - name: lobo_idle
     framesPerSecond: 12
     loop: 1
@@ -549,6 +568,7 @@ MonoBehaviour:
     - {fileID: 21300000, guid: 98b2e5eec5bce1f40bb87b1ac3840bd4, type: 3}
     - {fileID: 21300000, guid: 56ef0054f123a48469df4a7b380f701f, type: 3}
     - {fileID: 21300000, guid: eaf9a6f34bbfb8a4eb64dba89d162807, type: 3}
+    sounds: []
   - name: onda_sonora
     framesPerSecond: 24
     loop: 1
@@ -561,3 +581,4 @@ MonoBehaviour:
     - {fileID: 21300000, guid: f292f4d8e4289bd49b1e3dce717cfb84, type: 3}
     - {fileID: 21300000, guid: ebd62f0e5a5f4504c8a5c3002d4f1ffc, type: 3}
     - {fileID: 21300000, guid: 4085435064beab2459b903fae3c26e01, type: 3}
+    sounds: []

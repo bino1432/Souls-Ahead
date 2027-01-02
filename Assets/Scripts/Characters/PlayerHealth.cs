@@ -16,6 +16,7 @@ public class PlayerHealth : MonoBehaviour
     [SerializeField, Tooltip("Seconds between dying and the fight restarting.")]
     float restartSeconds = 3f;
     [SerializeField] SpriteRenderer body, shadow;
+    [SerializeField] SoundEffect hurtSound, deathSound;
 
     BoxCollider2D box;
     float hitTime = float.NegativeInfinity;
@@ -40,6 +41,7 @@ public class PlayerHealth : MonoBehaviour
 
         lives--;
         hitTime = Time.time;
+        (IsDead ? deathSound : hurtSound).Play();
         Changed?.Invoke();
         if (IsDead) StartCoroutine(Restart());
         return true;

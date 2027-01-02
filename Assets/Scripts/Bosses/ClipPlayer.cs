@@ -9,6 +9,7 @@ public class ClipPlayer : MonoBehaviour
     SpriteRenderer sprite;
     BossAnimations.Clip clip;
     float time;
+    int heardFrame;
 
     public BossAnimations Animations { set => animations = value; }
     public float Speed { get; set; } = 1f;
@@ -33,6 +34,7 @@ public class ClipPlayer : MonoBehaviour
     {
         clip = animations.Find(clipName);
         time = 0f;
+        heardFrame = -1;
         Show();
     }
 
@@ -43,5 +45,11 @@ public class ClipPlayer : MonoBehaviour
         Show();
     }
 
-    void Show() => sprite.sprite = clip.frames[Mathf.Min(Frame, clip.frames.Length - 1)];
+    void Show()
+    {
+        int frame = Frame;
+        sprite.sprite = clip.frames[Mathf.Min(frame, clip.frames.Length - 1)];
+        SoundCue.Play(clip.sounds, heardFrame, frame);
+        heardFrame = frame;
+    }
 }

@@ -196,7 +196,10 @@ MonoBehaviour:
   - {fileID: -418549172, guid: 8b7ab4b4a3011824a90a1f8f94388df2, type: 3}
   - {fileID: -1219804070, guid: 8b7ab4b4a3011824a90a1f8f94388df2, type: 3}
   - {fileID: 1575151852, guid: 8b7ab4b4a3011824a90a1f8f94388df2, type: 3}
+  damage: 1
   speed: 18
   lifetime: 3
   framesPerSecond: 24
   impactFramesPerSecond: 20
+  throwSound: {fileID: 11400000, guid: f89bbc4446d58a344b9cf47daa2722b9, type: 2}
+  hitSound: {fileID: 11400000, guid: 37406e856214eaa4898e720044a1c193, type: 2}

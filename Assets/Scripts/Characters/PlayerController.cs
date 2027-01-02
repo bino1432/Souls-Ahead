@@ -36,6 +36,10 @@ public class PlayerController : MonoBehaviour
     // Vertical speed below which each airborne frame gives way to the next, from frame 7 to 16.
     static readonly float[] AirFrameSpeeds = { 8f, 4.9f, 2.5f, 0.65f, -1.1f, -2.7f, -4.9f, -7.6f, -10.3f, -12.9f };
 
+    // Frames of the run clip, and of the running throw, where each foot touches the floor.
+    const int FirstStepFrame = 1, SecondStepFrame = 9;
+    const float LandingVolume = 1.4f;
+
     const float GroundTolerance = 0.04f, GroundProbeLength = 30f, MinGroundNormalY = 0.7f;
 
     [Header("Run")]
@@ -77,6 +81,10 @@ public class PlayerController : MonoBehaviour
     [SerializeField] Clip idle, run, crouch, jump, roll, dash;
     [SerializeField] Clip standThrow, runThrow, crouchThrow, airThrow;
 
+    [Header("Sounds")]
+    [SerializeField] SoundEffect stepSound;
+    [SerializeField] SoundEffect jumpSound;
+
     [Header("Controls")]
     [SerializeField] InputAction moveAction;
     [SerializeField] InputAction jumpAction;
@@ -97,6 +105,7 @@ public class PlayerController : MonoBehaviour
     float groundY, verticalSpeed, appliedPush;
     int facing = 1;
     bool canDash = true;
+    bool onFirstFoot;
 
     bool IsRolling => state is State.Roll or State.Dash;
 
@@ -193,6 +202,7 @@ public class PlayerController : MonoBehaviour
         {
             lastGrounded = Time.time;
             canDash = true;
+            if (state is State.Air or State.AirThrow) stepSound.Play(LandingVolume);
             if (state == State.Air || (state == State.AirThrow && HasReleased)) Enter(State.Land);
             else if (state == State.AirThrow) Enter(State.Throw, ThrowTime(standThrow, LandedThrowFrame));
         }
@@ -240,6 +250,7 @@ public class PlayerController : MonoBehaviour
             jumpPressed = lastGrounded = float.NegativeInfinity;
             velocity.y = jumpSpeed;
             grounded = false;
+            jumpSound.Play();
             if (state == State.RunThrow) Enter(State.AirThrow, ThrowTime(airThrow, ThrowFrame(stateTime) + RunToAirThrow));
             else if (state == State.Throw) Enter(State.AirThrow, ThrowTime(airThrow, ThrowFrame(stateTime) + RunToAirThrow - RunToStandThrow));
             else Enter(State.Air);
@@ -409,7 +420,16 @@ public class PlayerController : MonoBehaviour
             case State.Air: Show(jump, AirFrame(time, frame)); break;
             default: Show(ThrowClip(), (int)ThrowFrame(time)); break;
         }
+        PlaySteps(state == State.Run ? frame % run.right.Length : state == State.RunThrow ? (int)ThrowFrame(time) : 0);
         PlaceShadow();
+    }
+
+    void PlaySteps(int runFrame)
+    {
+        bool firstFoot = runFrame is >= FirstStepFrame and < SecondStepFrame;
+        bool running = state is State.Run or State.RunThrow;
+        if (running && firstFoot != onFirstFoot) stepSound.Play();
+        onFirstFoot = running && firstFoot;
     }
 
     int CrouchFrame(float time)

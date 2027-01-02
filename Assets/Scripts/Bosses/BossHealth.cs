@@ -13,10 +13,15 @@ public class BossHealth : MonoBehaviour, IDamageable
     Collider2D hurtbox;
     [SerializeField, Tooltip("Optional. While it is up, it takes the hits instead.")]
     BossShield shield;
+    [SerializeField, Tooltip("His voice when he is hurt: at the end of a phase and every few hits.")]
+    SoundEffect hurtSound;
     [SerializeField, Tooltip("Health left in the current phase. Shown here for testing.")]
     int health;
 
+    const int HitsPerHurtSound = 3;
+
     bool changingPhase, hidden;
+    int hits;
 
     /// <summary>Current phase, from 0.</summary>
     public int Phase { get; private set; }
@@ -51,6 +56,8 @@ public class BossHealth : MonoBehaviour, IDamageable
         }
 
         health = Mathf.Max(0, health - damage);
+        // The defeat has its own sound.
+        if (health == 0 ? !IsLastPhase : ++hits % HitsPerHurtSound == 0) hurtSound.Play();
         if (health > 0) return;
         changingPhase = true;
         hurtbox.enabled = false;

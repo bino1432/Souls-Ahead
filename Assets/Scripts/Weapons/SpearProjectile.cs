@@ -11,6 +11,7 @@ public class SpearProjectile : MonoBehaviour
     public float lifetime = 3f;
     public float framesPerSecond = 24f;
     public float impactFramesPerSecond = 20f;
+    public SoundEffect throwSound, hitSound;
 
     SpriteRenderer sr; Rigidbody2D rb; Transform owner;
     float direction = 1f, clock, throwerX; bool hit;
@@ -26,6 +27,7 @@ public class SpearProjectile : MonoBehaviour
     {
         direction = dir; owner = thrower; throwerX = thrower.position.x;
         Vector3 s = transform.localScale; s.x = Mathf.Abs(s.x) * dir; transform.localScale = s;   // turns sprite and collider
+        throwSound.Play();
     }
 
     void Update()
@@ -56,6 +58,8 @@ public class SpearProjectile : MonoBehaviour
         // Burst on the side of the target that faces the thrower.
         rb.interpolation = RigidbodyInterpolation2D.None;
         transform.position = other.ClosestPoint(new Vector2(throwerX, rb.position.y));
-        if (other.TryGetComponent(out IDamageable target)) target.TakeDamage(damage);
+        if (!other.TryGetComponent(out IDamageable target)) { hitSound.Play(0.5f); return; }   // wall or floor
+        if (target is not BossShield) hitSound.Play();   // the shield has its own sounds
+        target.TakeDamage(damage);
     }
 }

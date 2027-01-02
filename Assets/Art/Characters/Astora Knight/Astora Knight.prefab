@@ -222,6 +222,7 @@ MonoBehaviour:
   groundResponse: 18
   airResponse: 9
   crouchHeight: 1.5
+  crouchFramesPerSecond: 60
   jumpSpeed: 14.8
   gravity: 46
   releasedGravity: 82
@@ -618,6 +619,8 @@ MonoBehaviour:
     - {fileID: -5618280056341559053, guid: bc2ef3d2d045e374f8da4c929230dca2, type: 3}
     - {fileID: -7308368889255318764, guid: bc2ef3d2d045e374f8da4c929230dca2, type: 3}
     - {fileID: -3350000100394627562, guid: bc2ef3d2d045e374f8da4c929230dca2, type: 3}
+  stepSound: {fileID: 11400000, guid: 4e4a2f6eca2743b43976a14586ec5f5e, type: 2}
+  jumpSound: {fileID: 11400000, guid: 87a1cf02f2ddadf45b957a2a6932f731, type: 2}
   moveAction:
     m_Name: Move
     m_Type: 0
@@ -1026,6 +1029,9 @@ MonoBehaviour:
   - {fileID: -8851693851294726823, guid: 6588d08a0e3b4a841adb71583728bb93, type: 3}
   - {fileID: 4196135834925735632, guid: 6588d08a0e3b4a841adb71583728bb93, type: 3}
   - {fileID: -4170369387212201265, guid: 6588d08a0e3b4a841adb71583728bb93, type: 3}
+  sounds:
+  - frame: 9
+    sound: {fileID: 11400000, guid: b679d5039bcc5fa4eb6fa1aeb8d0ed9a, type: 2}
 --- !u!114 &762038680795746732
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1043,6 +1049,8 @@ MonoBehaviour:
   restartSeconds: 3
   body: {fileID: 113817896573476328}
   shadow: {fileID: 2292830286362035320}
+  hurtSound: {fileID: 11400000, guid: 9e88356e267609d47b8e940494e524dd, type: 2}
+  deathSound: {fileID: 11400000, guid: f86a9bff5329a21449328b0a023b5870, type: 2}
 --- !u!1 &4228282967514369873
 GameObject:
   m_ObjectHideFlags: 0

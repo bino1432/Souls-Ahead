@@ -49,6 +49,7 @@ MonoBehaviour:
     - {fileID: 21300000, guid: 9912b831d80486c408c995dd65b70d37, type: 3}
     - {fileID: 21300000, guid: 4fd25d126f2e5af44a16c6067cad5378, type: 3}
     - {fileID: 21300000, guid: ea1706dd9564a604885d525187d89e34, type: 3}
+    sounds: []
   - name: espada_rasteira
     framesPerSecond: 24
     loop: 0
@@ -113,6 +114,9 @@ MonoBehaviour:
     - {fileID: 21300000, guid: f4858b8be7cc07547b4afc185d288a0b, type: 3}
     - {fileID: 21300000, guid: acde050b260e8c64da0e5a5e13d3c61b, type: 3}
     - {fileID: 21300000, guid: de009c447d537db4ea5258e16932f668, type: 3}
+    sounds:
+    - frame: 20
+      sound: {fileID: 11400000, guid: d69a0d6ee39639244b3cf13c24079ad0, type: 2}
   - name: corte_triplo
     framesPerSecond: 24
     loop: 0
@@ -187,6 +191,13 @@ MonoBehaviour:
     - {fileID: 21300000, guid: f87ae04d66651504895f17ace60cd21a, type: 3}
     - {fileID: 21300000, guid: b37ebfb707e96814799bedee99a65fb9, type: 3}
     - {fileID: 21300000, guid: 27e0be43d3ae0d44e96d6b3e8b4f80c0, type: 3}
+    sounds:
+    - frame: 8
+      sound: {fileID: 11400000, guid: a8f06527561bd564fa941342532d6d43, type: 2}
+    - frame: 23
+      sound: {fileID: 11400000, guid: a8f06527561bd564fa941342532d6d43, type: 2}
+    - frame: 37
+      sound: {fileID: 11400000, guid: a8f06527561bd564fa941342532d6d43, type: 2}
   - name: chuva_de_gosma
     framesPerSecond: 24
     loop: 0
@@ -275,6 +286,17 @@ MonoBehaviour:
     - {fileID: 21300000, guid: fac818fd3387a9d4c80b5759c3443603, type: 3}
     - {fileID: 21300000, guid: a128ffa70284fd74a9ae8261f76b2ba2, type: 3}
     - {fileID: 21300000, guid: 918dbc1eea83f1042810b188a8180291, type: 3}
+    sounds:
+    - frame: 22
+      sound: {fileID: 11400000, guid: e522fa06dd39a1a468174957c4eac02f, type: 2}
+    - frame: 29
+      sound: {fileID: 11400000, guid: e522fa06dd39a1a468174957c4eac02f, type: 2}
+    - frame: 36
+      sound: {fileID: 11400000, guid: e522fa06dd39a1a468174957c4eac02f, type: 2}
+    - frame: 43
+      sound: {fileID: 11400000, guid: e522fa06dd39a1a468174957c4eac02f, type: 2}
+    - frame: 50
+      sound: {fileID: 11400000, guid: e522fa06dd39a1a468174957c4eac02f, type: 2}
   - name: enfincar_espada
     framesPerSecond: 24
     loop: 0
@@ -371,3 +393,8 @@ MonoBehaviour:
     - {fileID: 21300000, guid: 1f53754923f4a804c8939629a25e33a9, type: 3}
     - {fileID: 21300000, guid: 391ca96f3ffc18e4c80b36f9c5b5024d, type: 3}
     - {fileID: 21300000, guid: f519d74e0468c7147b3172f2221e8427, type: 3}
+    sounds:
+    - frame: 20
+      sound: {fileID: 11400000, guid: 7e3654dc8068dae4dbfbd0758e3c0d56, type: 2}
+    - frame: 42
+      sound: {fileID: 11400000, guid: c767b106c3d025941ae0bcc89457ddec, type: 2}

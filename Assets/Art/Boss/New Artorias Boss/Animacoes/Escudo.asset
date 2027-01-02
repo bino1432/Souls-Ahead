@@ -31,6 +31,7 @@ MonoBehaviour:
     - {fileID: 21300000, guid: acc60585dd8e57b47bdb0f92a4602502, type: 3}
     - {fileID: 21300000, guid: fedf06b325aa17f4490abd814fe4d9aa, type: 3}
     - {fileID: 21300000, guid: 652c501ffaeaf72489d124b741a12638, type: 3}
+    sounds: []
   - name: escudo_2_inteiro
     framesPerSecond: 24
     loop: 1
@@ -51,6 +52,7 @@ MonoBehaviour:
     - {fileID: 21300000, guid: 034616d7d9e8ac74594d069b748a2dfd, type: 3}
     - {fileID: 21300000, guid: f97f6e0d0f4fd4c4c876af62719c0073, type: 3}
     - {fileID: 21300000, guid: 96130375a697b2b41b957a254401ffaf, type: 3}
+    sounds: []
   - name: escudo_3_primeiro_tiro
     framesPerSecond: 24
     loop: 0
@@ -62,6 +64,9 @@ MonoBehaviour:
     - {fileID: 21300000, guid: 06657d4d00002494999600d3b074d383, type: 3}
     - {fileID: 21300000, guid: 85f8f30c7e8ba514fa94baf62fd6c685, type: 3}
     - {fileID: 21300000, guid: 116a24aec1034b94a87f230febdd730a, type: 3}
+    sounds:
+    - frame: 0
+      sound: {fileID: 11400000, guid: 5a9ede01ed59ed2469e8528ee64ef0f8, type: 2}
   - name: escudo_4_trincado
     framesPerSecond: 24
     loop: 1
@@ -82,6 +87,7 @@ MonoBehaviour:
     - {fileID: 21300000, guid: ea28be8190c5a0f43880c8667521c294, type: 3}
     - {fileID: 21300000, guid: e9ba32b7049c47d4b98db68656123b5a, type: 3}
     - {fileID: 21300000, guid: 4a1dbfbec70bb69438ed0debf052c34b, type: 3}
+    sounds: []
   - name: escudo_5_segundo_tiro
     framesPerSecond: 24
     loop: 0
@@ -93,6 +99,9 @@ MonoBehaviour:
     - {fileID: 21300000, guid: 751d73d017eef464b9403673bcdd09da, type: 3}
     - {fileID: 21300000, guid: 0145da8bfeccf2e448c75d3fb905fe52, type: 3}
     - {fileID: 21300000, guid: ddc9cc7cbb4cfd44c8357e835fe2c6e4, type: 3}
+    sounds:
+    - frame: 0
+      sound: {fileID: 11400000, guid: 5a9ede01ed59ed2469e8528ee64ef0f8, type: 2}
   - name: escudo_6_quase_quebrando
     framesPerSecond: 24
     loop: 1
@@ -113,6 +122,7 @@ MonoBehaviour:
     - {fileID: 21300000, guid: 91ca7f67791c4e840a4df873610f3913, type: 3}
     - {fileID: 21300000, guid: 7934cbf1318184a40a058b864bec432d, type: 3}
     - {fileID: 21300000, guid: 62426b40a5a0b31478afe5205a714558, type: 3}
+    sounds: []
   - name: escudo_7_quebra
     framesPerSecond: 24
     loop: 0
@@ -133,3 +143,6 @@ MonoBehaviour:
     - {fileID: 21300000, guid: c0170f394d61f5a4cb0295b2080e7ce7, type: 3}
     - {fileID: 21300000, guid: ef2fbdfb429c1b040a9e4d3b0a3c0600, type: 3}
     - {fileID: 21300000, guid: be4d0ef986183a54eb93101b7d64e3a8, type: 3}
+    sounds:
+    - frame: 0
+      sound: {fileID: 11400000, guid: a5cd71890b373b54eb545cca26a59abc, type: 2}

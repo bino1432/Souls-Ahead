@@ -25,6 +25,7 @@ MonoBehaviour:
     - {fileID: 21300000, guid: 2d42c42f8349c7740b736e858af80de8, type: 3}
     - {fileID: 21300000, guid: 47cc99c46613bed48b09b21d80ebf645, type: 3}
     - {fileID: 21300000, guid: fd80f0a2703d0e449a54efc2c84fb161, type: 3}
+    sounds: []
   - name: corte_sombrio_voo
     framesPerSecond: 24
     loop: 1
@@ -37,6 +38,7 @@ MonoBehaviour:
     - {fileID: 21300000, guid: 6b81ac611f19af24094b2f02f3d709c5, type: 3}
     - {fileID: 21300000, guid: 55a0a2b3d7bfdd3478576ff8ab990016, type: 3}
     - {fileID: 21300000, guid: 4797d4bf968382c4e93eee8aaa993fde, type: 3}
+    sounds: []
   - name: espada_sombria_a_1_aviso
     framesPerSecond: 24
     loop: 1
@@ -53,6 +55,7 @@ MonoBehaviour:
     - {fileID: 21300000, guid: 1885f1094e844fa4bb77f6c778b0d104, type: 3}
     - {fileID: 21300000, guid: 05e36003f5cd577479f1e6b4076e82ca, type: 3}
     - {fileID: 21300000, guid: 7ba22d089d2081342b151c9469a35201, type: 3}
+    sounds: []
   - name: espada_sombria_a_2_sai
     framesPerSecond: 24
     loop: 0
@@ -66,6 +69,7 @@ MonoBehaviour:
     - {fileID: 21300000, guid: e7d2e456aa48ee84595d3fcc6fcb2fbc, type: 3}
     - {fileID: 21300000, guid: 70cb4ed50c2dea749b15e82e513294d0, type: 3}
     - {fileID: 21300000, guid: 9eeae875228b7864fab6cf70fe156534, type: 3}
+    sounds: []
   - name: espada_sombria_a_3_fica
     framesPerSecond: 24
     loop: 1
@@ -86,6 +90,7 @@ MonoBehaviour:
     - {fileID: 21300000, guid: 8fd8565d27b7b1d44b32b9d3dd63fa7f, type: 3}
     - {fileID: 21300000, guid: f9ddcbd78113d9c409047d25ba0c2e1a, type: 3}
     - {fileID: 21300000, guid: 6846f36d8f407cd4caf3b384a1adf121, type: 3}
+    sounds: []
   - name: espada_sombria_a_4_some
     framesPerSecond: 24
     loop: 0
@@ -100,6 +105,7 @@ MonoBehaviour:
     - {fileID: 21300000, guid: 2ee54088f8498f249bba998f317d93f0, type: 3}
     - {fileID: 21300000, guid: 22183f2f7dc2ab8468b7f3016f414029, type: 3}
     - {fileID: 21300000, guid: 8f33d335fb6e8394894324dd706bbf05, type: 3}
+    sounds: []
   - name: espada_sombria_b_1_aviso
     framesPerSecond: 24
     loop: 1
@@ -116,6 +122,7 @@ MonoBehaviour:
     - {fileID: 21300000, guid: 8bbef75f053016d44805384709a70feb, type: 3}
     - {fileID: 21300000, guid: e623c9feef685db47a580cc8eec0956a, type: 3}
     - {fileID: 21300000, guid: e42ebf4d59d3dc14e8df1deb2c2225ae, type: 3}
+    sounds: []
   - name: espada_sombria_b_2_sai
     framesPerSecond: 24
     loop: 0
@@ -129,6 +136,7 @@ MonoBehaviour:
     - {fileID: 21300000, guid: a13a799844b192f40ba6ce2e60523e03, type: 3}
     - {fileID: 21300000, guid: 1abc2faa84b9d8243a44ee6557184eef, type: 3}
     - {fileID: 21300000, guid: e83dcf53c837999479a51f9781baf0e8, type: 3}
+    sounds: []
   - name: espada_sombria_b_3_fica
     framesPerSecond: 24
     loop: 1
@@ -149,6 +157,7 @@ MonoBehaviour:
     - {fileID: 21300000, guid: 3bdf951cb0627b547bc98ef96e252574, type: 3}
     - {fileID: 21300000, guid: 912d0da3c0affdc4cafe4b4ca809647f, type: 3}
     - {fileID: 21300000, guid: 1f0ccacb8b72cb4428d95d4c2b407f0e, type: 3}
+    sounds: []
   - name: espada_sombria_b_4_some
     framesPerSecond: 24
     loop: 0
@@ -163,6 +172,7 @@ MonoBehaviour:
     - {fileID: 21300000, guid: e6bd8188ff2c7fe4abee367ee4be3f61, type: 3}
     - {fileID: 21300000, guid: 00d80c490df2bb9458c8ac39575f7254, type: 3}
     - {fileID: 21300000, guid: aa688cc6cf5acdf438d386494e735916, type: 3}
+    sounds: []
   - name: espada_sombria_c_1_aviso
     framesPerSecond: 24
     loop: 1
@@ -179,6 +189,7 @@ MonoBehaviour:
     - {fileID: 21300000, guid: de929420c67569746826ddd1a39d93ef, type: 3}
     - {fileID: 21300000, guid: e20ff0dcd9c418a4abc12487058a7070, type: 3}
     - {fileID: 21300000, guid: 8a34cd4a31476714990b1fd243e597ff, type: 3}
+    sounds: []
   - name: espada_sombria_c_2_sai
     framesPerSecond: 24
     loop: 0
@@ -192,6 +203,7 @@ MonoBehaviour:
     - {fileID: 21300000, guid: 9e39c1f35e2c3b7409a3f3b770913b8c, type: 3}
     - {fileID: 21300000, guid: d4da210e76188c744b11424c4fc5422a, type: 3}
     - {fileID: 21300000, guid: 0aa7b817e0379d14ca6609e799e2a5a5, type: 3}
+    sounds: []
   - name: espada_sombria_c_3_fica
     framesPerSecond: 24
     loop: 1
@@ -212,6 +224,7 @@ MonoBehaviour:
     - {fileID: 21300000, guid: cb0a3ef1080dda149ad88f5861017d1f, type: 3}
     - {fileID: 21300000, guid: 1a7973bf0b6e1de48b57f939e1909699, type: 3}
     - {fileID: 21300000, guid: 418aa9ec9c29016448d38844d0b8812d, type: 3}
+    sounds: []
   - name: espada_sombria_c_4_some
     framesPerSecond: 24
     loop: 0
@@ -226,6 +239,7 @@ MonoBehaviour:
     - {fileID: 21300000, guid: 93d545baf56d93240b093996ef63d97c, type: 3}
     - {fileID: 21300000, guid: 146852a752edcfd4ab8da660593b02db, type: 3}
     - {fileID: 21300000, guid: f1a2aad4ccaa73a4da9feb112a9c680d, type: 3}
+    sounds: []
   - name: lamina_rasteira_1_aviso
     framesPerSecond: 24
     loop: 1
@@ -242,6 +256,7 @@ MonoBehaviour:
     - {fileID: 21300000, guid: 24f593c184d8f1f4aab3b74a975b97fc, type: 3}
     - {fileID: 21300000, guid: fadb23eae43396b41936bad2e87411db, type: 3}
     - {fileID: 21300000, guid: 88d340897bc33be4daf5d4b172cd3a41, type: 3}
+    sounds: []
   - name: lamina_rasteira_2_corta
     framesPerSecond: 24
     loop: 0
@@ -264,6 +279,7 @@ MonoBehaviour:
     - {fileID: 21300000, guid: 9a0cbc230be4a7147857f4be218656b8, type: 3}
     - {fileID: 21300000, guid: 189fbb8cc888e9a4a891994d508e44da, type: 3}
     - {fileID: 21300000, guid: c5649a6ef0bd6454da63eee055f21285, type: 3}
+    sounds: []
   - name: mergulho_2_poca_andando
     framesPerSecond: 24
     loop: 1
@@ -276,6 +292,7 @@ MonoBehaviour:
     - {fileID: 21300000, guid: cd4ea4858e949d6448dbf213f35c3e05, type: 3}
     - {fileID: 21300000, guid: 95ef405d6102fdf41bc803b637f9301d, type: 3}
     - {fileID: 21300000, guid: 9b6f98950f39cf343bed306dfd0c6461, type: 3}
+    sounds: []
   - name: projetil_gosma_impacto
     framesPerSecond: 24
     loop: 0
@@ -290,6 +307,9 @@ MonoBehaviour:
     - {fileID: 21300000, guid: 2cb66483603ebf1439e974c53df97ae8, type: 3}
     - {fileID: 21300000, guid: 664ff077a4a926442ad6c38c317692fd, type: 3}
     - {fileID: 21300000, guid: 88656085db408b649b6e363aeca4b467, type: 3}
+    sounds:
+    - frame: 0
+      sound: {fileID: 11400000, guid: 9bcc536bb7cec2b4394a8ae45abb390f, type: 2}
   - name: projetil_gosma_voo
     framesPerSecond: 24
     loop: 1
@@ -302,3 +322,4 @@ MonoBehaviour:
     - {fileID: 21300000, guid: b4cb33c985b605349a71e57218918564, type: 3}
     - {fileID: 21300000, guid: eac5aa16747eed84b9d61f77f2e6bc1e, type: 3}
     - {fileID: 21300000, guid: 7556ac5886bcdda41a673fbbf2657514, type: 3}
+    sounds: []

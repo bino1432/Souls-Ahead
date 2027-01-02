@@ -9,12 +9,13 @@ using Random = UnityEngine.Random;
 /// dives under the floor to change sides, and in the last one a spirit wolf helps him.
 /// Frames, positions and speeds come from the art kit (LEIA-ME.md), in artwork pixels from the feet, facing left.
 /// </summary>
-[RequireComponent(typeof(BossHealth), typeof(FightIntro))]
+[RequireComponent(typeof(BossHealth), typeof(FightIntro), typeof(FightMusic))]
 public class ArtoriasBoss : MonoBehaviour
 {
     const int DivePhase = 1;
     const float DiveSpeed = 800f;
     const int WolfFrame = 60, WolfVanishFrame = 10;
+    const int FightMusicFrame = 67, LastMusicFrame = 70, HelmetFallsFrame = 78;
 
     const float SweepStart = 244f, SlashStart = 373f, SlimeX = -84f, SlimeY = 626f;
     const float SwordsStart = 420f, SwordSpacing = 150f;
@@ -62,6 +63,7 @@ public class ArtoriasBoss : MonoBehaviour
 
     BossHealth health;
     FightIntro intro;
+    FightMusic music;
     PlayerHealth player;
     SpriteRenderer body;
     ArtoriasWolf wolf;
@@ -79,6 +81,7 @@ public class ArtoriasBoss : MonoBehaviour
     {
         health = GetComponent<BossHealth>();
         intro = GetComponent<FightIntro>();
+        music = GetComponent<FightMusic>();
         body = clips.GetComponent<SpriteRenderer>();
         puddle.gameObject.SetActive(false);
         attacks = new Func<IEnumerator>[] { SweepAttack, SlashAttack, SlimeAttack, SwordsAttack };
@@ -91,6 +94,7 @@ public class ArtoriasBoss : MonoBehaviour
     void Start()
     {
         player = FindAnyObjectByType<PlayerHealth>();
+        player.Changed += OnPlayerHurt;
         StartCoroutine(WaitForFight());
     }
 
@@ -102,8 +106,15 @@ public class ArtoriasBoss : MonoBehaviour
         if (Time.time >= bladeSafeUntil) HitWithBlade();
     }
 
+    void OnPlayerHurt()
+    {
+        if (player.IsDead) music.Stop();
+    }
+
     IEnumerator WaitForFight()
     {
+        while (intro.IsPlaying && intro.Frame < FightMusicFrame) yield return null;
+        music.StartFight();
         while (intro.IsPlaying) yield return null;
         clips.Animations = phaseAnimations[0];
         clips.Play("idle");
@@ -137,6 +148,8 @@ public class ArtoriasBoss : MonoBehaviour
             yield return Until(WolfFrame);
             wolf = Instantiate(wolfPrefab, new Vector3(wolfX, transform.position.y), Quaternion.identity);
             wolf.Appear(this, shield, player);
+            yield return Until(LastMusicFrame);
+            music.StartLastPhase();
         }
         yield return ClipEnd();
 
@@ -150,8 +163,11 @@ public class ArtoriasBoss : MonoBehaviour
         clips.Animations = defeatAnimation;
         clips.Play("derrota"); // Stays on its last frame.
         shield.Break();
+        music.Stop();
         yield return Until(WolfVanishFrame);
         if (wolf != null) wolf.Vanish();
+        yield return Until(HelmetFallsFrame);
+        music.PlayVictory();
     }
 
     // ---------------------------------------------------------------- Choosing what to do

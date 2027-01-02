@@ -12,6 +12,7 @@ public class BossAnimations : ScriptableObject
         public int framesPerSecond = 24;
         public bool loop;
         public Sprite[] frames;
+        public SoundCue[] sounds;
     }
 
     [SerializeField] Clip[] clips;
